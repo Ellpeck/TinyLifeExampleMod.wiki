@@ -6,6 +6,8 @@ Assembly: Tiny Life.dll
 
 Implements [IGenericDataHolder](./Fence.md), [IPricedObject](./../World/IPricedObject.md)
 
+## Summary
+A fence is a furniture used by things like [CountryFence](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/FurnitureType.md) that auto-connects similarly to [CornerFurniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/CornerFurniture.md), but by actually adding additional connection textures onto the regular object textures
 
 ## Constructors
 

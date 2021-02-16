@@ -6,124 +6,126 @@ Assembly: Tiny Life.dll
 
 Implements [IGenericDataHolder](./Person.md), [IUpdatingObject](./IUpdatingObject.md)
 
+## Summary
+A person is a [MapObject](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/MapObject.md) placed on a [Map](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Map.md) that represents a person.  It stores its actions, clothes, data and movement.
 
 ## Constructors
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| Person ( [`Map`](./../World/Map.md), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2) ) |  | 
+| Person ( [`Map`](./../World/Map.md), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2) ) | Creates a new person with the given settings | 
 
 
 ## Fields
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| ActionQueue |  | 
-| AnimateHeldObject |  | 
-| CurrentActions |  | 
-| CurrentPose |  | 
-| EmotionModifiers |  | 
-| FirstName |  | 
-| LastBedSleptIn |  | 
-| LastName |  | 
-| Needs |  | 
-| PersonalityTypes |  | 
-| Portrait |  | 
-| Relationships |  | 
-| Rotation |  | 
-| Skills |  | 
-| WornClothes |  | 
-| WornLayers |  | 
+| ActionQueue | The actions that are currently enqueued to be executed by this person.  Each entry is the action that is enqueued along with a boolean value that represents whether this action was started automatically (true) or manually (false).  Use [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/EnqueueAction(TinyLife/Actions/ActionType,TinyLife/Actions/ActionInfo,System/Boolean,System/Nullable{TinyLife/Actions/ActionVariety},System/Boolean,System/Boolean).md) and [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/CancelAction(TinyLife/Actions/Action,TinyLife/Actions/Action,System/Boolean).md) to modify this list. | 
+| AnimateHeldObject | Whether or not the [GetHeldObject--1](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetHeldObject--1.md) should be animated with this person's movement animation.  Note that this value is not saved to disk, and is reset to true every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame. | 
+| CurrentActions | The actions that are currently being executed by this person.  Use [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/EnqueueAction(TinyLife/Actions/ActionType,TinyLife/Actions/ActionInfo,System/Boolean,System/Nullable{TinyLife/Actions/ActionVariety},System/Boolean,System/Boolean).md) and [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/CancelAction(TinyLife/Actions/Action,TinyLife/Actions/Action,System/Boolean).md) to modify this list. | 
+| CurrentPose | This person's current [Pose](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Pose.md).  Note that this value is not saved to disk, and is reset to [Standing](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Pose.md) every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame. | 
+| EmotionModifiers | The [Instance](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier/Instance.md) objects that are currently applied to this person.  To access this collection efficiently, use [TimeSpan)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/AddEmotion(TinyLife/Emotions/EmotionModifier,System/Int32,System/TimeSpan).md), [EmotionModifier)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/RemoveEmotion(TinyLife/Emotions/EmotionModifier).md) and [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/LowerEmotion(TinyLife/Emotions/EmotionType,System/Single,TinyLife/GameSpeed).md). | 
+| FirstName | This person's first name | 
+| LastBedSleptIn | The id of the last bed [Furniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Furniture.md) that this person has slept in, or [Empty](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md) if no such bed exists | 
+| LastName | This person's last name | 
+| Needs | This person's [Need](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md) data. When this person is instantiated, all of their needs are gathered from [Types](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/NeedType.md) automatically.  To access this collection efficiently, use [NeedType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetNeed(TinyLife/NeedType).md) and [NeedType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetNeedPercentage(TinyLife/NeedType).md). | 
+| PersonalityTypes | The names of the [PersonalityType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/PersonalityType.md) values that this person has.  To access this collection efficiently, use [PersonalityType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/HasPersonality(TinyLife/PersonalityType).md). | 
+| Portrait | The [RenderTarget2D](https://github.com/hargitomi97/sigstat/blob/master/docs/md/Microsoft/Xna/Framework/Graphics/RenderTarget2D.md) that this person's portrait is rendered onto.  This will automatically be updated and can be used for rendering of any kind. | 
+| Relationships | This person's [Relationship](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Relationship.md) data.  To access this collection efficiently, use [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetRelationship(TinyLife/Objects/Person,System/Boolean).md) and [Single)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/ChangeFriendship(TinyLife/Objects/Person,System/Single).md). | 
+| Rotation | The [Direction2](https://github.com/hargitomi97/sigstat/blob/master/docs/md/MLEM/Misc/Direction2.md) that this person is currently facing in | 
+| Skills | This person's [Skill](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/Skill.md) data.  To access this collection efficiently, use [SkillType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetSkill(TinyLife/Skills/SkillType).md), [SkillType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetSkillLevel(TinyLife/Skills/SkillType).md) and [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GainSkill(TinyLife/Skills/SkillType,System/Single,TinyLife/GameSpeed).md). | 
+| WornClothes | The [WornClothes](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that this person is currently wearing on each of their [ClothesLayer](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/ClothesLayer.md)s.  If a person is not wearing any clothes on any given layer, this dictionary will not contain it. | 
+| WornLayers | The [ClothesLayer](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/ClothesLayer.md) flags that represent what layers this person is currently wearing.  Note that this value is not saved to disk, and is reset to ~0 (every layer) every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame. | 
 
 
 ## Properties
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| AllActions |  | 
-| CurrentEmote |  | 
-| CurrentRoom |  | 
-| CurrentRoomDecorativeRating |  | 
-| DrawSize |  | 
-| EmoteTime |  | 
-| Emotion |  | 
-| FullName |  | 
-| Household |  | 
-| IsMoving |  | 
-| Job |  | 
-| LastVisitedLot |  | 
-| LotVisitCooldown |  | 
-| OccupiedActionSpot |  | 
-| OccupiedFurniture |  | 
-| VisualPosition |  | 
+| AllActions | A concatenation of [CurrentActions](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and [ActionQueue](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that represents all actions that the current person has knowledge about | 
+| CurrentEmote | The [Emote](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/Emote.md) that this person is currently displaying.  Use [EmoteCategory)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/DisplayEmote(TinyLife/Actions/EmoteCategory).md) to modify this property. | 
+| CurrentRoom | The [Room](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Room.md) that this person is currently in | 
+| CurrentRoomDecorativeRating | The decorative rating of the [CurrentRoom](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md), resulting from the [DecorativeRating](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/FurnitureType/TypeSettings.md) of the contained furniture | 
+| DrawSize | The size, in draw space pixels, that this person's texture takes up.  This is gathered from the [Body](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/ClothesLayer.md) layer of its texture data. | 
+| EmoteTime | The amount of time left for displaying [CurrentEmote](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md).  Use [EmoteCategory)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/DisplayEmote(TinyLife/Actions/EmoteCategory).md) to modify this property. | 
+| Emotion | The [EmotionType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionType.md) that this person currently has, resulting from their current [EmotionModifiers](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) | 
+| FullName | This person's full name, which is a concatenation of their [FirstName](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and [LastName](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md). | 
+| Household | The [Household](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that this person is a part of | 
+| IsMoving | This property stores whether this person is currently moving.  A person is considered moving when their [Position](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/MapObject.md) has changed since the last update frame. | 
+| Job | The [Job](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that this person currently has.  To edit this value, use [JobType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/SetJob(TinyLife/Goals/JobType).md). | 
+| LastVisitedLot | The [Lot](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Lot.md) that was last visited by this person.  A visited lot is a lot that was actively moved to using [VisitLotAction](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/VisitLotAction.md), [GoHomeAction](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/GoHomeAction.md) or if the person is currently occupying this lot.  To modify this value, use [Lot)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/VisitLot(TinyLife/World/Lot).md). | 
+| LotVisitCooldown | The amount of time that has to pass before this person can visit another lot.  If [LastVisitedLot](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) is set using [Lot)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/VisitLot(TinyLife/World/Lot).md), this value will be set to 2 hours or 4 hours of in-game time, based on whether the visited lot is their home lot or not. | 
+| OccupiedActionSpot | The [ActionSpot](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/ActionSpot.md) of the [OccupiedFurniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that this person is currently occupying.  Note that this value is not saved to disk, and is reset to null every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame.  To edit this value, use [Direction2})](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/OccupyActionSpot(TinyLife/Objects/Furniture,TinyLife/Objects/ActionSpot,System/Boolean,System/Nullable{MLEM/Misc/Direction2}).md). | 
+| OccupiedFurniture | The [Furniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Furniture.md) that this person is currently occupying.  Note that this value is not saved to disk, and is reset to null every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame.  To edit this value, use [Direction2})](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/OccupyActionSpot(TinyLife/Objects/Furniture,TinyLife/Objects/ActionSpot,System/Boolean,System/Nullable{MLEM/Misc/Direction2}).md). | 
+| VisualPosition | The visual position of this person, which is influenced by their [Position](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/MapObject.md) and a visual override that can be set using [Direction2})](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/OccupyActionSpot(TinyLife/Objects/Furniture,TinyLife/Objects/ActionSpot,System/Boolean,System/Nullable{MLEM/Misc/Direction2}).md).  Note that, if changed using [Direction2})](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/OccupyActionSpot(TinyLife/Objects/Furniture,TinyLife/Objects/ActionSpot,System/Boolean,System/Nullable{MLEM/Misc/Direction2}).md), this value is not saved to disk, and is reset to [Position](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/MapObject.md) every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) frame.  Also note that the visual position does not affect collision detection or most interactions. | 
 
 
 ## Methods
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| AddEmotion ( [`EmotionModifier`](./../Emotions/EmotionModifier.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32), [`TimeSpan`](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan) ) |  | 
-| CancelAction ( [`Action`](./../Actions/Action.md), [`Action`](./../Actions/Action.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) |  | 
-| ChangeFriendship ( [`Person`](./Person.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) |  | 
-| ChangeRomance ( [`Person`](./Person.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) |  | 
-| CleanUpForDeletion (  ) |  | 
-| DepleteNeed ( [`NeedType`](./../NeedType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) |  | 
+| AddEmotion ( [`EmotionModifier`](./../Emotions/EmotionModifier.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32), [`TimeSpan`](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan) ) | Adds the given [EmotionModifier](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier.md) with the given intensity and time | 
+| CancelAction ( [`Action`](./../Actions/Action.md), [`Action`](./../Actions/Action.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) | Tries to cancel the given action, removing it from [CurrentActions](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) or [ActionQueue](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) in the process.  If the action in question cannot be canceled, this method returns false. | 
+| ChangeFriendship ( [`Person`](./Person.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) | Changes the [FriendLevel](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Relationship.md)[Relationship](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Relationship.md) wit the given person by the given amount.  Additionally, a friendship [Particle](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Particle.md) is displayed and a [Notifications](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Uis/Notifications.md) is displayed if the friendship type changes. | 
+| ChangeRomance ( [`Person`](./Person.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) | Changes the [RomanceLevel](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Relationship.md)[Relationship](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Relationship.md) wit the given person by the given amount.  Additionally, a romance [Particle](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Particle.md) is displayed. | 
+| CleanUpForDeletion (  ) | Cleans this person's data up to ready this person for deletion.  This removes the person from its [Household](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and removes all [Relationships](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) from other people that are associated with this person. | 
+| DepleteNeed ( [`NeedType`](./../NeedType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) | Depletes this person's [Need](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md) with the given [NeedType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/NeedType.md) by the given amount  Note that, when the "NoNeed" cheat is active, this method does nothing. | 
 | Die ( [`DeathReason`](./Person.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) |  | 
-| DisplayEmote ( [`EmoteCategory`](./../Actions/EmoteCategory.md) ) |  | 
+| DisplayEmote ( [`EmoteCategory`](./../Actions/EmoteCategory.md) ) | Causes this person to display a [Emote](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/Emote.md) over its head for 1 to 3 seconds | 
 | Draw ( [`GameTime`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime), [`SpriteBatch`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2), [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Color`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color)> ) |  | 
-| DrawUi ( [`SpriteBatch`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`Direction2`](./Person.md) ) |  | 
-| EnqueueAction ( [`ActionType`](./../Actions/ActionType.md), [`ActionInfo`](./../Actions/ActionInfo.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`ActionVariety`](./../Actions/ActionVariety.md)>, [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) |  | 
+| DrawUi ( [`SpriteBatch`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`Direction2`](./Person.md) ) | Renders this person on a ui level rather than a world level | 
+| EnqueueAction ( [`ActionType`](./../Actions/ActionType.md), [`ActionInfo`](./../Actions/ActionInfo.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`ActionVariety`](./../Actions/ActionVariety.md)>, [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) | Enqueues the given action into [ActionQueue](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) to be executed later. | 
 | FindPathAsync ( [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point), [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point), [`GetCost`](./Person.md)\<[`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point)>, [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean)> ) |  | 
-| FocusCameraOnEvent (  ) |  | 
-| GainSkill ( [`SkillType`](./../Skills/SkillType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) |  | 
+| FocusCameraOnEvent (  ) | A helper method that causes the game camera to focus on this person if it is relevant.  This person is considered relevant if its [Household](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) is current or if the [CurrentLot](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/MapObject.md) is visible to the [CurrentHousehold](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/GameImpl.md). | 
+| GainSkill ( [`SkillType`](./../Skills/SkillType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) | Causes this person to gain the skill with the given [SkillType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/SkillType.md) and raises it by the given amount.  Note that [PersonalityTypes](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) influence the skinn gain automatically. | 
 | GetCategories ( [`Person`](./Person.md) ) |  | 
-| GetEfficiencyModifier ( [`SkillType`](./../Skills/SkillType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) |  | 
-| GetFreeTalkingSpot ( [`Person`](./Person.md) ) |  | 
-| GetFreeTalkingSpots (  ) |  | 
-| GetHeldActionInfo (  ) |  | 
-| GetHeldObject (  ) |  | 
-| GetHomeLocation (  ) |  | 
+| GetEfficiencyModifier ( [`SkillType`](./../Skills/SkillType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single) ) | Returns a multiplier (which will be close to 1) of how "efficiently" this person currently works and moves.  This value is influenced by the level of the passed `skill` as well as this person's [Emotion](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and [PersonalityTypes](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md). | 
+| GetFreeTalkingSpot ( [`Person`](./Person.md) ) | Returns an [ActionInfo](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/ActionInfo.md) for a location that this person can be talked to from.  This method returns the best possible location from [GetFreeTalkingSpots](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetFreeTalkingSpots.md) as an [ActionInfo](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/ActionInfo.md). | 
+| GetFreeTalkingSpots (  ) | Returns a set of locations, in world space, that this person can be talked to from while standing in its current location | 
+| GetHeldActionInfo (  ) | Returns a [ActionInfo](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/ActionInfo.md) for the [GetHeldObject--1](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetHeldObject--1.md), or null if there is none. | 
+| GetHeldObject (  ) | Returns the [Furniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Furniture.md) that this person is currently holding in their hands.  Note that, if the held object is not of the required type `T`, null is returned. | 
+| GetHomeLocation (  ) | Shorthand method for [Person)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Lot/GetHomeLocation(TinyLife/Objects/Person).md) that returns the home location of this person's [Household](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md)'s lot | 
 | GetHoverInfo (  ) |  | 
-| GetNeed ( [`NeedType`](./../NeedType.md) ) |  | 
-| GetNeedPercentage ( [`NeedType`](./../NeedType.md) ) |  | 
-| GetRelationship ( [`Person`](./Person.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) |  | 
-| GetRelationshipType ( [`Person`](./Person.md) ) |  | 
-| GetSkillLevel ( [`SkillType`](./../Skills/SkillType.md) ) |  | 
-| GetWalkSpeed (  ) |  | 
-| HasEmotionModifier ( [`EmotionModifier`](./../Emotions/EmotionModifier.md) ) |  | 
-| HasPersonality ( [`PersonalityType`](./../PersonalityType.md) ) |  | 
-| HasSkillLevel ( [`SkillType`](./../Skills/SkillType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32) ) |  | 
+| GetNeed ( [`NeedType`](./../NeedType.md) ) | Returns the [Need](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md)[Value](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md) of the given type for this person | 
+| GetNeedPercentage ( [`NeedType`](./../NeedType.md) ) | Returns the [Need](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md)[Percentage](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md) of the given type for this person | 
+| GetRelationship ( [`Person`](./Person.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) | Returns the current relationship level for the given [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md).  Note that this returns this person's [Relationships](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) entry, which might have different values from the passed [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md)'s. | 
+| GetRelationshipType ( [`Person`](./Person.md) ) | Returns the [RelationshipType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/RelationshipType.md) that this person has to the given [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md).  This is a helper method that returns the relationship type of [Boolean)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/GetRelationship(TinyLife/Objects/Person,System/Boolean).md), or [Acquaintances](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/RelationshipType.md) if there is no relationship. | 
+| GetSkillLevel ( [`SkillType`](./../Skills/SkillType.md) ) | Returns the level of the [Skill](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/Skill.md) of the given type that this person has.  If this person does not have the given skill, 0 is returned. | 
+| GetWalkSpeed (  ) | Returns this person's current walk speed, per update frame.  The walk speed is influenced by their [PersonalityTypes](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and [Emotion](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md). | 
+| HasEmotionModifier ( [`EmotionModifier`](./../Emotions/EmotionModifier.md) ) | Returns whether this person has the given [EmotionModifier](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier.md) in their [EmotionModifiers](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) list | 
+| HasPersonality ( [`PersonalityType`](./../PersonalityType.md) ) | Returns whether this person has the given [PersonalityType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/PersonalityType.md) | 
+| HasSkillLevel ( [`SkillType`](./../Skills/SkillType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32) ) | Returns whether this person has a [Skill](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/Skill.md) of the given type and whether its value is high enough. | 
 | Intersects ( [`RectangleF`](./Person.md) ) |  | 
-| IsCloseForTalking ( [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2) ) |  | 
-| LowerEmotion ( [`EmotionType`](./../Emotions/EmotionType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) |  | 
-| OccupyActionSpot ( [`Furniture`](./Furniture.md), [`ActionSpot`](./ActionSpot.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Direction2`](./Person.md)> ) |  | 
-| RemoveEmotion ( [`EmotionModifier`](./../Emotions/EmotionModifier.md) ) |  | 
-| ResetToStatic ( [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) |  | 
-| RestoreNeed ( [`NeedType`](./../NeedType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) |  | 
-| SetHeldObject ( [`FurnitureType`](./FurnitureType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32)[], [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Guid`](https://docs.microsoft.com/en-us/dotnet/api/System.Guid)> ) |  | 
-| SetHeldObject ( [`Furniture`](./Furniture.md) ) |  | 
-| SetJob ( [`JobType`](./../Goals/JobType.md) ) |  | 
-| StopEmoting (  ) |  | 
-| ToCreatedByString (  ) |  | 
+| IsCloseForTalking ( [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2) ) | Returns true if `pos` is considered close enough for talking.  For a person to be close enough for talking, they have to be at least 0.25 and at most 2.5 tiles away. | 
+| LowerEmotion ( [`EmotionType`](./../Emotions/EmotionType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) | Lowers any [EmotionModifiers](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) of the given [EmotionType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionType.md) by the given percentage.  Each modifier's [Time](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier/Instance.md) will be lowered by the percentage of their [TotalTime](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier/Instance.md). | 
+| OccupyActionSpot ( [`Furniture`](./Furniture.md), [`ActionSpot`](./ActionSpot.md), [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean), [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Direction2`](./Person.md)> ) | Causes the given action spot of the given furniture to be marked as occupied.  Optionally, the [VisualPosition](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) can also be changed, causing this person to look as if they were sitting, standing or laying on the furniture.  Note that the values set in this method are reset every [GameSpeed)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person/Update(Microsoft/Xna/Framework/GameTime,System/TimeSpan,TinyLife/GameSpeed).md) call. | 
+| RemoveEmotion ( [`EmotionModifier`](./../Emotions/EmotionModifier.md) ) | Removes the given [EmotionModifier](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Emotions/EmotionModifier.md) from this person's [EmotionModifiers](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) | 
+| ResetToStatic ( [`Boolean`](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) ) | Resets this person to a static version of itself.  This action clears [AllActions](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md), clears the [LastVisitedLot](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md), resets all [Relationships](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) and restores all [Needs](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) to their default value.  This method is used by map and household ex- and imports. | 
+| RestoreNeed ( [`NeedType`](./../NeedType.md), [`Single`](https://docs.microsoft.com/en-us/dotnet/api/System.Single), [`GameSpeed`](./../GameSpeed.md) ) | Restores this person's [Need](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Need.md) of the given type by the given amount | 
+| SetHeldObject ( [`FurnitureType`](./FurnitureType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32)[], [`Nullable`](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[`Guid`](https://docs.microsoft.com/en-us/dotnet/api/System.Guid)> ) | Sets the person's held object to the given furniture type, with the given data, and returns the created instance. | 
+| SetHeldObject ( [`Furniture`](./Furniture.md) ) | Sets this person's held object to the given instance.  Note that this resets the [Furniture](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Furniture.md)'s position to -1, -1. | 
+| SetJob ( [`JobType`](./../Goals/JobType.md) ) | Sets this person's current [Job](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md).  If null is passed, the person's job gets removed. | 
+| StopEmoting (  ) | Causes this person to stop displaying the current emote immediately | 
+| ToCreatedByString (  ) | Returns a string representation of this person using the localized "Created by:" prefix | 
 | Update ( [`GameTime`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime), [`TimeSpan`](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan), [`GameSpeed`](./../GameSpeed.md) ) |  | 
 | Validate (  ) |  | 
-| VisitLot ( [`Lot`](./../World/Lot.md) ) |  | 
+| VisitLot ( [`Lot`](./../World/Lot.md) ) | Marks the given lot as visited, setting [LotVisitCooldown](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) to 4 hours if the lot is the person's home lot, and 2 otherwise  The passed lot is additionally marked as visible using [Lot)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Household/MarkLotVisible(TinyLife/World/Lot).md), | 
 
 
 ## Events
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| OnActionsChanged |  | 
-| OnEmotionModifiersChanged |  | 
-| OnJobChanged |  | 
-| OnNewSkillLearned |  | 
+| OnActionsChanged | An event that is invoked when the [CurrentActions](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) or [ActionQueue](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) of this person changed | 
+| OnEmotionModifiersChanged | An event that is invoked when the [EmotionModifiers](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) change | 
+| OnJobChanged | An event that is invoked when the [Job](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) changes | 
+| OnNewSkillLearned | An event that is invoked when the [Skills](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) list gains a new entry, meaning the person learned a new skill | 
 
 
 ## Static Methods
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| CanWalkHere ( [`Map`](./../World/Map.md), [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point), [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point) ) |  | 
+| CanWalkHere ( [`Map`](./../World/Map.md), [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point), [`Point`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point) ) | Returns whether a [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) can walk between the `currPos` and the `nextPos`.  Note that, since method does not do any pathfinding, the two positions passed have to be adjacent or directly diagonal to each other. | 
 
 

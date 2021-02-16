@@ -18,10 +18,10 @@ Implements [IGenericDataHolder](./Painting.md), [IPricedObject](./../World/IPric
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| Creator |  | 
-| PaintingType |  | 
-| Progress |  | 
-| Quality |  | 
+| Creator | The [Guid](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md) of the [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that created, and is painting this painting.  This value defaults to [Empty](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md), meaning no creator. | 
+| PaintingType | The type of painting that this object displays | 
+| Progress | The progress that has been done on this painting by the [Creator](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Painting.md) so far.  This value defaults to 1, which is 100%. | 
+| Quality | The [Quality](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Painting.md) that this painting has.  This value default to [Average](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/Quality.md), but may be different if there is a [Creator](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Painting.md). | 
 
 
 ## Methods

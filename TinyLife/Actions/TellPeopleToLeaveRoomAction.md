@@ -18,7 +18,7 @@ Implements [IGenericDataHolder](./TellPeopleToLeaveRoomAction.md)
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| ExcludedPeople |  | 
+| ExcludedPeople | A list of [Guid](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md) ids of [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) objects that should not be asked to leave the room | 
 
 
 ## Methods

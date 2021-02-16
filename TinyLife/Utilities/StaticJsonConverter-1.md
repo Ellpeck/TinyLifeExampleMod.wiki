@@ -4,6 +4,8 @@ Namespace: [TinyLife]() > [Utilities]()
 
 Assembly: Tiny Life.dll
 
+## Summary
+A [JsonConverter-1](https://github.com/hargitomi97/sigstat/blob/master/docs/md/Newtonsoft/Json/JsonConverter-1.md) that doesn't actually serialize the object, but instead serializes the name given to it by the underlying [Dictionary-2](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Collections/Generic/Dictionary-2.md).
 
 ## Constructors
 

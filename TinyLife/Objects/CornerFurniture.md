@@ -6,6 +6,8 @@ Assembly: Tiny Life.dll
 
 Implements [IGenericDataHolder](./CornerFurniture.md), [IPricedObject](./../World/IPricedObject.md)
 
+## Summary
+Corner furniture is furniture like [SimpleCounter](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/FurnitureType.md) and [Hedge](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/FurnitureType.md) that automatically connect to their neighbors
 
 ## Constructors
 

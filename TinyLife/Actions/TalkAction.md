@@ -6,6 +6,8 @@ Assembly: Tiny Life.dll
 
 Implements [IGenericDataHolder](./TalkAction.md)
 
+## Summary
+TalkAction is a generic social action with a set of pre-defined parameters.  Things like [PersonalityType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/PersonalityType.md) and [Charisma](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/SkillType.md) automatically influence this interaction's [FriendshipGain](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/TalkAction/TalkSettings.md) and [GoBadlyChance](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/TalkAction/TalkSettings.md).  [TalkSettings)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/TalkAction/Create(System/String,System/Func{TinyLife/Objects/Person,System/Int32},TinyLife/Actions/TalkAction/TalkSettings).md) should be used to create a talk action.
 
 ## Constructors
 

@@ -6,6 +6,8 @@ Assembly: Tiny Life.dll
 
 Implements [IGenericDataHolder](./PathfindAction.md)
 
+## Summary
+A pathfinding action is an action that first finds a path and then allows that path to be traversed.  The pathfinding is done using [AStar2](https://github.com/hargitomi97/sigstat/blob/master/docs/md/MLEM/Pathfinding/AStar2.md).
 
 ## Constructors
 
@@ -18,7 +20,7 @@ Implements [IGenericDataHolder](./PathfindAction.md)
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| Path |  | 
+| Path | The path that this action has found.  WHen [OnPathReady](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/PathfindAction/OnPathReady.md) is called, this has a value. | 
 
 
 ## Methods

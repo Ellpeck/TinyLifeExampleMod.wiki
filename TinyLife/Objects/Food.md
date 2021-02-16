@@ -18,8 +18,8 @@ Implements [IGenericDataHolder](./Food.md), [IPricedObject](./../World/IPricedOb
 
 | Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
 | --- | --- | 
-| FoodLeft |  | 
-| Quality |  | 
+| FoodLeft | The amount of food that this food item has left.  This is set to [FoodAmount](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/FoodType.md) by default | 
+| Quality | The [Quality](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Food.md) of this food item, defaults to [Average](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/Quality.md).  Note that, by default, this property only differs if [Creator](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/FoodTypedItem.md) is set. | 
 
 
 ## Methods
