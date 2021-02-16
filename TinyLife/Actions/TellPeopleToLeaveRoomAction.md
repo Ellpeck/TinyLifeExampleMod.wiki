@@ -9,24 +9,24 @@ Implements [IGenericDataHolder](./TellPeopleToLeaveRoomAction.md)
 
 ## Constructors
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
+| Name | Summary | 
 | --- | --- | 
 | TellPeopleToLeaveRoomAction ( [`ActionType`](./ActionType.md), [`ActionInfo`](./ActionInfo.md) ) |  | 
 
 
 ## Fields
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| ExcludedPeople | A list of [Guid](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md) ids of [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) objects that should not be asked to leave the room | 
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [List](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1)\<[Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid)> | ExcludedPeople | A list of `System.Guid` ids of `TinyLife.Objects.Person` objects that should not be asked to leave the room | 
 
 
 ## Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Initialize (  ) |  | 
-| IsCompleted (  ) |  | 
-| OnCompleted ( [`CompletionType`](./TellPeopleToLeaveRoomAction.md) ) |  | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| void | Initialize (  ) |  | 
+| [CompletionType](./TellPeopleToLeaveRoomAction.md) | IsCompleted (  ) |  | 
+| void | OnCompleted ( [`CompletionType`](./TellPeopleToLeaveRoomAction.md) ) |  | 
 
 

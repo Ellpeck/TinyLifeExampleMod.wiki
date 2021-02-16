@@ -9,8 +9,8 @@ A priced object is an object that has a floating point price value attached to i
 
 ## Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| GetPrice (  ) | Returns the price that this object can be bought or sold for.  Note that, like in the case of the [Painting](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Painting.md), the returned price isn't necessarily the full price that the object can be sold for. Instead, the price returned here should be the price that this object has when bought or sold from the [FurnitureTool](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Tools/FurnitureTool.md) or similar. | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| [Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single) | GetPrice (  ) | Returns the price that this object can be bought or sold for.  Note that, like in the case of the `TinyLife.Objects.Painting`, the returned price isn't necessarily the full price that the object can be sold for. Instead, the price returned here should be the price that this object has when bought or sold from the `TinyLife.Tools.FurnitureTool` or similar. | 
 
 

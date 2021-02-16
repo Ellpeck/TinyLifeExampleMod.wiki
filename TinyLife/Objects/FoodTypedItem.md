@@ -9,24 +9,24 @@ Implements [IGenericDataHolder](./FoodTypedItem.md), [IPricedObject](./../World/
 
 ## Constructors
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
+| Name | Summary | 
 | --- | --- | 
-| FoodTypedItem ( [`Guid`](https://docs.microsoft.com/en-us/dotnet/api/System.Guid), [`FurnitureType`](./FurnitureType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32)[], [`Map`](./../World/Map.md), [`Vector2`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2) ) |  | 
+| FoodTypedItem ( [`Guid`](https://docs.microsoft.com/en-us/dotnet/api/System.Guid), [`FurnitureType`](./FurnitureType.md), [`Int32`](https://docs.microsoft.com/en-us/dotnet/api/System.Int32)[], [`Map`](./../World/Map.md), [`Vector2`](./FoodTypedItem.md) ) |  | 
 
 
 ## Fields
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Creator | The [Guid](https://github.com/hargitomi97/sigstat/blob/master/docs/md/System/Guid.md) of the [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that created this item | 
-| FoodType | The [FoodType](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Skills/FoodType.md) that this food-typed item has | 
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid) | Creator | The `System.Guid` of the `TinyLife.Objects.Person` that created this item | 
+| [FoodType](./../Skills/FoodType.md) | FoodType | The `TinyLife.Skills.FoodType` that this food-typed item has | 
 
 
 ## Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| GetHoverInfo (  ) |  | 
-| Validate (  ) |  | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| [Tooltip](./FoodTypedItem.md) | GetHoverInfo (  ) |  | 
+| [Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) | Validate (  ) |  | 
 
 

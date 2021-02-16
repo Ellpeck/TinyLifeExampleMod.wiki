@@ -4,11 +4,11 @@ Namespace: [TinyLife]() > [Actions]()
 Assembly: Tiny Life.dll
 
 
-A flag enumeration that represents the types of [Emote](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Actions/Emote.md) that are available
+A flag enumeration that represents the types of `TinyLife.Actions.Emote` that are available
 
 ##	Enum
 
-| Value<div><a href="#"><img width=225></a></div> | Name<div><a href="#"><img width=525></a></div> | Summary<div><a href="#"><img width=225></a></div> | 
+| Value | Name | Summary | 
 | --- | --- | --- | 
 | 1 | General | An emote category that represents emotes for general conversations | 
 | 2 | Travel | An emote category that represents travel-related emotes | 

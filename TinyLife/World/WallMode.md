@@ -4,17 +4,17 @@ Namespace: [TinyLife]() > [World]()
 Assembly: Tiny Life.dll
 
 
-This enumeration defines the possible rendering types for [Wallpaper](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Wallpaper.md).  By default, [Full](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/WallMode.md) is rendered, but an [Opening](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Opening.md) can change the type to allow for windows, doors etc.
+This enumeration defines the possible rendering types for `TinyLife.World.Wallpaper`.  By default, `TinyLife.World.WallMode.Full` is rendered, but an `TinyLife.World.Opening` can change the type to allow for windows, doors etc.
 
 ##	Enum
 
-| Value<div><a href="#"><img width=225></a></div> | Name<div><a href="#"><img width=525></a></div> | Summary<div><a href="#"><img width=225></a></div> | 
+| Value | Name | Summary | 
 | --- | --- | --- | 
 | 0 | Full | A wall mode that represents a wall that is rendered in full, without any holes in it | 
 | 1 | SmallWindow | A wall mode that represents a wall with a small, rectanglular window in it | 
 | 2 | Door | A wall mode that represents a wall with a door-shaped hole in it | 
-| 3 | Roof | A wall mode that represents a wall used on the faces of a [Roof](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Roof.md) that are straight | 
-| 4 | RoofGable | A wall mode that represents a wall used on the faces of a [Roof](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Roof.md) that are gabled | 
-| 5 | RoofGableInverse | A wall mode that represents a wall used on the faces of a [Roof](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Roof.md) that are gabled in the opposite direction as [RoofGable](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/WallMode.md) | 
+| 3 | Roof | A wall mode that represents a wall used on the faces of a `TinyLife.World.Roof` that are straight | 
+| 4 | RoofGable | A wall mode that represents a wall used on the faces of a `TinyLife.World.Roof` that are gabled | 
+| 5 | RoofGableInverse | A wall mode that represents a wall used on the faces of a `TinyLife.World.Roof` that are gabled in the opposite direction as `TinyLife.World.WallMode.RoofGable` | 
 
 

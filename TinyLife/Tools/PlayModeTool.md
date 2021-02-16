@@ -7,24 +7,24 @@ Assembly: Tiny Life.dll
 
 ## Constructors
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
+| Name | Summary | 
 | --- | --- | 
 | PlayModeTool (  ) |  | 
 
 
 ## Properties
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| SelectedPerson | Stores the [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) that is currently selected | 
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [Person](./../Objects/Person.md) | SelectedPerson | Stores the `TinyLife.Objects.Person` that is currently selected | 
 
 
 ## Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Closed (  ) |  | 
-| Opened (  ) |  | 
-| Update ( [`GameTime`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime) ) |  | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| void | Closed (  ) |  | 
+| void | Opened (  ) |  | 
+| void | Update ( [`GameTime`](./PlayModeTool.md) ) |  | 
 
 

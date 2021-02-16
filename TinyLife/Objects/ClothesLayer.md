@@ -4,11 +4,11 @@ Namespace: [TinyLife]() > [Objects]()
 Assembly: Tiny Life.dll
 
 
-A flag enumeration that defines a set of layers that a [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md)'s [Clothes](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Clothes.md) are rendered with.  The ordering is based on the order that these should be drawn in.
+A flag enumeration that defines a set of layers that a `TinyLife.Objects.Person`'s `TinyLife.Objects.Clothes` are rendered with.  The ordering is based on the order that these should be drawn in.
 
 ##	Enum
 
-| Value<div><a href="#"><img width=225></a></div> | Name<div><a href="#"><img width=525></a></div> | Summary<div><a href="#"><img width=225></a></div> | 
+| Value | Name | Summary | 
 | --- | --- | --- | 
 | 1 | Body | A clothes layer for the body (the person's skin) itself | 
 | 2 | Eyes | A clothes layer for eyes | 

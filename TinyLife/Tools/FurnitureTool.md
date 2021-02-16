@@ -7,19 +7,19 @@ Assembly: Tiny Life.dll
 
 ## Constructors
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
+| Name | Summary | 
 | --- | --- | 
 | FurnitureTool (  ) |  | 
 
 
 ## Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Draw ( [`GameTime`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime), [`SpriteBatch`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch) ) |  | 
-| ForceWallsUp (  ) |  | 
-| GetMouseCursor (  ) |  | 
-| ShouldHighlightSelectedObject (  ) |  | 
-| Update ( [`GameTime`](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime) ) |  | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| void | Draw ( [`GameTime`](./FurnitureTool.md), [`SpriteBatch`](./FurnitureTool.md) ) |  | 
+| [Nullable](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1)\<[WallDisplay](./../WallDisplay.md)> | ForceWallsUp (  ) |  | 
+| [CursorType](./../Uis/CursorType.md) | GetMouseCursor (  ) |  | 
+| [Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean) | ShouldHighlightSelectedObject (  ) |  | 
+| void | Update ( [`GameTime`](./FurnitureTool.md) ) |  | 
 
 

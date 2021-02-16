@@ -5,20 +5,20 @@ Namespace: [TinyLife]() > [World]()
 Assembly: Tiny Life.dll
 
 ## Summary
-This class represents an exported version of a [Household](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Household.md), storing all of the [Map](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/World/Map.md)-independent data.
+This class represents an exported version of a `TinyLife.World.Household`, storing all of the `TinyLife.World.Map`-independent data.
 
 ## Constructors
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
+| Name | Summary | 
 | --- | --- | 
 | ExportedHousehold (  ) |  | 
 
 
 ## Fields
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Members | The [Person](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Objects/Person.md) instances that are members of this household | 
-| Money | The money that this household has | 
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [List](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1)\<[Person](./../Objects/Person.md)> | Members | The `TinyLife.Objects.Person` instances that are members of this household | 
+| [Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single) | Money | The money that this household has | 
 
 
