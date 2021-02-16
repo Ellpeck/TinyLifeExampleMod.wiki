@@ -9,17 +9,17 @@ A class that houses the currently loaded language as well as allows for switchin
 
 ## Static Fields
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| LanguageNames | A list of the full names of all of the languages that the game supports | 
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [Dictionary](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2)\<[String](https://docs.microsoft.com/en-us/dotnet/api/System.String), [String](https://docs.microsoft.com/en-us/dotnet/api/System.String)> | LanguageNames | A list of the full names of all of the languages that the game supports | 
 
 
 ## Static Methods
 
-| Name<div><a href="#"><img width=225></a></div> | Summary<div><a href="#"><img width=525></a></div> | 
-| --- | --- | 
-| Get ( [`LnCategory`](./LnCategory.md), [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String) ) | Gets a localized string in the given category with the given key.  If the localization is not found, the key, surrounded by question marks, is returned instead. | 
-| Get ( [`LnCategory`](./LnCategory.md), [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String), [`Object`](https://docs.microsoft.com/en-us/dotnet/api/System.Object)[] ) | Gets a localized string in the given category with the given key.  If the localization is not found, the key, surrounded by question marks, is returned instead. | 
-| SetLanguage ( [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String) ) | Switches the current language to the language given.  Note that, for most ui elements to update, they have to be re-created. | 
+| Return | Name | Summary | 
+| --- | --- | --- | 
+| [String](https://docs.microsoft.com/en-us/dotnet/api/System.String) | Get ( [`LnCategory`](./LnCategory.md), [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String) ) | Gets a localized string in the given category with the given key.  If the localization is not found, the key, surrounded by question marks, is returned instead. | 
+| [String](https://docs.microsoft.com/en-us/dotnet/api/System.String) | Get ( [`LnCategory`](./LnCategory.md), [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String), [`Object`](https://docs.microsoft.com/en-us/dotnet/api/System.Object)[] ) | Gets a localized string in the given category with the given key.  If the localization is not found, the key, surrounded by question marks, is returned instead. | 
+| void | SetLanguage ( [`String`](https://docs.microsoft.com/en-us/dotnet/api/System.String) ) | Switches the current language to the language given.  Note that, for most ui elements to update, they have to be re-created. | 
 
 

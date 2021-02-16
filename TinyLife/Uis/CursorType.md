@@ -4,11 +4,11 @@ Namespace: [TinyLife]() > [Uis]()
 Assembly: Tiny Life.dll
 
 
-An enumeration that defines types of cursor graphics that can be set using [CursorType)](https://github.com/hargitomi97/sigstat/blob/master/docs/md/TinyLife/Uis/Cursor/SetCursor(TinyLife/Uis/CursorType).md)
+An enumeration that defines types of cursor graphics that can be set using `TinyLife.Uis.Cursor.SetCursor(TinyLife.Uis.CursorType)`
 
 ##	Enum
 
-| Value<div><a href="#"><img width=225></a></div> | Name<div><a href="#"><img width=525></a></div> | Summary<div><a href="#"><img width=225></a></div> | 
+| Value | Name | Summary | 
 | --- | --- | --- | 
 | 0 | None | No cursor | 
 | 1 | Default | The default cursor graphic, which is just an arrow | 
