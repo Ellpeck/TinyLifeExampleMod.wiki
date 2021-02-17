@@ -1,0 +1,16 @@
+#### [Tiny Life](./Home.md 'Home')
+## TinyLife.Tools Namespace
+### Classes
+- [FurniturePlacer](./FurniturePlacer.md 'TinyLife.Tools.FurniturePlacer')
+- [FurnitureTool](./FurnitureTool.md 'TinyLife.Tools.FurnitureTool')
+- [LotTool](./LotTool.md 'TinyLife.Tools.LotTool')
+- [MoveLotTool](./MoveLotTool.md 'TinyLife.Tools.MoveLotTool')
+- [MoveTool](./MoveTool.md 'TinyLife.Tools.MoveTool')
+- [OpeningTool](./OpeningTool.md 'TinyLife.Tools.OpeningTool')
+- [PlayModeTool](./PlayModeTool.md 'TinyLife.Tools.PlayModeTool')
+- [RemoveTool](./RemoveTool.md 'TinyLife.Tools.RemoveTool')
+- [RoofTool](./RoofTool.md 'TinyLife.Tools.RoofTool')
+- [TileTool](./TileTool.md 'TinyLife.Tools.TileTool')
+- [Tool](./Tool.md 'TinyLife.Tools.Tool')
+- [WallpaperTool](./WallpaperTool.md 'TinyLife.Tools.WallpaperTool')
+- [WallTool](./WallTool.md 'TinyLife.Tools.WallTool')

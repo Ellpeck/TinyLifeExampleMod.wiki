@@ -1,0 +1,16 @@
+#### [Tiny Life](./Home.md 'Home')
+### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[WalkAction](./WalkAction.md 'TinyLife.Actions.WalkAction')
+## WalkAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
+```csharp
+public override void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
+```
+#### Parameters
+<a name='TinyLife-Actions-WalkAction-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+  
+<a name='TinyLife-Actions-WalkAction-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-passedInGame'></a>
+`passedInGame` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+  
+<a name='TinyLife-Actions-WalkAction-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
+`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+  
