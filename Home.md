@@ -1,1 +1,13 @@
-Welcome to the TinyLifeExampleMod wiki!
+#### [Tiny Life](./Home.md 'Home')
+### Namespaces
+- [TinyLife](./TinyLife.md 'TinyLife')
+- [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions')
+- [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions')
+- [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals')
+- [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods')
+- [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects')
+- [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills')
+- [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools')
+- [TinyLife.Uis](./TinyLife-Uis.md 'TinyLife.Uis')
+- [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities')
+- [TinyLife.World](./TinyLife-World.md 'TinyLife.World')
