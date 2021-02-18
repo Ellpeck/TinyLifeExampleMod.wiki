@@ -15,5 +15,4 @@
 - [GenealogyType](GenealogyType 'TinyLife.GenealogyType')
 - [LnCategory](LnCategory 'TinyLife.LnCategory')
 - [RelationshipType](RelationshipType 'TinyLife.RelationshipType')
-- [Set](Set 'TinyLife.Set')
 - [WallDisplay](WallDisplay 'TinyLife.WallDisplay')
