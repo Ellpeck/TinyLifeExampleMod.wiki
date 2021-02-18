@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Localization](./Localization.md 'TinyLife.Localization')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Localization](Localization 'TinyLife.Localization')
 ## Localization.SetLanguage(string) Method
 Switches the current language to the language given.  
 Note that, for most ui elements to update, they have to be re-created.  

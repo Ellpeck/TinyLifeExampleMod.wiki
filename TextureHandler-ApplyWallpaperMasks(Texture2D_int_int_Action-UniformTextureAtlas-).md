@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[TextureHandler](./TextureHandler.md 'TinyLife.Utilities.TextureHandler')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[TextureHandler](TextureHandler 'TinyLife.Utilities.TextureHandler')
 ## TextureHandler.ApplyWallpaperMasks(Microsoft.Xna.Framework.Graphics.Texture2D, int, int, System.Action&lt;MLEM.Textures.UniformTextureAtlas&gt;) Method
-Applies the game's predefined wallpaper maskings (based on [WallMode](./WallMode.md 'TinyLife.World.WallMode')) to the given wallpaper texture.  
-When adding custom [Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper') types, this method should be used.  
+Applies the game's predefined wallpaper maskings (based on [WallMode](WallMode 'TinyLife.World.WallMode')) to the given wallpaper texture.  
+When adding custom [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper') types, this method should be used.  
 Note that, as part of this method, the resulting texture is implicitly added onto the game's [MLEM.Data.RuntimeTexturePacker](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Data.RuntimeTexturePacker 'MLEM.Data.RuntimeTexturePacker').  
 ```csharp
 public static void ApplyWallpaperMasks(Microsoft.Xna.Framework.Graphics.Texture2D wallpapers, int regionAmountX, int regionAmountY, System.Action<MLEM.Textures.UniformTextureAtlas> result);

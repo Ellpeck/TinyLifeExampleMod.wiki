@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[Skill](./Skill.md 'TinyLife.Skills.Skill')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[Skill](Skill 'TinyLife.Skills.Skill')
 ## Skill.PointPercentage Property
-The percentage of [PointsToNextLevel](./Skill-PointsToNextLevel.md 'TinyLife.Skills.Skill.PointsToNextLevel') out of the required [GetRequiredPointsToNextLevel()](./Skill-GetRequiredPointsToNextLevel().md 'TinyLife.Skills.Skill.GetRequiredPointsToNextLevel()').  
+The percentage of [PointsToNextLevel](Skill-PointsToNextLevel 'TinyLife.Skills.Skill.PointsToNextLevel') out of the required [GetRequiredPointsToNextLevel()](Skill-GetRequiredPointsToNextLevel() 'TinyLife.Skills.Skill.GetRequiredPointsToNextLevel()').  
 Obviously, this value goes between 0 and 1.  
 ```csharp
 public float PointPercentage { get; }

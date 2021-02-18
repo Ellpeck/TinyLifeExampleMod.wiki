@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[Events](./Events.md 'TinyLife.Mods.Events')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[Events](Events 'TinyLife.Mods.Events')
 ## Events.UpdateEvent&lt;T&gt;(T, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase) Delegate
 A delegate used by events that are invoked when something is updated  
 ```csharp
@@ -24,10 +24,10 @@ The game's current time
 The amount of time that has passed, in in-game time  
   
 <a name='TinyLife-Mods-Events-UpdateEvent-T-(T_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_TinyLife-Mods-EventPhase)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's current speed  
   
 <a name='TinyLife-Mods-Events-UpdateEvent-T-(T_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_TinyLife-Mods-EventPhase)-phase'></a>
-`phase` [EventPhase](./EventPhase.md 'TinyLife.Mods.EventPhase')  
-The [EventPhase](./EventPhase.md 'TinyLife.Mods.EventPhase') of this event  
+`phase` [EventPhase](EventPhase 'TinyLife.Mods.EventPhase')  
+The [EventPhase](EventPhase 'TinyLife.Mods.EventPhase') of this event  
   

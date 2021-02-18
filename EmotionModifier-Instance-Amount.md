@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier').[EmotionModifier.Instance](./EmotionModifier-Instance.md 'TinyLife.Emotions.EmotionModifier.Instance')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier').[EmotionModifier.Instance](EmotionModifier-Instance 'TinyLife.Emotions.EmotionModifier.Instance')
 ## EmotionModifier.Instance.Amount Field
-The amount that this emotion modifier's [Type](./EmotionModifier-Instance-Type.md 'TinyLife.Emotions.EmotionModifier.Instance.Type') has  
+The amount that this emotion modifier's [Type](EmotionModifier-Instance-Type 'TinyLife.Emotions.EmotionModifier.Instance.Type') has  
 ```csharp
 public readonly int Amount;
 ```

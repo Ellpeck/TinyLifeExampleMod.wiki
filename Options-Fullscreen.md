@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.Fullscreen Field
 Whether the game is currently in fullscreen mode  
 ```csharp

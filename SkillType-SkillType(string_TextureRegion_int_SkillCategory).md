@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[SkillType](./SkillType.md 'TinyLife.Skills.SkillType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[SkillType](SkillType 'TinyLife.Skills.SkillType')
 ## SkillType(string, MLEM.Textures.TextureRegion, int, TinyLife.Skills.SkillCategory) Constructor
 Creates a new skill type with the given settings  
 ```csharp
@@ -19,6 +19,6 @@ The skill's icon
 The skill's maximum level. Should be 5 or 10 for consistency.  
   
 <a name='TinyLife-Skills-SkillType-SkillType(string_MLEM-Textures-TextureRegion_int_TinyLife-Skills-SkillCategory)-categories'></a>
-`categories` [SkillCategory](./SkillCategory.md 'TinyLife.Skills.SkillCategory')  
+`categories` [SkillCategory](SkillCategory 'TinyLife.Skills.SkillCategory')  
 A combined flag of categories that this skill has  
   

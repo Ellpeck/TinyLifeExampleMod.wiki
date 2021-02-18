@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Room](./Room.md 'TinyLife.World.Room')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Room](Room 'TinyLife.World.Room')
 ## Room.GetDecorativeRating() Method
-Returns the combined decorative rating of all of the [Furniture](./Furniture.md 'TinyLife.Objects.Furniture') in this room.  
-This method uses the [DecorativeRating](./FurnitureType-TypeSettings-DecorativeRating.md 'TinyLife.Objects.FurnitureType.TypeSettings.DecorativeRating') function.  
+Returns the combined decorative rating of all of the [Furniture](Furniture 'TinyLife.Objects.Furniture') in this room.  
+This method uses the [DecorativeRating](FurnitureType-TypeSettings-DecorativeRating 'TinyLife.Objects.FurnitureType.TypeSettings.DecorativeRating') function.  
 ```csharp
 public int GetDecorativeRating();
 ```

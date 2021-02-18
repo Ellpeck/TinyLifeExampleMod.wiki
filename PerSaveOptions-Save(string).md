@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PerSaveOptions](./PerSaveOptions.md 'TinyLife.PerSaveOptions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PerSaveOptions](PerSaveOptions 'TinyLife.PerSaveOptions')
 ## PerSaveOptions.Save(string) Method
 Applies the currently selected options of this instance to the game  
 ```csharp

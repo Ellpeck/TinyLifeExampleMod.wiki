@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Tile](./Tile.md 'TinyLife.World.Tile')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Tile](Tile 'TinyLife.World.Tile')
 ## Tile.Height Field
 The height of each tile, in pixels  
 ```csharp

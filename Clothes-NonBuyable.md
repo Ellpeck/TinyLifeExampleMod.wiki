@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Clothes](./Clothes.md 'TinyLife.Objects.Clothes')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Clothes](Clothes 'TinyLife.Objects.Clothes')
 ## Clothes.NonBuyable Field
 This value determines whether this clothes item can be bought in the character creator.  
-If this value is false, the only way for this clothes item to be visible in the character creator is by adding it to the [ClothesStorage](./Household-ClothesStorage.md 'TinyLife.World.Household.ClothesStorage').  
+If this value is false, the only way for this clothes item to be visible in the character creator is by adding it to the [ClothesStorage](Household-ClothesStorage 'TinyLife.World.Household.ClothesStorage').  
 ```csharp
 public readonly bool NonBuyable;
 ```

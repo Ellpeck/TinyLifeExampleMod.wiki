@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.IsRoad(Microsoft.Xna.Framework.Point) Method
 Returns whether the given position contains a road.  
-This doesn't query road tiles, but it queries for road markers added by [AddRoad(Microsoft.Xna.Framework.Point)](./Map-AddRoad(Point).md 'TinyLife.World.Map.AddRoad(Microsoft.Xna.Framework.Point)').  
+This doesn't query road tiles, but it queries for road markers added by [AddRoad(Microsoft.Xna.Framework.Point)](Map-AddRoad(Point) 'TinyLife.World.Map.AddRoad(Microsoft.Xna.Framework.Point)').  
 ```csharp
 public bool IsRoad(Microsoft.Xna.Framework.Point pos);
 ```

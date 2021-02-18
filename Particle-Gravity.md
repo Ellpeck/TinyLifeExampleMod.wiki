@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.Gravity Field
-The amount that this particle's [Motion](./Particle-Motion.md 'TinyLife.Objects.Particle.Motion') should be modified by each update frame.  
-This value only has an effect if [GroundLevel](./Particle-GroundLevel.md 'TinyLife.Objects.Particle.GroundLevel') is set.  
+The amount that this particle's [Motion](Particle-Motion 'TinyLife.Objects.Particle.Motion') should be modified by each update frame.  
+This value only has an effect if [GroundLevel](Particle-GroundLevel 'TinyLife.Objects.Particle.GroundLevel') is set.  
 ```csharp
 public float Gravity;
 ```

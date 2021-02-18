@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.CompletionType Enum
-An enumeration that represents the various states that an [Action](./Action.md 'TinyLife.Actions.Action') can be in.  
+An enumeration that represents the various states that an [Action](Action 'TinyLife.Actions.Action') can be in.  
 ```csharp
 public enum Action.CompletionType
 ```

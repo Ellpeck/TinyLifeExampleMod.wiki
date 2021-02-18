@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.BuildModeButton(string, MLEM.Ui.Elements.Element.GenericCallback, MLEM.Ui.Elements.Element.DrawCallback, float, MLEM.Textures.TextureRegion, TinyLife.LnCategory, System.Collections.Generic.IEnumerable&lt;string&gt;) Method
 Creates a new [MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button') in the style of each build mode content button, like the ones that display the furniture that can be bought.  
 ```csharp
@@ -27,8 +27,8 @@ The price that should be displayed for this object
 The build mode category icon of this object  
   
 <a name='TinyLife-Tools-Tool-BuildModeButton(string_MLEM-Ui-Elements-Element-GenericCallback_MLEM-Ui-Elements-Element-DrawCallback_float_MLEM-Textures-TextureRegion_TinyLife-LnCategory_System-Collections-Generic-IEnumerable-string-)-category'></a>
-`category` [LnCategory](./LnCategory.md 'TinyLife.LnCategory')  
-The localization category that should be used to localize [name](#TinyLife-Tools-Tool-BuildModeButton(string_MLEM-Ui-Elements-Element-GenericCallback_MLEM-Ui-Elements-Element-DrawCallback_float_MLEM-Textures-TextureRegion_TinyLife-LnCategory_System-Collections-Generic-IEnumerable-string-)-name 'TinyLife.Tools.Tool.BuildModeButton(string, MLEM.Ui.Elements.Element.GenericCallback, MLEM.Ui.Elements.Element.DrawCallback, float, MLEM.Textures.TextureRegion, TinyLife.LnCategory, System.Collections.Generic.IEnumerable&lt;string&gt;).name'), defaults to [BuildMode](./LnCategory.md#LnCategory-BuildMode 'TinyLife.LnCategory.BuildMode')  
+`category` [LnCategory](LnCategory 'TinyLife.LnCategory')  
+The localization category that should be used to localize [name](#TinyLife-Tools-Tool-BuildModeButton(string_MLEM-Ui-Elements-Element-GenericCallback_MLEM-Ui-Elements-Element-DrawCallback_float_MLEM-Textures-TextureRegion_TinyLife-LnCategory_System-Collections-Generic-IEnumerable-string-)-name 'TinyLife.Tools.Tool.BuildModeButton(string, MLEM.Ui.Elements.Element.GenericCallback, MLEM.Ui.Elements.Element.DrawCallback, float, MLEM.Textures.TextureRegion, TinyLife.LnCategory, System.Collections.Generic.IEnumerable&lt;string&gt;).name'), defaults to [BuildMode](LnCategory#LnCategory-BuildMode 'TinyLife.LnCategory.BuildMode')  
   
 <a name='TinyLife-Tools-Tool-BuildModeButton(string_MLEM-Ui-Elements-Element-GenericCallback_MLEM-Ui-Elements-Element-DrawCallback_float_MLEM-Textures-TextureRegion_TinyLife-LnCategory_System-Collections-Generic-IEnumerable-string-)-description'></a>
 `description` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  

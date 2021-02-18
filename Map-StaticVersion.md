@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.StaticVersion Property
 The static version of this map.  
 When a new save file is created, a static version of each map is loaded and used as the save file's basis.  

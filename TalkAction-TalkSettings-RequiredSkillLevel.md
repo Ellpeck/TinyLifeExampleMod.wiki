@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[TalkAction](./TalkAction.md 'TinyLife.Actions.TalkAction').[TalkAction.TalkSettings](./TalkAction-TalkSettings.md 'TinyLife.Actions.TalkAction.TalkSettings')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[TalkAction](TalkAction 'TinyLife.Actions.TalkAction').[TalkAction.TalkSettings](TalkAction-TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings')
 ## TalkAction.TalkSettings.RequiredSkillLevel Field
-The skill level of [RequiredSkill](./TalkAction-TalkSettings-RequiredSkill.md 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') that is required for this action to be available  
+The skill level of [RequiredSkill](TalkAction-TalkSettings-RequiredSkill 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') that is required for this action to be available  
 ```csharp
 public int RequiredSkillLevel;
 ```

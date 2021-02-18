@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.RemoveEmotion(TinyLife.Emotions.EmotionModifier) Method
-Removes the given [EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier') from this person's [EmotionModifiers](./Person-EmotionModifiers.md 'TinyLife.Objects.Person.EmotionModifiers')  
+Removes the given [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') from this person's [EmotionModifiers](Person-EmotionModifiers 'TinyLife.Objects.Person.EmotionModifiers')  
 ```csharp
 public bool RemoveEmotion(TinyLife.Emotions.EmotionModifier type);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-RemoveEmotion(TinyLife-Emotions-EmotionModifier)-type'></a>
-`type` [EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier')  
+`type` [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')  
 The type of emotion to remove  
   
 #### Returns

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[Mod](./Mod.md 'TinyLife.Mods.Mod')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[Mod](Mod 'TinyLife.Mods.Mod')
 ## Mod.Initialize(ExtremelySimpleLogger.Logger, MLEM.Data.Content.RawContentManager, MLEM.Data.RuntimeTexturePacker) Method
 Initialize the data for this mod, including textures, sounds and other data.  
 The [MLEM.Data.Content.RawContentManager](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Data.Content.RawContentManager 'MLEM.Data.Content.RawContentManager') is a variation of MonoGame's [Microsoft.Xna.Framework.Content.ContentManager](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Content.ContentManager 'Microsoft.Xna.Framework.Content.ContentManager') and should be used to load mod content.  

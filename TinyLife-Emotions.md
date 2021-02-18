@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
+#### [Tiny Life](Home 'Home')
 ## TinyLife.Emotions Namespace
 ### Classes
-- [EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier')
-- [EmotionModifier.Instance](./EmotionModifier-Instance.md 'TinyLife.Emotions.EmotionModifier.Instance')
-- [EmotionType](./EmotionType.md 'TinyLife.Emotions.EmotionType')
+- [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')
+- [EmotionModifier.Instance](EmotionModifier-Instance 'TinyLife.Emotions.EmotionModifier.Instance')
+- [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
 ### Enums
-- [EmotionType.TypeCategory](./EmotionType-TypeCategory.md 'TinyLife.Emotions.EmotionType.TypeCategory')
+- [EmotionType.TypeCategory](EmotionType-TypeCategory 'TinyLife.Emotions.EmotionType.TypeCategory')

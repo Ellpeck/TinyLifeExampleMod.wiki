@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Room](./Room.md 'TinyLife.World.Room')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Room](Room 'TinyLife.World.Room')
 ## Room.Tiles Field
-A set of [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point') positions on the [Map](./Room-Map.md 'TinyLife.World.Room.Map') that are contained in this room  
+A set of [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point') positions on the [Map](Room-Map 'TinyLife.World.Room.Map') that are contained in this room  
 ```csharp
 public readonly HashSet<Point> Tiles;
 ```

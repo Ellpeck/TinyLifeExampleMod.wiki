@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PerSaveOptions](./PerSaveOptions.md 'TinyLife.PerSaveOptions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PerSaveOptions](PerSaveOptions 'TinyLife.PerSaveOptions')
 ## PerSaveOptions.Load(string) Method
-Loads the options from the default options file path and stores them in [Instance](./PerSaveOptions-Instance.md 'TinyLife.PerSaveOptions.Instance').  
+Loads the options from the default options file path and stores them in [Instance](PerSaveOptions-Instance 'TinyLife.PerSaveOptions.Instance').  
 If there are no options in the default options file, a new instance is created.  
 ```csharp
 public static void Load(string save);

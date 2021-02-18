@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[JobType](./JobType.md 'TinyLife.Goals.JobType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[JobType](JobType 'TinyLife.Goals.JobType')
 ## JobType.Name Field
 The name of this job type  
 ```csharp

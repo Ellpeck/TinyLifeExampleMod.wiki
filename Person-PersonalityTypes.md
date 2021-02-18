@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.PersonalityTypes Field
-The names of the [PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType') values that this person has.  
-To access this collection efficiently, use [HasPersonality(TinyLife.PersonalityType)](./Person-HasPersonality(PersonalityType).md 'TinyLife.Objects.Person.HasPersonality(TinyLife.PersonalityType)').  
+The names of the [PersonalityType](PersonalityType 'TinyLife.PersonalityType') values that this person has.  
+To access this collection efficiently, use [HasPersonality(TinyLife.PersonalityType)](Person-HasPersonality(PersonalityType) 'TinyLife.Objects.Person.HasPersonality(TinyLife.PersonalityType)').  
 ```csharp
 public readonly HashSet<string> PersonalityTypes;
 ```

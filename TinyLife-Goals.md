@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
+#### [Tiny Life](Home 'Home')
 ## TinyLife.Goals Namespace
 ### Classes
-- [Job](./Job.md 'TinyLife.Goals.Job')
-- [JobType](./JobType.md 'TinyLife.Goals.JobType')
+- [Job](Job 'TinyLife.Goals.Job')
+- [JobType](JobType 'TinyLife.Goals.JobType')

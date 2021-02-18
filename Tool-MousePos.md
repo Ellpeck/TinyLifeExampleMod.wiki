@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.MousePos Field
 The position of the mouse in world coordinates.  
-This position is set every [Update(Microsoft.Xna.Framework.GameTime)](./Tool-Update(GameTime).md 'TinyLife.Tools.Tool.Update(Microsoft.Xna.Framework.GameTime)') call.  
+This position is set every [Update(Microsoft.Xna.Framework.GameTime)](Tool-Update(GameTime) 'TinyLife.Tools.Tool.Update(Microsoft.Xna.Framework.GameTime)') call.  
 ```csharp
 protected Vector2 MousePos;
 ```

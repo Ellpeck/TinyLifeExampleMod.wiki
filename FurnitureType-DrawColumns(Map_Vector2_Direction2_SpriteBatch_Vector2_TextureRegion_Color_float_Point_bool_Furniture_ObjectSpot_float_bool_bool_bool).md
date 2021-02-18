@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.DrawColumns(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, MLEM.Textures.TextureRegion, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Point, bool, TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, float, bool, bool, bool) Method
 Draws the given texture region in columns, which allows for depth calculation in isometric view to be possible.  
 Bigger objects, including all furniture, are drawn in this matter.  
@@ -8,7 +8,7 @@ public static void DrawColumns(TinyLife.World.Map map, Microsoft.Xna.Framework.V
 ```
 #### Parameters
 <a name='TinyLife-Objects-FurnitureType-DrawColumns(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_float_Microsoft-Xna-Framework-Point_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool_bool_bool)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map that the object is on  
   
 <a name='TinyLife-Objects-FurnitureType-DrawColumns(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_float_Microsoft-Xna-Framework-Point_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool_bool_bool)-position'></a>
@@ -48,11 +48,11 @@ The size, in tiles, that this object has
 Whether or not the object should be translated by the texture's pivot point  
   
 <a name='TinyLife-Objects-FurnitureType-DrawColumns(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_float_Microsoft-Xna-Framework-Point_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool_bool_bool)-parent'></a>
-`parent` [Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+`parent` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The object's parent object  
   
 <a name='TinyLife-Objects-FurnitureType-DrawColumns(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_float_Microsoft-Xna-Framework-Point_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool_bool_bool)-spot'></a>
-`spot` [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+`spot` [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 The object's parent spot  
   
 <a name='TinyLife-Objects-FurnitureType-DrawColumns(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_float_Microsoft-Xna-Framework-Point_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool_bool_bool)-depthOffset'></a>

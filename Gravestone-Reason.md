@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Gravestone](./Gravestone.md 'TinyLife.Objects.Gravestone')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Gravestone](Gravestone 'TinyLife.Objects.Gravestone')
 ## Gravestone.Reason Field
-The [Person.DeathReason](./Person-DeathReason.md 'TinyLife.Objects.Person.DeathReason') for this gravestone's [DeadPerson](./Gravestone-DeadPerson.md 'TinyLife.Objects.Gravestone.DeadPerson')'s death  
+The [Person.DeathReason](Person-DeathReason 'TinyLife.Objects.Person.DeathReason') for this gravestone's [DeadPerson](Gravestone-DeadPerson 'TinyLife.Objects.Gravestone.DeadPerson')'s death  
 ```csharp
 public DeathReason Reason;
 ```
 #### Field Value
-[Person.DeathReason](./Person-DeathReason.md 'TinyLife.Objects.Person.DeathReason')  
+[Person.DeathReason](Person-DeathReason 'TinyLife.Objects.Person.DeathReason')  

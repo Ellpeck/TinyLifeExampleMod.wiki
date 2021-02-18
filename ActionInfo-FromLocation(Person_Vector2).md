@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')
 ## ActionInfo.FromLocation(TinyLife.Objects.Person, Microsoft.Xna.Framework.Vector2) Method
-Returns a new [ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo') based on the given location (and no objects)  
+Returns a new [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') based on the given location (and no objects)  
 ```csharp
 public static TinyLife.Actions.ActionInfo FromLocation(TinyLife.Objects.Person person, Microsoft.Xna.Framework.Vector2 location);
 ```
 #### Parameters
 <a name='TinyLife-Actions-ActionInfo-FromLocation(TinyLife-Objects-Person_Microsoft-Xna-Framework-Vector2)-person'></a>
-`person` [Person](./Person.md 'TinyLife.Objects.Person')  
+`person` [Person](Person 'TinyLife.Objects.Person')  
 The person that this action info should be related to  
   
 <a name='TinyLife-Actions-ActionInfo-FromLocation(TinyLife-Objects-Person_Microsoft-Xna-Framework-Vector2)-location'></a>
@@ -15,5 +15,5 @@ The person that this action info should be related to
 The location that this action info should have  
   
 #### Returns
-[ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo')  
+[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 A new action info with the given data  

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.Position Property
-The position on the [Map](./MapObject-Map.md 'TinyLife.Objects.MapObject.Map') of this object.  
+The position on the [Map](MapObject-Map 'TinyLife.Objects.MapObject.Map') of this object.  
 If this is set to -1, -1, that is usually an indicator that the object is currently not in the world.  
 ```csharp
 public Microsoft.Xna.Framework.Vector2 Position { get; set; }

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Household](./Household.md 'TinyLife.World.Household')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Household](Household 'TinyLife.World.Household')
 ## Household.HasMember(System.Guid) Method
-Returns whether the given person [Id](./MapObject-Id.md 'TinyLife.Objects.MapObject.Id') is a part of this household  
+Returns whether the given person [Id](MapObject-Id 'TinyLife.Objects.MapObject.Id') is a part of this household  
 ```csharp
 public bool HasMember(System.Guid id);
 ```

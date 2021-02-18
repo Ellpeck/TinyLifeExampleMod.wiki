@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[IUpdatingObject](./IUpdatingObject.md 'TinyLife.Objects.IUpdatingObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[IUpdatingObject](IUpdatingObject 'TinyLife.Objects.IUpdatingObject')
 ## IUpdatingObject.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
-The update method, which is called every update frame by the underlying [Map](./Map.md 'TinyLife.World.Map')  
+The update method, which is called every update frame by the underlying [Map](Map 'TinyLife.World.Map')  
 ```csharp
 void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```
@@ -15,6 +15,6 @@ The game's time
 The amount of time that has passed since the last call  
   
 <a name='TinyLife-Objects-IUpdatingObject-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed  
   

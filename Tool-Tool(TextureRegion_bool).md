@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool(MLEM.Textures.TextureRegion, bool) Constructor
 Creates a new tool with the given settings  
 ```csharp

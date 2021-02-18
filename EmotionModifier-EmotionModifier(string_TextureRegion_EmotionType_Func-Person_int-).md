@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')
 ## EmotionModifier(string, MLEM.Textures.TextureRegion, TinyLife.Emotions.EmotionType, System.Func&lt;TinyLife.Objects.Person,int&gt;) Constructor
 Creates a new emotion modifier with the given settings  
 ```csharp
@@ -15,10 +15,10 @@ The modifier's name
 The modifier's icon  
   
 <a name='TinyLife-Emotions-EmotionModifier-EmotionModifier(string_MLEM-Textures-TextureRegion_TinyLife-Emotions-EmotionType_System-Func-TinyLife-Objects-Person_int-)-emotion'></a>
-`emotion` [EmotionType](./EmotionType.md 'TinyLife.Emotions.EmotionType')  
+`emotion` [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')  
 The modifier's resulting emotion type  
   
 <a name='TinyLife-Emotions-EmotionModifier-EmotionModifier(string_MLEM-Textures-TextureRegion_TinyLife-Emotions-EmotionType_System-Func-TinyLife-Objects-Person_int-)-condition'></a>
-`condition` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](./Person.md 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
+`condition` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
 An optional condition for this modifier  
   

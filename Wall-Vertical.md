@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wall](./Wall.md 'TinyLife.World.Wall')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wall](Wall 'TinyLife.World.Wall')
 ## Wall.Vertical Property
-Stores whether this wall is vertical. A vertical wall is one where the [Positions](./Wall-Positions.md 'TinyLife.World.Wall.Positions') have the same y, but different x coordinates.  
+Stores whether this wall is vertical. A vertical wall is one where the [Positions](Wall-Positions 'TinyLife.World.Wall.Positions') have the same y, but different x coordinates.  
 ```csharp
 public bool Vertical { get; }
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife')
 ## GameSpeed Enum
 An enumeration of all possible game speeds.  
 The value of each value is the amount that the game's speed is multiplied with.  

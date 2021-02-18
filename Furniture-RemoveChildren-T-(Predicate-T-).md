@@ -1,15 +1,18 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.RemoveChildren&lt;T&gt;(System.Predicate&lt;T&gt;) Method
 Removes all of the children from this furniture that match the given predicate.  
-Children are all furnitures in the world that have their [ParentFurniture](./Furniture-ParentFurniture.md 'TinyLife.Objects.Furniture.ParentFurniture') set to this furniture instance.  
+Children are all furnitures in the world that have their [ParentFurniture](Furniture-ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') set to this furniture instance.  
 ```csharp
-public System.Collections.Generic.IEnumerable<T> RemoveChildren<T>(System.Predicate<T> predicate=null);
+public System.Collections.Generic.IEnumerable<T> RemoveChildren<T>(System.Predicate<T> predicate=null)
+    where T : TinyLife.Objects.Furniture;
 ```
 #### Type parameters
 <a name='TinyLife-Objects-Furniture-RemoveChildren-T-(System-Predicate-T-)-T'></a>
 `T`  
 The type of children to remove  
+
+Constraints [Furniture](Furniture 'TinyLife.Objects.Furniture')  
   
 #### Parameters
 <a name='TinyLife-Objects-Furniture-RemoveChildren-T-(System-Predicate-T-)-predicate'></a>

@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool) Method
-This method is called when an [Action](./Action.md 'TinyLife.Actions.Action') that this object is involved in updates, which is every [Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game.Update#Microsoft_Xna_Framework_Game_Update_Microsoft_Xna_Framework_GameTime_ 'Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)') frame.  
-This object counts as involved in the action if its [ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)](./ActionInfo-GetInvolvedObjects-T-(ObjectCategory).md 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object  
+This method is called when an [Action](Action 'TinyLife.Actions.Action') that this object is involved in updates, which is every [Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game.Update#Microsoft_Xna_Framework_Game_Update_Microsoft_Xna_Framework_GameTime_ 'Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)') frame.  
+This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)](ActionInfo-GetInvolvedObjects-T-(ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object  
 ```csharp
 public virtual void ActionUpdate(TinyLife.Actions.Action action, Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed, bool isAuxiliary);
 ```
 #### Parameters
 <a name='TinyLife-Objects-MapObject-ActionUpdate(TinyLife-Actions-Action_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_bool)-action'></a>
-`action` [Action](./Action.md 'TinyLife.Actions.Action')  
+`action` [Action](Action 'TinyLife.Actions.Action')  
 The action  
   
 <a name='TinyLife-Objects-MapObject-ActionUpdate(TinyLife-Actions-Action_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_bool)-time'></a>
@@ -20,10 +20,10 @@ The current game time
 The amount of time that has passed, in game time  
   
 <a name='TinyLife-Objects-MapObject-ActionUpdate(TinyLife-Actions-Action_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_bool)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's current speed setting  
   
 <a name='TinyLife-Objects-MapObject-ActionUpdate(TinyLife-Actions-Action_Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed_bool)-isAuxiliary'></a>
 `isAuxiliary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether this object counts as an auxiliary object. If this value is false, the object is th e[ActionObject](./ActionInfo-ActionObject.md 'TinyLife.Actions.ActionInfo.ActionObject')  
+Whether this object counts as an auxiliary object. If this value is false, the object is th e[ActionObject](ActionInfo-ActionObject 'TinyLife.Actions.ActionInfo.ActionObject')  
   

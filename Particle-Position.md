@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.Position Field
 The position in the world of this particle  
 ```csharp

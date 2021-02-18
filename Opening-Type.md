@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Opening](./Opening.md 'TinyLife.World.Opening')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Opening](Opening 'TinyLife.World.Opening')
 ## Opening.Type Field
-The [OpeningType](./OpeningType.md 'TinyLife.World.OpeningType') that this opening has  
+The [OpeningType](OpeningType 'TinyLife.World.OpeningType') that this opening has  
 ```csharp
 public readonly OpeningType Type;
 ```
 #### Field Value
-[OpeningType](./OpeningType.md 'TinyLife.World.OpeningType')  
+[OpeningType](OpeningType 'TinyLife.World.OpeningType')  

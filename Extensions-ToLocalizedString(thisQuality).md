@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[Extensions](./Extensions.md 'TinyLife.Utilities.Extensions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[Extensions](Extensions 'TinyLife.Utilities.Extensions')
 ## Extensions.ToLocalizedString(TinyLife.Skills.Quality) Method
-Returns a localized string for the given [Quality](./Quality.md 'TinyLife.Skills.Quality').  
+Returns a localized string for the given [Quality](Quality 'TinyLife.Skills.Quality').  
 ```csharp
 public static string ToLocalizedString(this TinyLife.Skills.Quality quality);
 ```
 #### Parameters
 <a name='TinyLife-Utilities-Extensions-ToLocalizedString(TinyLife-Skills-Quality)-quality'></a>
-`quality` [Quality](./Quality.md 'TinyLife.Skills.Quality')  
+`quality` [Quality](Quality 'TinyLife.Skills.Quality')  
 The quality  
   
 #### Returns

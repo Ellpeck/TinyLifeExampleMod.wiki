@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Relationship](./Relationship.md 'TinyLife.Relationship')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Relationship](Relationship 'TinyLife.Relationship')
 ## Relationship.Max Field
 The maximum value that a relationship level can have  
 ```csharp

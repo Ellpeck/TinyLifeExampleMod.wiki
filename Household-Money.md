@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Household](./Household.md 'TinyLife.World.Household')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Household](Household 'TinyLife.World.Household')
 ## Household.Money Property
 The money that this household has, rounded by two digits after the decimal point  
 ```csharp

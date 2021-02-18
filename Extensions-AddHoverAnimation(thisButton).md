@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[Extensions](./Extensions.md 'TinyLife.Utilities.Extensions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[Extensions](Extensions 'TinyLife.Utilities.Extensions')
 ## Extensions.AddHoverAnimation(MLEM.Ui.Elements.Button) Method
 Adds a hover animation to the given [MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button').  
 The hover animation will automatically start playing when the mouse enters the button.  

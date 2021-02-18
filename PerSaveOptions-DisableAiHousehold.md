@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PerSaveOptions](./PerSaveOptions.md 'TinyLife.PerSaveOptions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PerSaveOptions](PerSaveOptions 'TinyLife.PerSaveOptions')
 ## PerSaveOptions.DisableAiHousehold Field
-Whether the AI of everyone in the [CurrentHousehold](./GameImpl-CurrentHousehold.md 'TinyLife.GameImpl.CurrentHousehold') should be disabled or not  
+Whether the AI of everyone in the [CurrentHousehold](GameImpl-CurrentHousehold 'TinyLife.GameImpl.CurrentHousehold') should be disabled or not  
 ```csharp
 public bool DisableAiHousehold;
 ```

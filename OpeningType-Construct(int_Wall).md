@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[OpeningType](./OpeningType.md 'TinyLife.World.OpeningType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[OpeningType](OpeningType 'TinyLife.World.OpeningType')
 ## OpeningType.Construct(int, TinyLife.World.Wall) Method
-Constructs a new [Opening](./Opening.md 'TinyLife.World.Opening') instance from this opening type  
+Constructs a new [Opening](Opening 'TinyLife.World.Opening') instance from this opening type  
 ```csharp
 public TinyLife.World.Opening Construct(int color, TinyLife.World.Wall wall);
 ```
@@ -11,9 +11,9 @@ public TinyLife.World.Opening Construct(int color, TinyLife.World.Wall wall);
 The color index to use  
   
 <a name='TinyLife-World-OpeningType-Construct(int_TinyLife-World-Wall)-wall'></a>
-`wall` [Wall](./Wall.md 'TinyLife.World.Wall')  
+`wall` [Wall](Wall 'TinyLife.World.Wall')  
 The wall that this opening will be slotted into  
   
 #### Returns
-[Opening](./Opening.md 'TinyLife.World.Opening')  
+[Opening](Opening 'TinyLife.World.Opening')  
 A new opening instance based on this type  

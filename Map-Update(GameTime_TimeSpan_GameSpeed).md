@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
-Updates this map, its [MapSection](./MapSection.md 'TinyLife.World.MapSection') objects and its [Household](./Household.md 'TinyLife.World.Household')s.  
+Updates this map, its [MapSection](MapSection 'TinyLife.World.MapSection') objects and its [Household](Household 'TinyLife.World.Household')s.  
 ```csharp
 public void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```
@@ -15,6 +15,6 @@ The game's time
 The amount of time that has passed in game  
   
 <a name='TinyLife-World-Map-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The speed that the game is set to  
   

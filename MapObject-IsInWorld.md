@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.IsInWorld Property
-A property that returns true if this object is currently present on a [Map](./MapObject-Map.md 'TinyLife.Objects.MapObject.Map')  
+A property that returns true if this object is currently present on a [Map](MapObject-Map 'TinyLife.Objects.MapObject.Map')  
 ```csharp
 public bool IsInWorld { get; }
 ```

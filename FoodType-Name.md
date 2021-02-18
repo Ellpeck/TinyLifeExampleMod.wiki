@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[FoodType](./FoodType.md 'TinyLife.Skills.FoodType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[FoodType](FoodType 'TinyLife.Skills.FoodType')
 ## FoodType.Name Field
 This food type's name  
 ```csharp

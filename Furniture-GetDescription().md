@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.GetDescription() Method
-Returns a set of lines that are displayed in build mode when this furniture is hovered over, either in the buy menu or in the [FurnitureStorage](./Household-FurnitureStorage.md 'TinyLife.World.Household.FurnitureStorage').  
+Returns a set of lines that are displayed in build mode when this furniture is hovered over, either in the buy menu or in the [FurnitureStorage](Household-FurnitureStorage 'TinyLife.World.Household.FurnitureStorage').  
 By default, an empty set is returned.  
 ```csharp
 public virtual System.Collections.Generic.IEnumerable<string> GetDescription();

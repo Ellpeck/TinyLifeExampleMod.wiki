@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[SkillType](./SkillType.md 'TinyLife.Skills.SkillType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[SkillType](SkillType 'TinyLife.Skills.SkillType')
 ## SkillType.Name Field
 The name of this skill type  
 ```csharp

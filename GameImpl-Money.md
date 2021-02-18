@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.Money Property
-The money that the [CurrentHousehold](./GameImpl-CurrentHousehold.md 'TinyLife.GameImpl.CurrentHousehold') has, or [System.Single.MaxValue](https://docs.microsoft.com/en-us/dotnet/api/System.Single.MaxValue 'System.Single.MaxValue') if there is no active household  
+The money that the [CurrentHousehold](GameImpl-CurrentHousehold 'TinyLife.GameImpl.CurrentHousehold') has, or [System.Single.MaxValue](https://docs.microsoft.com/en-us/dotnet/api/System.Single.MaxValue 'System.Single.MaxValue') if there is no active household  
 ```csharp
 public float Money { get; set; }
 ```

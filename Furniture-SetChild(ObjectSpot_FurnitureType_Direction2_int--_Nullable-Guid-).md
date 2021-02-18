@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.SetChild(TinyLife.Objects.ObjectSpot, TinyLife.Objects.FurnitureType, MLEM.Misc.Direction2, int[], System.Nullable&lt;System.Guid&gt;) Method
 Sets the child element in the given object spot to the given furniture.  
 If there are already children in the given object spot, those are removed prior to adding the new child.  
@@ -8,11 +8,11 @@ public void SetChild(TinyLife.Objects.ObjectSpot spot, TinyLife.Objects.Furnitur
 ```
 #### Parameters
 <a name='TinyLife-Objects-Furniture-SetChild(TinyLife-Objects-ObjectSpot_TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-)-spot'></a>
-`spot` [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+`spot` [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 The spot to add the child to  
   
 <a name='TinyLife-Objects-Furniture-SetChild(TinyLife-Objects-ObjectSpot_TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-)-type'></a>
-`type` [FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')  
+`type` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The type of furniture to construct as the child  
   
 <a name='TinyLife-Objects-Furniture-SetChild(TinyLife-Objects-ObjectSpot_TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-)-rotation'></a>

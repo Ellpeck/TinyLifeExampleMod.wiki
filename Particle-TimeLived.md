@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.TimeLived Field
 The amount of real time that this particle has lived for.  
-This time span will always be lower than or equal to [TimeToLive](./Particle-TimeToLive.md 'TinyLife.Objects.Particle.TimeToLive').  
+This time span will always be lower than or equal to [TimeToLive](Particle-TimeToLive 'TinyLife.Objects.Particle.TimeToLive').  
 ```csharp
 protected TimeSpan TimeLived;
 ```

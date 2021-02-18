@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Household](./Household.md 'TinyLife.World.Household')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Household](Household 'TinyLife.World.Household')
 ## Household.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
 Updates this household, ticking down the lot visibility times  
 ```csharp
@@ -15,6 +15,6 @@ The game's time
 The amount of time passed in game  
   
 <a name='TinyLife-World-Household-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed  
   

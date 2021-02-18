@@ -1,10 +1,10 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.CurrentEmote Property
-The [Emote](./Emote.md 'TinyLife.Actions.Emote') that this person is currently displaying.  
-Use [DisplayEmote(TinyLife.Actions.EmoteCategory)](./Person-DisplayEmote(EmoteCategory).md 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory)') to modify this property.  
+The [Emote](Emote 'TinyLife.Actions.Emote') that this person is currently displaying.  
+Use [DisplayEmote(TinyLife.Actions.EmoteCategory)](Person-DisplayEmote(EmoteCategory) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory)') to modify this property.  
 ```csharp
 public TinyLife.Actions.Emote CurrentEmote { get; set; }
 ```
 #### Property Value
-[Emote](./Emote.md 'TinyLife.Actions.Emote')  
+[Emote](Emote 'TinyLife.Actions.Emote')  

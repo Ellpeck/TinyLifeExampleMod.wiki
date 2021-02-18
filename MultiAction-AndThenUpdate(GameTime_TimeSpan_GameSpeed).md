@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[MultiAction](./MultiAction.md 'TinyLife.Actions.MultiAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[MultiAction](MultiAction 'TinyLife.Actions.MultiAction')
 ## MultiAction.AndThenUpdate(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
-MultiAction version of [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](./MultiAction-Update(GameTime_TimeSpan_GameSpeed).md 'TinyLife.Actions.MultiAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+MultiAction version of [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](MultiAction-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Actions.MultiAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
 This method is called every update frame while the main action is active.  
-By default, only [MainElapsedTime](./MultiAction-MainElapsedTime.md 'TinyLife.Actions.MultiAction.MainElapsedTime') is increased.  
+By default, only [MainElapsedTime](MultiAction-MainElapsedTime 'TinyLife.Actions.MultiAction.MainElapsedTime') is increased.  
 ```csharp
 protected virtual void AndThenUpdate(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```
@@ -17,6 +17,6 @@ The current game time
 The amount of time that has passed, in game time  
   
 <a name='TinyLife-Actions-MultiAction-AndThenUpdate(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed  
   

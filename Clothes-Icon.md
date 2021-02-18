@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Clothes](./Clothes.md 'TinyLife.Objects.Clothes')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Clothes](Clothes 'TinyLife.Objects.Clothes')
 ## Clothes.Icon Field
 The character creator icon for this object, which represents the category / theme / mod that it comes from.  
 If this value is nonnull, the icon will be displayed in the corner of the character creator button for this object.  

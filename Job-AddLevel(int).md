@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[Job](./Job.md 'TinyLife.Goals.Job')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[Job](Job 'TinyLife.Goals.Job')
 ## Job.AddLevel(int) Method
-Adds (or removes) the given amount of levels to this job's [Level](./Job-Level.md 'TinyLife.Goals.Job.Level').  
+Adds (or removes) the given amount of levels to this job's [Level](Job-Level 'TinyLife.Goals.Job.Level').  
 Note that the level value is automatically clamped between 0 and 9, inclusively.  
 ```csharp
 public void AddLevel(int level);

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture(System.Guid, TinyLife.Objects.FurnitureType, int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2) Constructor
 Creates a new furniture instance.  
-By default, this is done using [Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;)](./FurnitureType-Construct(int--_Map_Vector2_Nullable-Guid-).md 'TinyLife.Objects.FurnitureType.Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;)').  
+By default, this is done using [Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;)](FurnitureType-Construct(int--_Map_Vector2_Nullable-Guid-) 'TinyLife.Objects.FurnitureType.Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;)').  
 ```csharp
 public Furniture(System.Guid id, TinyLife.Objects.FurnitureType type, int[] colors, TinyLife.World.Map map, Microsoft.Xna.Framework.Vector2 pos);
 ```
@@ -12,7 +12,7 @@ public Furniture(System.Guid id, TinyLife.Objects.FurnitureType type, int[] colo
 The id to apply to the created furniture instance  
   
 <a name='TinyLife-Objects-Furniture-Furniture(System-Guid_TinyLife-Objects-FurnitureType_int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-type'></a>
-`type` [FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')  
+`type` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The type to create an instance of  
   
 <a name='TinyLife-Objects-Furniture-Furniture(System-Guid_TinyLife-Objects-FurnitureType_int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-colors'></a>
@@ -20,7 +20,7 @@ The type to create an instance of
 The colors to apply to the furniture  
   
 <a name='TinyLife-Objects-Furniture-Furniture(System-Guid_TinyLife-Objects-FurnitureType_int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to create the furniture on  
   
 <a name='TinyLife-Objects-Furniture-Furniture(System-Guid_TinyLife-Objects-FurnitureType_int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-pos'></a>

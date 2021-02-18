@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[ExportedLot](./ExportedLot.md 'TinyLife.World.ExportedLot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[ExportedLot](ExportedLot 'TinyLife.World.ExportedLot')
 ## ExportedLot.Type Field
-This lot's [LotType](./LotType.md 'TinyLife.World.LotType')  
+This lot's [LotType](LotType 'TinyLife.World.LotType')  
 ```csharp
 public LotType Type;
 ```
 #### Field Value
-[LotType](./LotType.md 'TinyLife.World.LotType')  
+[LotType](LotType 'TinyLife.World.LotType')  

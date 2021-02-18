@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.CanCancel(TinyLife.Actions.Action) Method
 Returns whether or not this action can be canceled by the given outside source.  
 Note that the outside source can be null, and if it is, it means that the player canceled the action manually.  
@@ -9,7 +9,7 @@ public virtual bool CanCancel(TinyLife.Actions.Action cancelSource);
 ```
 #### Parameters
 <a name='TinyLife-Actions-Action-CanCancel(TinyLife-Actions-Action)-cancelSource'></a>
-`cancelSource` [Action](./Action.md 'TinyLife.Actions.Action')  
+`cancelSource` [Action](Action 'TinyLife.Actions.Action')  
 The source of the cancelation, or null if the player canceled it  
   
 #### Returns

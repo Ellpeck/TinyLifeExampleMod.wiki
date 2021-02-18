@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[Job](./Job.md 'TinyLife.Goals.Job')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[Job](Job 'TinyLife.Goals.Job')
 ## Job.Person Property
-The [Person](./Job-Person.md 'TinyLife.Goals.Job.Person') that currently has this job  
+The [Person](Job-Person 'TinyLife.Goals.Job.Person') that currently has this job  
 ```csharp
 public TinyLife.Objects.Person Person { get; set; }
 ```
 #### Property Value
-[Person](./Person.md 'TinyLife.Objects.Person')  
+[Person](Person 'TinyLife.Objects.Person')  

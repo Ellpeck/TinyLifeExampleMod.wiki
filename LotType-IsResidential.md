@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[LotType](./LotType.md 'TinyLife.World.LotType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[LotType](LotType 'TinyLife.World.LotType')
 ## LotType.IsResidential Field
 Whether this lot is residential.  
-A residential lot is one that [Household](./Household.md 'TinyLife.World.Household')s can move into.  
+A residential lot is one that [Household](Household 'TinyLife.World.Household')s can move into.  
 ```csharp
 public readonly bool IsResidential;
 ```

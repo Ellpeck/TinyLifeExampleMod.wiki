@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.GetCoveredTiles(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point) Method
 Returns a rectangle that contains all of the tiles which intersect with the furniture when placed at the given position, with the given size.  
 ```csharp

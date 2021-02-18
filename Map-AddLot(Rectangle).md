@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.AddLot(Microsoft.Xna.Framework.Rectangle) Method
 Adds a new lot with the given area to this map's lots  
 ```csharp
@@ -11,5 +11,5 @@ public TinyLife.World.Lot AddLot(Microsoft.Xna.Framework.Rectangle area);
 The area that the new lot should have  
   
 #### Returns
-[Lot](./Lot.md 'TinyLife.World.Lot')  
+[Lot](Lot 'TinyLife.World.Lot')  
 The newly created lot  

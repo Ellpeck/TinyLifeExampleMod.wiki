@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point) Method
 Returns the cost to pathfind from the given current position to the given next position.  
 Note that, for this method to return a proper result, [nextPos](#TinyLife-World-Map-GetPathCost(Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Point)-nextPos 'TinyLife.World.Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).nextPos') has to be directly or diagonally adjacent to [currPos](#TinyLife-World-Map-GetPathCost(Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Point)-currPos 'TinyLife.World.Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).currPos').  

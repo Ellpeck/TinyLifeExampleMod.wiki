@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[OpeningType](./OpeningType.md 'TinyLife.World.OpeningType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[OpeningType](OpeningType 'TinyLife.World.OpeningType')
 ## OpeningType.Name Field
 The name of this opening type  
 ```csharp

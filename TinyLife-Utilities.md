@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
+#### [Tiny Life](Home 'Home')
 ## TinyLife.Utilities Namespace
 ### Classes
-- [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')
-- [Extensions](./Extensions.md 'TinyLife.Utilities.Extensions')
-- [StaticJsonConverter&lt;T&gt;](./StaticJsonConverter-T-.md 'TinyLife.Utilities.StaticJsonConverter&lt;T&gt;')
-- [TextureHandler](./TextureHandler.md 'TinyLife.Utilities.TextureHandler')
+- [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')
+- [Extensions](Extensions 'TinyLife.Utilities.Extensions')
+- [StaticJsonConverter&lt;T&gt;](StaticJsonConverter-T- 'TinyLife.Utilities.StaticJsonConverter&lt;T&gt;')
+- [TextureHandler](TextureHandler 'TinyLife.Utilities.TextureHandler')

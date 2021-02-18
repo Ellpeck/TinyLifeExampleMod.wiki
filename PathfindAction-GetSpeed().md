@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[PathfindAction](./PathfindAction.md 'TinyLife.Actions.PathfindAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')
 ## PathfindAction.GetSpeed() Method
-Returns the speed that the [Person](./Person.md 'TinyLife.Objects.Person') should traverse with.  
+Returns the speed that the [Person](Person 'TinyLife.Objects.Person') should traverse with.  
 ```csharp
 protected abstract float GetSpeed();
 ```

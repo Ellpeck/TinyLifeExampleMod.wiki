@@ -1,13 +1,16 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[MultiAction](./MultiAction.md 'TinyLife.Actions.MultiAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[MultiAction](MultiAction 'TinyLife.Actions.MultiAction')
 ## MultiAction(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo) Constructor
+Creates a new action from the given [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 ```csharp
 public MultiAction(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
 ```
 #### Parameters
 <a name='TinyLife-Actions-MultiAction-MultiAction(TinyLife-Actions-ActionType_TinyLife-Actions-ActionInfo)-type'></a>
-`type` [ActionType](./ActionType.md 'TinyLife.Actions.ActionType')  
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type to create this action from  
   
 <a name='TinyLife-Actions-MultiAction-MultiAction(TinyLife-Actions-ActionType_TinyLife-Actions-ActionInfo)-info'></a>
-`info` [ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo')  
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The information for this action  
   

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[UnderlyingAction](./UnderlyingAction.md 'TinyLife.Actions.UnderlyingAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[UnderlyingAction](UnderlyingAction 'TinyLife.Actions.UnderlyingAction')
 ## UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
-Updates the [Action](./UnderlyingAction-Action.md 'TinyLife.Actions.UnderlyingAction.Action'), if it exists.  
-This action should be called in [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](./Action-Update(GameTime_TimeSpan_GameSpeed).md 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+Updates the [Action](UnderlyingAction-Action 'TinyLife.Actions.UnderlyingAction.Action'), if it exists.  
+This action should be called in [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](Action-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
 ```csharp
 public void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```
@@ -16,6 +16,6 @@ The current game time
 The amount of time that has passed, in game time  
   
 <a name='TinyLife-Actions-UnderlyingAction-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's current speed setting  
   

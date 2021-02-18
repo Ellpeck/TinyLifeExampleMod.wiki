@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
 ## PersonalityType.Texture Field
 The icon texture for this personality type  
 ```csharp

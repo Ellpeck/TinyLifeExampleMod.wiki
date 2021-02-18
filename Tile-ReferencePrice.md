@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Tile](./Tile.md 'TinyLife.World.Tile')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Tile](Tile 'TinyLife.World.Tile')
 ## Tile.ReferencePrice Field
 The reference price for tiles.  
 Since Grass is replaced by Concrete in a newly created room, the two tiles have to cost the same. This is that price.  

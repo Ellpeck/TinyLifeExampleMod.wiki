@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;) Method
-Constructs a new [Furniture](./Furniture.md 'TinyLife.Objects.Furniture') object from this furniture type  
+Constructs a new [Furniture](Furniture 'TinyLife.Objects.Furniture') object from this furniture type  
 ```csharp
 public TinyLife.Objects.Furniture Construct(int[] colors, TinyLife.World.Map map, Microsoft.Xna.Framework.Vector2 pos, System.Nullable<System.Guid> id=null);
 ```
@@ -11,7 +11,7 @@ public TinyLife.Objects.Furniture Construct(int[] colors, TinyLife.World.Map map
 The indices of the colors that the furniture should have  
   
 <a name='TinyLife-Objects-FurnitureType-Construct(int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_System-Nullable-System-Guid-)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map that the furniture should be added to  
   
 <a name='TinyLife-Objects-FurnitureType-Construct(int--_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_System-Nullable-System-Guid-)-pos'></a>
@@ -23,5 +23,5 @@ The position that the furniture should have
 The id that the furniture should have, or a random one by defualt  
   
 #### Returns
-[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+[Furniture](Furniture 'TinyLife.Objects.Furniture')  
 A new furniture instance of this type  

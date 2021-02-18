@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[AbstractSpot](./AbstractSpot.md 'TinyLife.Objects.AbstractSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot')
 ## AbstractSpot.VisualOffset Field
-The visual offset on both the x and y axis that this spot has from the position of the [Furniture](./Furniture.md 'TinyLife.Objects.Furniture') it belongs to.  
-By default, this gets set to the same value as [Offset](./AbstractSpot-Offset.md 'TinyLife.Objects.AbstractSpot.Offset').  
+The visual offset on both the x and y axis that this spot has from the position of the [Furniture](Furniture 'TinyLife.Objects.Furniture') it belongs to.  
+By default, this gets set to the same value as [Offset](AbstractSpot-Offset 'TinyLife.Objects.AbstractSpot.Offset').  
 ```csharp
 protected internal Vector2 VisualOffset;
 ```

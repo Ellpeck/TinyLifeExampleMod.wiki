@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.GetSize(MLEM.Misc.Direction2) Method
-Returns the [Size](./FurnitureType-TypeSettings-Size.md 'TinyLife.Objects.FurnitureType.TypeSettings.Size') of this furniture type, modified based on the given rotation.  
+Returns the [Size](FurnitureType-TypeSettings-Size 'TinyLife.Objects.FurnitureType.TypeSettings.Size') of this furniture type, modified based on the given rotation.  
 ```csharp
 public Microsoft.Xna.Framework.Point GetSize(MLEM.Misc.Direction2 rotation);
 ```

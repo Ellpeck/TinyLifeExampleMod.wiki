@@ -1,12 +1,12 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools')
 ## MoveLotTool Class
+A tool is a type of game mode that is currently active.  
+Tools are split up into the [PlayModeTool](Tool-PlayModeTool 'TinyLife.Tools.Tool.PlayModeTool') and [BuildTools](Tool-BuildTools 'TinyLife.Tools.Tool.BuildTools'), the latter of which holds all tools that can be found in the build menu.  
 ```csharp
-public class MoveLotTool : Tool
+public class MoveLotTool : TinyLife.Tools.Tool
 ```
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Tool](./Tool.md 'TinyLife.Tools.Tool') &#129106; MoveLotTool  
-### Constructors
-- [MoveLotTool()](./MoveLotTool-MoveLotTool().md 'TinyLife.Tools.MoveLotTool.MoveLotTool()')
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Tool](Tool 'TinyLife.Tools.Tool') &#129106; MoveLotTool  
 ### Methods
-- [InitBuildModeUi(MLEM.Ui.Elements.Panel, MLEM.Ui.Elements.Panel)](./MoveLotTool-InitBuildModeUi(Panel_Panel).md 'TinyLife.Tools.MoveLotTool.InitBuildModeUi(MLEM.Ui.Elements.Panel, MLEM.Ui.Elements.Panel)')
-- [ShouldHighlightSelectedObject()](./MoveLotTool-ShouldHighlightSelectedObject().md 'TinyLife.Tools.MoveLotTool.ShouldHighlightSelectedObject()')
+- [InitBuildModeUi(MLEM.Ui.Elements.Panel, MLEM.Ui.Elements.Panel)](MoveLotTool-InitBuildModeUi(Panel_Panel) 'TinyLife.Tools.MoveLotTool.InitBuildModeUi(MLEM.Ui.Elements.Panel, MLEM.Ui.Elements.Panel)')
+- [ShouldHighlightSelectedObject()](MoveLotTool-ShouldHighlightSelectedObject() 'TinyLife.Tools.MoveLotTool.ShouldHighlightSelectedObject()')

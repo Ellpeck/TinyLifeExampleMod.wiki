@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.FindPathAsync(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point, MLEM.Pathfinding.AStar&lt;Microsoft.Xna.Framework.Point&gt;.GetCost, System.Nullable&lt;bool&gt;) Method
 Finds a path asynchronously using the A* pathfinding algorithm.  
 Note that the found path is not automatically embarked on.  
-Usually, this method should not be used, but [GoHereAction](./GoHereAction.md 'TinyLife.Actions.GoHereAction') should be used instead.  
+Usually, this method should not be used, but [GoHereAction](GoHereAction 'TinyLife.Actions.GoHereAction') should be used instead.  
 ```csharp
 public System.Threading.Tasks.Task<System.Collections.Generic.Stack<Microsoft.Xna.Framework.Point>> FindPathAsync(Microsoft.Xna.Framework.Point start, Microsoft.Xna.Framework.Point goal, MLEM.Pathfinding.AStar<Microsoft.Xna.Framework.Point>.GetCost costFunction=null, System.Nullable<bool> allowDiagonals=null);
 ```

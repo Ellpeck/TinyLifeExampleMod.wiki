@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Emote](./Emote.md 'TinyLife.Actions.Emote')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Emote](Emote 'TinyLife.Actions.Emote')
 ## Emote.Texture Field
 The texture that is displayed for this emote  
 ```csharp

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType) Method
-Returns true if the given [person](#TinyLife-Actions-Action-CanEnqueueConversation(TinyLife-Objects-Person_TinyLife-Actions-ActionType)-person 'TinyLife.Actions.Action.CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType).person') can (automatically) enqueue a social action with the [Person](./Action-Person.md 'TinyLife.Actions.Action.Person') that is executing this action.  
+Returns true if the given [person](#TinyLife-Actions-Action-CanEnqueueConversation(TinyLife-Objects-Person_TinyLife-Actions-ActionType)-person 'TinyLife.Actions.Action.CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType).person') can (automatically) enqueue a social action with the [Person](Action-Person 'TinyLife.Actions.Action.Person') that is executing this action.  
 Note that enqueueing a social action manually is still possible even if this method returns false.  
 By default, only [TinyLife.Actions.SleepAction](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.SleepAction 'TinyLife.Actions.SleepAction') returns false on this method.  
 ```csharp
@@ -9,11 +9,11 @@ protected virtual bool CanEnqueueConversation(TinyLife.Objects.Person person, Ti
 ```
 #### Parameters
 <a name='TinyLife-Actions-Action-CanEnqueueConversation(TinyLife-Objects-Person_TinyLife-Actions-ActionType)-person'></a>
-`person` [Person](./Person.md 'TinyLife.Objects.Person')  
+`person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to converse with us  
   
 <a name='TinyLife-Actions-Action-CanEnqueueConversation(TinyLife-Objects-Person_TinyLife-Actions-ActionType)-type'></a>
-`type` [ActionType](./ActionType.md 'TinyLife.Actions.ActionType')  
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 The type of action that should be enqueued  
   
 #### Returns

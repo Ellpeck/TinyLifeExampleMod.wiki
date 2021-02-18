@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.GetClosestWallDirection(Microsoft.Xna.Framework.Point) Method
 Returns the direction of the wall that the mouse position is currently closest to.  
 ```csharp

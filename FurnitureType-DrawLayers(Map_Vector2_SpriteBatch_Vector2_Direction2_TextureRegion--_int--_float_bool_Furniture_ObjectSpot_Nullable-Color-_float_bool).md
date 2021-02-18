@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.DrawLayers(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, MLEM.Textures.TextureRegion[], int[], float, bool, TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;, float, bool) Method
 Draws the furniture type with the given data  
 ```csharp
@@ -7,7 +7,7 @@ public void DrawLayers(TinyLife.World.Map map, Microsoft.Xna.Framework.Vector2 p
 ```
 #### Parameters
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to draw the furniture type on  
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-position'></a>
@@ -32,7 +32,7 @@ The textures to draw this furniture with
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-colors'></a>
 `colors` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
-The indices in the [ColorSchemes](./FurnitureType-TypeSettings-ColorSchemes.md 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes') that the furniture should be drawn with  
+The indices in the [ColorSchemes](FurnitureType-TypeSettings-ColorSchemes 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes') that the furniture should be drawn with  
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
@@ -43,11 +43,11 @@ The scale that the furniture should be drawn with
 Whether or not the furniture should be shifted by its pivot point  
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-parent'></a>
-`parent` [Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+`parent` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The parent that the furniture is attached to. Can be null.  
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-spot'></a>
-`spot` [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+`spot` [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 The object spot that the furniture is on, or null if there is no [parent](#TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-parent 'TinyLife.Objects.FurnitureType.DrawLayers(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, MLEM.Textures.TextureRegion[], int[], float, bool, TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;, float, bool).parent')  
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-overrideColor'></a>
@@ -60,5 +60,5 @@ A value that is added to the depth calculation for drawing this furniture type
   
 <a name='TinyLife-Objects-FurnitureType-DrawLayers(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_MLEM-Textures-TextureRegion--_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_System-Nullable-Microsoft-Xna-Framework-Color-_float_bool)-held'></a>
 `held` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether or not this item is currently being held by a [Person](./Person.md 'TinyLife.Objects.Person')  
+Whether or not this item is currently being held by a [Person](Person 'TinyLife.Objects.Person')  
   

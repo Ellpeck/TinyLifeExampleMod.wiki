@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionType](./EmotionType.md 'TinyLife.Emotions.EmotionType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
 ## EmotionType.TypeCategory Enum
-An enumeration used for [Category](./EmotionType-Category.md 'TinyLife.Emotions.EmotionType.Category') that represents a general category an emotion can fit into.  
+An enumeration used for [Category](EmotionType-Category 'TinyLife.Emotions.EmotionType.Category') that represents a general category an emotion can fit into.  
 The values are ordered in a way such that, if two emotion amounts sum to the same value, the one with the lower category will be chosen.  
 ```csharp
 public enum EmotionType.TypeCategory

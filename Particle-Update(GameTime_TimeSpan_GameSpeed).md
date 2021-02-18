@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
-The update method, which is called every update frame by the underlying [Map](./Particle-Map.md 'TinyLife.Objects.Particle.Map')  
+The update method, which is called every update frame by the underlying [Map](Particle-Map 'TinyLife.Objects.Particle.Map')  
 ```csharp
 public virtual void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```
@@ -15,6 +15,6 @@ The game's time
 The amount of time that has passed since the last call  
   
 <a name='TinyLife-Objects-Particle-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed  
   

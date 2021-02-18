@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
 ## Wallpaper.ColorScheme Field
-The [ColorScheme](./Wallpaper-ColorScheme.md 'TinyLife.World.Wallpaper.ColorScheme') that this wallpaper type uses  
+The [ColorScheme](Wallpaper-ColorScheme 'TinyLife.World.Wallpaper.ColorScheme') that this wallpaper type uses  
 ```csharp
 public readonly ColorScheme ColorScheme;
 ```
 #### Field Value
-[ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')  
+[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  

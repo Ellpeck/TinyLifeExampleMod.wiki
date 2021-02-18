@@ -1,8 +1,11 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[OpeningTool](./OpeningTool.md 'TinyLife.Tools.OpeningTool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[OpeningTool](OpeningTool 'TinyLife.Tools.OpeningTool')
 ## OpeningTool.GetMouseCursor() Method
+Returns the [CursorType](CursorType 'TinyLife.Uis.CursorType') that this tool should currently display.  
+By default, [Default](CursorType#CursorType-Default 'TinyLife.Uis.CursorType.Default') is returned.  
 ```csharp
 public override TinyLife.Uis.CursorType GetMouseCursor();
 ```
 #### Returns
-[CursorType](./CursorType.md 'TinyLife.Uis.CursorType')  
+[CursorType](CursorType 'TinyLife.Uis.CursorType')  
+The cursor type  

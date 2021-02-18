@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Lot](./Lot.md 'TinyLife.World.Lot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Lot](Lot 'TinyLife.World.Lot')
 ## Lot.GetObjects&lt;T&gt;() Method
-Returns the set of all of the [MapObject](./MapObject.md 'TinyLife.Objects.MapObject') instances on this lot's map that are contained in this lot's [Area](./Lot-Area.md 'TinyLife.World.Lot.Area').  
+Returns the set of all of the [MapObject](MapObject 'TinyLife.Objects.MapObject') instances on this lot's map that are contained in this lot's [Area](Lot-Area 'TinyLife.World.Lot.Area').  
 ```csharp
 public System.Collections.Generic.IEnumerable<T> GetObjects<T>();
 ```

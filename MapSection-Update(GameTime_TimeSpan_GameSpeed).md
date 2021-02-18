@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[MapSection](./MapSection.md 'TinyLife.World.MapSection')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[MapSection](MapSection 'TinyLife.World.MapSection')
 ## MapSection.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed) Method
 Updates this map section and all of the objects on it  
 ```csharp
@@ -15,6 +15,6 @@ The game's time
 The amount of time that has passed in game  
   
 <a name='TinyLife-World-MapSection-Update(Microsoft-Xna-Framework-GameTime_System-TimeSpan_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed  
   

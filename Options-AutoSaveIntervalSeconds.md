@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.AutoSaveIntervalSeconds Field
 The auto-save interval in seconds.  
 Note that this value should be set to 30, 60, 180, 300 or 600, as otherwise, the options menu will display it incorrectly.  

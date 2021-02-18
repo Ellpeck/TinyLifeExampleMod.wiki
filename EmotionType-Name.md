@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionType](./EmotionType.md 'TinyLife.Emotions.EmotionType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
 ## EmotionType.Name Field
 This emotion's name  
 ```csharp

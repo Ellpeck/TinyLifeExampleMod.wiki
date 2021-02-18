@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Relationship](./Relationship.md 'TinyLife.Relationship')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Relationship](Relationship 'TinyLife.Relationship')
 ## Relationship.FriendLevel Property
-The current amount of friendship points (out of [Max](./Relationship-Max.md 'TinyLife.Relationship.Max')) that this relationship has.  
-This value is automatically clamped between -[Max](./Relationship-Max.md 'TinyLife.Relationship.Max') and [Max](./Relationship-Max.md 'TinyLife.Relationship.Max').  
+The current amount of friendship points (out of [Max](Relationship-Max 'TinyLife.Relationship.Max')) that this relationship has.  
+This value is automatically clamped between -[Max](Relationship-Max 'TinyLife.Relationship.Max') and [Max](Relationship-Max 'TinyLife.Relationship.Max').  
 ```csharp
 public float FriendLevel { get; set; }
 ```

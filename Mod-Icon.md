@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[Mod](./Mod.md 'TinyLife.Mods.Mod')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[Mod](Mod 'TinyLife.Mods.Mod')
 ## Mod.Icon Property
 The icon texture region of this mod, which will be visible in the options menu  
 ```csharp

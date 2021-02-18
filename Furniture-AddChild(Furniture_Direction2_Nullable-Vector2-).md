@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.AddChild(TinyLife.Objects.Furniture, MLEM.Misc.Direction2, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;) Method
-Adds a child to this furniture, setting its parent ([SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)](./Furniture-SetParent(Furniture_ObjectSpot).md 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture.  
+Adds a child to this furniture, setting its parent ([SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)](Furniture-SetParent(Furniture_ObjectSpot) 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture.  
 The object spot selected is the first available object spot.  
 ```csharp
 public bool AddChild(TinyLife.Objects.Furniture item, MLEM.Misc.Direction2 rotation, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Furniture-AddChild(TinyLife-Objects-Furniture_MLEM-Misc-Direction2_System-Nullable-Microsoft-Xna-Framework-Vector2-)-item'></a>
-`item` [Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+`item` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The furniture to add as the child  
   
 <a name='TinyLife-Objects-Furniture-AddChild(TinyLife-Objects-Furniture_MLEM-Misc-Direction2_System-Nullable-Microsoft-Xna-Framework-Vector2-)-rotation'></a>

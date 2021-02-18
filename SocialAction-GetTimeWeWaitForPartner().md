@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[SocialAction](./SocialAction.md 'TinyLife.Actions.SocialAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[SocialAction](SocialAction 'TinyLife.Actions.SocialAction')
 ## SocialAction.GetTimeWeWaitForPartner() Method
-Returns the amount of time that the [Person](./Person.md 'TinyLife.Objects.Person') should wait for their [Partner](./SocialAction-Partner.md 'TinyLife.Actions.SocialAction.Partner') for before the interaction is canceled.  
-By default, this method returns 30 minutes if the [Partner](./SocialAction-Partner.md 'TinyLife.Actions.SocialAction.Partner')[IsCloseForTalking(Microsoft.Xna.Framework.Vector2)](./Person-IsCloseForTalking(Vector2).md 'TinyLife.Objects.Person.IsCloseForTalking(Microsoft.Xna.Framework.Vector2)'), and 15 minutes otherwise.  
+Returns the amount of time that the [Person](Person 'TinyLife.Objects.Person') should wait for their [Partner](SocialAction-Partner 'TinyLife.Actions.SocialAction.Partner') for before the interaction is canceled.  
+By default, this method returns 30 minutes if the [Partner](SocialAction-Partner 'TinyLife.Actions.SocialAction.Partner')[IsCloseForTalking(Microsoft.Xna.Framework.Vector2)](Person-IsCloseForTalking(Vector2) 'TinyLife.Objects.Person.IsCloseForTalking(Microsoft.Xna.Framework.Vector2)'), and 15 minutes otherwise.  
 ```csharp
 protected virtual System.TimeSpan GetTimeWeWaitForPartner();
 ```

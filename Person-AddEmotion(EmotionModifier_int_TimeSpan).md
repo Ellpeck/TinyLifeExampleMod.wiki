@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan) Method
-Adds the given [EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier') with the given intensity and time  
+Adds the given [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') with the given intensity and time  
 ```csharp
 public bool AddEmotion(TinyLife.Emotions.EmotionModifier type, int amount, System.TimeSpan time);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-AddEmotion(TinyLife-Emotions-EmotionModifier_int_System-TimeSpan)-type'></a>
-`type` [EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier')  
+`type` [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')  
 The type of emotion to add  
   
 <a name='TinyLife-Objects-Person-AddEmotion(TinyLife-Emotions-EmotionModifier_int_System-TimeSpan)-amount'></a>

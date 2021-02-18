@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Tile](./Tile.md 'TinyLife.World.Tile')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Tile](Tile 'TinyLife.World.Tile')
 ## Tile.PathCostModifier Field
 A field that indicates the "cost" for pathfinding of this tile.  
 The default modifier is 1, and it should not be set to a value lower than that.  

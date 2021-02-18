@@ -1,15 +1,15 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
 ## PersonalityType.Register(TinyLife.PersonalityType) Method
-Registers this personality type to the [Types](./PersonalityType-Types.md 'TinyLife.PersonalityType.Types') registry  
+Registers this personality type to the [Types](PersonalityType-Types 'TinyLife.PersonalityType.Types') registry  
 ```csharp
 public static TinyLife.PersonalityType Register(TinyLife.PersonalityType type);
 ```
 #### Parameters
 <a name='TinyLife-PersonalityType-Register(TinyLife-PersonalityType)-type'></a>
-`type` [PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')  
+`type` [PersonalityType](PersonalityType 'TinyLife.PersonalityType')  
 The personality type to register  
   
 #### Returns
-[PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')  
+[PersonalityType](PersonalityType 'TinyLife.PersonalityType')  
 The personality type, for chaining  

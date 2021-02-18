@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetClosestSidewalk(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2) Method
 Returns the closest sidewalk position to the given road position.  
-A sidewalk is a tile whose name starts with "Concrete" that is [RoadRadius](./Map-RoadRadius.md 'TinyLife.World.Map.RoadRadius')+1 tiles away from the road marker.  
-Note that the road position must have [IsRoad(Microsoft.Xna.Framework.Point)](./Map-IsRoad(Point).md 'TinyLife.World.Map.IsRoad(Microsoft.Xna.Framework.Point)') return true for it.  
+A sidewalk is a tile whose name starts with "Concrete" that is [RoadRadius](Map-RoadRadius 'TinyLife.World.Map.RoadRadius')+1 tiles away from the road marker.  
+Note that the road position must have [IsRoad(Microsoft.Xna.Framework.Point)](Map-IsRoad(Point) 'TinyLife.World.Map.IsRoad(Microsoft.Xna.Framework.Point)') return true for it.  
 ```csharp
 public Microsoft.Xna.Framework.Point GetClosestSidewalk(Microsoft.Xna.Framework.Point road, Microsoft.Xna.Framework.Vector2 pos);
 ```

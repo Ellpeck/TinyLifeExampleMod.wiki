@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FoodTypedItem](./FoodTypedItem.md 'TinyLife.Objects.FoodTypedItem')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')
 ## FoodTypedItem.FoodType Field
-The [FoodType](./FoodType.md 'TinyLife.Skills.FoodType') that this food-typed item has  
+The [FoodType](FoodType 'TinyLife.Skills.FoodType') that this food-typed item has  
 ```csharp
 public FoodType FoodType;
 ```
 #### Field Value
-[FoodType](./FoodType.md 'TinyLife.Skills.FoodType')  
+[FoodType](FoodType 'TinyLife.Skills.FoodType')  

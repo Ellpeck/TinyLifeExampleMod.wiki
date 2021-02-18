@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Roof](./Roof.md 'TinyLife.World.Roof')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Roof](Roof 'TinyLife.World.Roof')
 ## Roof.DrawUi(Microsoft.Xna.Framework.Graphics.SpriteBatch, MLEM.Ui.Elements.Element, TinyLife.World.RoofType, int, float) Method
-Draws a [Roof](./Roof.md 'TinyLife.World.Roof') in ui space, only drawing a 1x1 area of it  
+Draws a [Roof](Roof 'TinyLife.World.Roof') in ui space, only drawing a 1x1 area of it  
 ```csharp
 public static void DrawUi(Microsoft.Xna.Framework.Graphics.SpriteBatch batch, MLEM.Ui.Elements.Element element, TinyLife.World.RoofType type, int colorIndex, float drawScale);
 ```
@@ -15,7 +15,7 @@ The sprite batch to use for drawing
 The element to draw the roof on  
   
 <a name='TinyLife-World-Roof-DrawUi(Microsoft-Xna-Framework-Graphics-SpriteBatch_MLEM-Ui-Elements-Element_TinyLife-World-RoofType_int_float)-type'></a>
-`type` [RoofType](./RoofType.md 'TinyLife.World.RoofType')  
+`type` [RoofType](RoofType 'TinyLife.World.RoofType')  
 The type of roof to draw  
   
 <a name='TinyLife-World-Roof-DrawUi(Microsoft-Xna-Framework-Graphics-SpriteBatch_MLEM-Ui-Elements-Element_TinyLife-World-RoofType_int_float)-colorIndex'></a>

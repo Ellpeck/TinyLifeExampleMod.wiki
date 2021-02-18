@@ -1,8 +1,11 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[GoHereAction](./GoHereAction.md 'TinyLife.Actions.GoHereAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[GoHereAction](GoHereAction 'TinyLife.Actions.GoHereAction')
 ## GoHereAction.AndThenIsCompleted() Method
+MultiAction version of [IsCompleted()](MultiAction-IsCompleted() 'TinyLife.Actions.MultiAction.IsCompleted()').  
+This method returns whether or not the main action is completed.  
 ```csharp
 protected override TinyLife.Actions.Action.CompletionType AndThenIsCompleted();
 ```
 #### Returns
-[Action.CompletionType](./Action-CompletionType.md 'TinyLife.Actions.Action.CompletionType')  
+[Action.CompletionType](Action-CompletionType 'TinyLife.Actions.Action.CompletionType')  
+Whether the main action is completed  

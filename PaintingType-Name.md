@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[PaintingType](./PaintingType.md 'TinyLife.Skills.PaintingType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[PaintingType](PaintingType 'TinyLife.Skills.PaintingType')
 ## PaintingType.Name Field
 The name of this painting type  
 ```csharp

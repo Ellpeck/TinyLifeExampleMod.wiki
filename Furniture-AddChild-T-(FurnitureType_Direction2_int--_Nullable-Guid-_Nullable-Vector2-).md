@@ -1,18 +1,21 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.AddChild&lt;T&gt;(TinyLife.Objects.FurnitureType, MLEM.Misc.Direction2, int[], System.Nullable&lt;System.Guid&gt;, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;) Method
-Adds a child to this furniture, setting its parent ([SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)](./Furniture-SetParent(Furniture_ObjectSpot).md 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture.  
+Adds a child to this furniture, setting its parent ([SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)](Furniture-SetParent(Furniture_ObjectSpot) 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture.  
 ```csharp
-public T AddChild<T>(TinyLife.Objects.FurnitureType type, MLEM.Misc.Direction2 rotation, int[] colors=null, System.Nullable<System.Guid> id=null, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null);
+public T AddChild<T>(TinyLife.Objects.FurnitureType type, MLEM.Misc.Direction2 rotation, int[] colors=null, System.Nullable<System.Guid> id=null, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null)
+    where T : TinyLife.Objects.Furniture;
 ```
 #### Type parameters
 <a name='TinyLife-Objects-Furniture-AddChild-T-(TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-_System-Nullable-Microsoft-Xna-Framework-Vector2-)-T'></a>
 `T`  
 The type of furniture that the child is  
+
+Constraints [Furniture](Furniture 'TinyLife.Objects.Furniture')  
   
 #### Parameters
 <a name='TinyLife-Objects-Furniture-AddChild-T-(TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-_System-Nullable-Microsoft-Xna-Framework-Vector2-)-type'></a>
-`type` [FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')  
+`type` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The type of furniture to construct as the child  
   
 <a name='TinyLife-Objects-Furniture-AddChild-T-(TinyLife-Objects-FurnitureType_MLEM-Misc-Direction2_int--_System-Nullable-System-Guid-_System-Nullable-Microsoft-Xna-Framework-Vector2-)-rotation'></a>

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Tile](./Tile.md 'TinyLife.World.Tile')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Tile](Tile 'TinyLife.World.Tile')
 ## Tile.Register(string, int, MLEM.Textures.TextureRegion, TinyLife.Utilities.ColorScheme, float, bool, bool, MLEM.Textures.TextureRegion) Method
 Registers a new tile with the given settings  
 ```csharp
@@ -19,7 +19,7 @@ The tile's price
 The texture region that this tile should use for rendering  
   
 <a name='TinyLife-World-Tile-Register(string_int_MLEM-Textures-TextureRegion_TinyLife-Utilities-ColorScheme_float_bool_bool_MLEM-Textures-TextureRegion)-colors'></a>
-`colors` [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')  
+`colors` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  
 The color scheme that this tile should have  
   
 <a name='TinyLife-World-Tile-Register(string_int_MLEM-Textures-TextureRegion_TinyLife-Utilities-ColorScheme_float_bool_bool_MLEM-Textures-TextureRegion)-pathCostModifier'></a>

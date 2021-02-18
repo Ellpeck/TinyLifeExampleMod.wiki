@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.Update(Microsoft.Xna.Framework.GameTime) Method
-This method is called every update frame for the [CurrentTool](./GameImpl-CurrentTool.md 'TinyLife.GameImpl.CurrentTool').  
+This method is called every update frame for the [CurrentTool](GameImpl-CurrentTool 'TinyLife.GameImpl.CurrentTool').  
 ```csharp
 public virtual void Update(Microsoft.Xna.Framework.GameTime time);
 ```

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.LoadStaticMap(string) Method
 Loads a static map with the given name from the game's content directory.  
-Note that the map is not validated ([Validate()](./Map-Validate().md 'TinyLife.World.Map.Validate()')).  
+Note that the map is not validated ([Validate()](Map-Validate() 'TinyLife.World.Map.Validate()')).  
 ```csharp
 public static TinyLife.World.Map LoadStaticMap(string name);
 ```
@@ -12,5 +12,5 @@ public static TinyLife.World.Map LoadStaticMap(string name);
 The name of the static map  
   
 #### Returns
-[Map](./Map.md 'TinyLife.World.Map')  
+[Map](Map 'TinyLife.World.Map')  
 The static map that was loaded  

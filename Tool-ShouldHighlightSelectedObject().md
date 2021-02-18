@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.ShouldHighlightSelectedObject() Method
-Whether or not the [SelectedObject](./Tool-SelectedObject.md 'TinyLife.Tools.Tool.SelectedObject') should currently have a white highlight around it.  
-This method defaults to return true if [IsMouseOnUi()](./GameImpl-IsMouseOnUi().md 'TinyLife.GameImpl.IsMouseOnUi()') is false.  
+Whether or not the [SelectedObject](Tool-SelectedObject 'TinyLife.Tools.Tool.SelectedObject') should currently have a white highlight around it.  
+This method defaults to return true if [IsMouseOnUi()](GameImpl-IsMouseOnUi() 'TinyLife.GameImpl.IsMouseOnUi()') is false.  
 ```csharp
 public virtual bool ShouldHighlightSelectedObject();
 ```

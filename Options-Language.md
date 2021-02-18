@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.Language Field
 The currently selected language's language code.  
-Determines the language used by [Localization](./Localization.md 'TinyLife.Localization').  
+Determines the language used by [Localization](Localization 'TinyLife.Localization').  
 ```csharp
 public string Language;
 ```

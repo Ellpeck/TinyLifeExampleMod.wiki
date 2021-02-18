@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Room](./Room.md 'TinyLife.World.Room')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Room](Room 'TinyLife.World.Room')
 ## Room.Validate() Method
 This method is called when this object is loaded from disk.  
 ```csharp

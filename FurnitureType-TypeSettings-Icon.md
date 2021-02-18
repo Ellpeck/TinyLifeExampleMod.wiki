@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](./FurnitureType-TypeSettings.md 'TinyLife.Objects.FurnitureType.TypeSettings')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](FurnitureType-TypeSettings 'TinyLife.Objects.FurnitureType.TypeSettings')
 ## FurnitureType.TypeSettings.Icon Field
 The build mode icon for this object, which represents the category / theme / mod that it comes from.  
 If this value is nonnull, the icon will be displayed in the corner of the build mode button for this object.  

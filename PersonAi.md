@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
 ## PersonAi Class
-This class holds the artificial intelligence implementation for a [Person](./Person.md 'TinyLife.Objects.Person').  
-The AI automatically selects actions based on their [ActionType.AiSettings](./ActionType-AiSettings.md 'TinyLife.Actions.ActionType.AiSettings').  
+This class holds the artificial intelligence implementation for a [Person](Person 'TinyLife.Objects.Person').  
+The AI automatically selects actions based on their [ActionType.AiSettings](ActionType-AiSettings 'TinyLife.Actions.ActionType.AiSettings').  
 ```csharp
 public class PersonAi
 ```

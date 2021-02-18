@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Lot](./Lot.md 'TinyLife.World.Lot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Lot](Lot 'TinyLife.World.Lot')
 ## Lot.AreRequirementsMet() Method
-Returns whether this lot [Type](./Lot-Type.md 'TinyLife.World.Lot.Type')'s [RequiredFurniture](./LotType-RequiredFurniture.md 'TinyLife.World.LotType.RequiredFurniture') requirements are currently met  
+Returns whether this lot [Type](Lot-Type 'TinyLife.World.Lot.Type')'s [RequiredFurniture](LotType-RequiredFurniture 'TinyLife.World.LotType.RequiredFurniture') requirements are currently met  
 ```csharp
 public bool AreRequirementsMet();
 ```

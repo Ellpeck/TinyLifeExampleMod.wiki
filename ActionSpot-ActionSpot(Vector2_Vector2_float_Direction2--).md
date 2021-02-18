@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[ActionSpot](./ActionSpot.md 'TinyLife.Objects.ActionSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')
 ## ActionSpot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[]) Constructor
 Creates a new action spot with the given settings  
 ```csharp

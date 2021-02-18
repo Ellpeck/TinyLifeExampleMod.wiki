@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Uis](./TinyLife-Uis.md 'TinyLife.Uis').[CharacterCreator](./CharacterCreator.md 'TinyLife.Uis.CharacterCreator')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Uis](TinyLife-Uis 'TinyLife.Uis').[CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator')
 ## CharacterCreator.Open(TinyLife.Objects.Person, bool) Method
-Opens a new [CharacterCreator](./CharacterCreator.md 'TinyLife.Uis.CharacterCreator') for the given person (and their household).  
+Opens a new [CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator') for the given person (and their household).  
 ```csharp
 public static void Open(TinyLife.Objects.Person person, bool full);
 ```
 #### Parameters
 <a name='TinyLife-Uis-CharacterCreator-Open(TinyLife-Objects-Person_bool)-person'></a>
-`person` [Person](./Person.md 'TinyLife.Objects.Person')  
+`person` [Person](Person 'TinyLife.Objects.Person')  
 The person to open in the character creator  
   
 <a name='TinyLife-Uis-CharacterCreator-Open(TinyLife-Objects-Person_bool)-full'></a>

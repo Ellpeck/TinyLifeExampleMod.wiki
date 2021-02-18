@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[MapSection](./MapSection.md 'TinyLife.World.MapSection')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[MapSection](MapSection 'TinyLife.World.MapSection')
 ## MapSection.Pos Property
 The position, in tile coordinates, of this section's top left corner.  
 ```csharp

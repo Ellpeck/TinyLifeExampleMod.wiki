@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.GetWallsInTheWay(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2) Method
 Returns a set of walls that would be in the way if this furniture type was placed at the given position with the given rotation  
 ```csharp
@@ -7,7 +7,7 @@ public System.Collections.Generic.IEnumerable<TinyLife.World.Wall> GetWallsInThe
 ```
 #### Parameters
 <a name='TinyLife-Objects-FurnitureType-GetWallsInTheWay(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to place the furniture on  
   
 <a name='TinyLife-Objects-FurnitureType-GetWallsInTheWay(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2)-pos'></a>
@@ -19,5 +19,5 @@ The position that the furniture should be placed at
 The rotation that the furniture should have  
   
 #### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Wall](./Wall.md 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Wall](Wall 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of walls that would be in the way  

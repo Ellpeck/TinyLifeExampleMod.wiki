@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[Job](./Job.md 'TinyLife.Goals.Job')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[Job](Job 'TinyLife.Goals.Job')
 ## Job.Update(System.TimeSpan) Method
-Updates this job, changing the [Performance](./Job-Performance.md 'TinyLife.Goals.Job.Performance') and [Level](./Job-Level.md 'TinyLife.Goals.Job.Level') according to this job's person's current actions.  
-This is called in [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](./Person-Update(GameTime_TimeSpan_GameSpeed).md 'TinyLife.Objects.Person.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+Updates this job, changing the [Performance](Job-Performance 'TinyLife.Goals.Job.Performance') and [Level](Job-Level 'TinyLife.Goals.Job.Level') according to this job's person's current actions.  
+This is called in [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](Person-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Objects.Person.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
 ```csharp
 public void Update(System.TimeSpan passedInGame);
 ```

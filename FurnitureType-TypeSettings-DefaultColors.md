@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](./FurnitureType-TypeSettings.md 'TinyLife.Objects.FurnitureType.TypeSettings')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](FurnitureType-TypeSettings 'TinyLife.Objects.FurnitureType.TypeSettings')
 ## FurnitureType.TypeSettings.DefaultColors Field
 The default color selection for this furniture type.  
-If not specified, this defaults to the first entries in each of the [ColorSchemes](./FurnitureType-TypeSettings-ColorSchemes.md 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes').  
+If not specified, this defaults to the first entries in each of the [ColorSchemes](FurnitureType-TypeSettings-ColorSchemes 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes').  
 ```csharp
 public int[] DefaultColors;
 ```

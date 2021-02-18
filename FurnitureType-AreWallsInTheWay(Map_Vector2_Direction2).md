@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.AreWallsInTheWay(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2) Method
 Returns whether or not there would be walls in the way if this furniture type was placed at the given position with the given rotation  
 ```csharp
@@ -7,7 +7,7 @@ public bool AreWallsInTheWay(TinyLife.World.Map map, Microsoft.Xna.Framework.Vec
 ```
 #### Parameters
 <a name='TinyLife-Objects-FurnitureType-AreWallsInTheWay(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to place the furniture on  
   
 <a name='TinyLife-Objects-FurnitureType-AreWallsInTheWay(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2)-pos'></a>

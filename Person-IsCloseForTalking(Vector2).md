@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.IsCloseForTalking(Microsoft.Xna.Framework.Vector2) Method
 Returns true if [pos](#TinyLife-Objects-Person-IsCloseForTalking(Microsoft-Xna-Framework-Vector2)-pos 'TinyLife.Objects.Person.IsCloseForTalking(Microsoft.Xna.Framework.Vector2).pos') is considered close enough for talking.  
 For a person to be close enough for talking, they have to be at least 0.25 and at most 2.5 tiles away.  

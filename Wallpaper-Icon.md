@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
 ## Wallpaper.Icon Field
 The build mode icon for this object, which represents the category / theme / mod that it comes from.  
 If this value is nonnull, the icon will be displayed in the corner of the build mode button for this object.  

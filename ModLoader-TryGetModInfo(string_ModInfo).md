@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[ModLoader](./ModLoader.md 'TinyLife.Mods.ModLoader')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[ModLoader](ModLoader 'TinyLife.Mods.ModLoader')
 ## ModLoader.TryGetModInfo(string, TinyLife.Mods.ModInfo) Method
-This method can be used to gather a [ModInfo](./ModInfo.md 'TinyLife.Mods.ModInfo') for a mod that is currently loaded with the given id.  
-If no mod with that id is currently loaded, this method returns false and assigns null to [ModInfo](./ModInfo.md 'TinyLife.Mods.ModInfo').  
+This method can be used to gather a [ModInfo](ModInfo 'TinyLife.Mods.ModInfo') for a mod that is currently loaded with the given id.  
+If no mod with that id is currently loaded, this method returns false and assigns null to [ModInfo](ModInfo 'TinyLife.Mods.ModInfo').  
 ```csharp
 public static bool TryGetModInfo(string id, out TinyLife.Mods.ModInfo info);
 ```
@@ -12,7 +12,7 @@ public static bool TryGetModInfo(string id, out TinyLife.Mods.ModInfo info);
 The id of the mod to get  
   
 <a name='TinyLife-Mods-ModLoader-TryGetModInfo(string_TinyLife-Mods-ModInfo)-info'></a>
-`info` [ModInfo](./ModInfo.md 'TinyLife.Mods.ModInfo')  
+`info` [ModInfo](ModInfo 'TinyLife.Mods.ModInfo')  
 The info that will be returned about the mod  
   
 #### Returns

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.GetDisplayName() Method
 Returns a localized string that explains this action in short.  
-By default, this method returns [GetDisplayName(TinyLife.Actions.ActionInfo)](./ActionType-GetDisplayName(ActionInfo).md 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)').  
+By default, this method returns [GetDisplayName(TinyLife.Actions.ActionInfo)](ActionType-GetDisplayName(ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)').  
 ```csharp
 public virtual string GetDisplayName();
 ```

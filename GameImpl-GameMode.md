@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.GameMode Enum
 An enumeration that contains values representing the different game modes the game can be in  
 ```csharp

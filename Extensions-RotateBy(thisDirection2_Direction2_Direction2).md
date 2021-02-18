@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[Extensions](./Extensions.md 'TinyLife.Utilities.Extensions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[Extensions](Extensions 'TinyLife.Utilities.Extensions')
 ## Extensions.RotateBy(MLEM.Misc.Direction2, MLEM.Misc.Direction2, MLEM.Misc.Direction2) Method
 Rotates the given direction by a given reference direction.  
 ```csharp

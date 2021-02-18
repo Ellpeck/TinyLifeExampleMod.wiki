@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.CanSaveOrSwitchModes() Method
-Whether or not the game [CanSaveOrSwitchModes()](./GameImpl-CanSaveOrSwitchModes().md 'TinyLife.GameImpl.CanSaveOrSwitchModes()') currently, while this tool is selected  
+Whether or not the game [CanSaveOrSwitchModes()](GameImpl-CanSaveOrSwitchModes() 'TinyLife.GameImpl.CanSaveOrSwitchModes()') currently, while this tool is selected  
 ```csharp
 public virtual bool CanSaveOrSwitchModes();
 ```

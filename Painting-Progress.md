@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Painting](./Painting.md 'TinyLife.Objects.Painting')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Painting](Painting 'TinyLife.Objects.Painting')
 ## Painting.Progress Field
-The progress that has been done on this painting by the [Creator](./Painting-Creator.md 'TinyLife.Objects.Painting.Creator') so far.  
+The progress that has been done on this painting by the [Creator](Painting-Creator 'TinyLife.Objects.Painting.Creator') so far.  
 This value defaults to 1, which is 100%.  
 ```csharp
 public float Progress;

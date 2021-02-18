@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.GetInProgressTime() Method
 Returns the amount of time that this action has "properly" been in progress for.  
-This is used by [MultiAction](./MultiAction.md 'TinyLife.Actions.MultiAction') and [SocialAction](./SocialAction.md 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
-By default, [ElapsedTime](./Action-ElapsedTime.md 'TinyLife.Actions.Action.ElapsedTime') is returned.  
+This is used by [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') and [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
+By default, [ElapsedTime](Action-ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is returned.  
 ```csharp
 protected virtual System.TimeSpan GetInProgressTime();
 ```

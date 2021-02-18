@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.Pose Enum
-An enumeration that represents a set of poses that a [Person](./Person.md 'TinyLife.Objects.Person') can display  
+An enumeration that represents a set of poses that a [Person](Person 'TinyLife.Objects.Person') can display  
 ```csharp
 public enum Person.Pose
 ```

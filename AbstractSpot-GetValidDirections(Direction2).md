@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[AbstractSpot](./AbstractSpot.md 'TinyLife.Objects.AbstractSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot')
 ## AbstractSpot.GetValidDirections(MLEM.Misc.Direction2) Method
-Returns the [ValidDirections](./AbstractSpot-ValidDirections.md 'TinyLife.Objects.AbstractSpot.ValidDirections') of this spot, but rotated by the given [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2').  
+Returns the [ValidDirections](AbstractSpot-ValidDirections 'TinyLife.Objects.AbstractSpot.ValidDirections') of this spot, but rotated by the given [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2').  
 ```csharp
 public System.Collections.Generic.IEnumerable<MLEM.Misc.Direction2> GetValidDirections(MLEM.Misc.Direction2 rotation);
 ```

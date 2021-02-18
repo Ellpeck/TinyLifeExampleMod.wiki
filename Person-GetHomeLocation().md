@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.GetHomeLocation() Method
-Shorthand method for [GetHomeLocation(TinyLife.Objects.Person)](./Lot-GetHomeLocation(Person).md 'TinyLife.World.Lot.GetHomeLocation(TinyLife.Objects.Person)') that returns the home location of this person's [Household](./Person-Household.md 'TinyLife.Objects.Person.Household')'s lot  
+Shorthand method for [GetHomeLocation(TinyLife.Objects.Person)](Lot-GetHomeLocation(Person) 'TinyLife.World.Lot.GetHomeLocation(TinyLife.Objects.Person)') that returns the home location of this person's [Household](Person-Household 'TinyLife.Objects.Person.Household')'s lot  
 ```csharp
 public Microsoft.Xna.Framework.Vector2 GetHomeLocation();
 ```

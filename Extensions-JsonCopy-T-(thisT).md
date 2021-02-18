@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[Extensions](./Extensions.md 'TinyLife.Utilities.Extensions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[Extensions](Extensions 'TinyLife.Utilities.Extensions')
 ## Extensions.JsonCopy&lt;T&gt;(T) Method
 Copies the given object using the [TinyLife.SaveHandler.Serializer](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.SaveHandler.Serializer 'TinyLife.SaveHandler.Serializer').  
 ```csharp

@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.HasSkillLevel(TinyLife.Skills.SkillType, int) Method
-Returns whether this person has a [Skill](./Skill.md 'TinyLife.Skills.Skill') of the given type and whether its value is high enough.  
+Returns whether this person has a [Skill](Skill 'TinyLife.Skills.Skill') of the given type and whether its value is high enough.  
 ```csharp
 public bool HasSkillLevel(TinyLife.Skills.SkillType type, int level);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-HasSkillLevel(TinyLife-Skills-SkillType_int)-type'></a>
-`type` [SkillType](./SkillType.md 'TinyLife.Skills.SkillType')  
+`type` [SkillType](SkillType 'TinyLife.Skills.SkillType')  
 The type of skill to query  
   
 <a name='TinyLife-Objects-Person-HasSkillLevel(TinyLife-Skills-SkillType_int)-level'></a>

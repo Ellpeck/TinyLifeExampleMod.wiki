@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[AbstractSpot](./AbstractSpot.md 'TinyLife.Objects.AbstractSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot')
 ## AbstractSpot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[]) Constructor
 Creates a new spot with the given data.  
-This is called by [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot') and [ActionSpot](./ActionSpot.md 'TinyLife.Objects.ActionSpot').  
+This is called by [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') and [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot').  
 ```csharp
 protected AbstractSpot(Microsoft.Xna.Framework.Vector2 offset, Microsoft.Xna.Framework.Vector2 visualOffset, float yOffset, MLEM.Misc.Direction2[] validDirections);
 ```

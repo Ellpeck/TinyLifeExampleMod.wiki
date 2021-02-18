@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.HasPersonality(TinyLife.PersonalityType) Method
-Returns whether this person has the given [PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')  
+Returns whether this person has the given [PersonalityType](PersonalityType 'TinyLife.PersonalityType')  
 ```csharp
 public bool HasPersonality(TinyLife.PersonalityType type);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-HasPersonality(TinyLife-PersonalityType)-type'></a>
-`type` [PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')  
+`type` [PersonalityType](PersonalityType 'TinyLife.PersonalityType')  
 The personality type to query  
   
 #### Returns

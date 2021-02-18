@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool) Method
 Plays a sound at the given location (in world space) statically.  
-If the sound should move while being played, use [PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool)](./Map-PlaySound(SoundEffect_AudioEmitter_float_float_bool).md 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool)') instead.  
+If the sound should move while being played, use [PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool)](Map-PlaySound(SoundEffect_AudioEmitter_float_float_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool)') instead.  
 Note that the returned [Microsoft.Xna.Framework.Audio.SoundEffectInstance](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffectInstance 'Microsoft.Xna.Framework.Audio.SoundEffectInstance') does not need to be disposed when it is finished playing.  
 ```csharp
 public Microsoft.Xna.Framework.Audio.SoundEffectInstance PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect sound, Microsoft.Xna.Framework.Vector2 pos, float volume=1f, float pitch=0f, bool loop=false);

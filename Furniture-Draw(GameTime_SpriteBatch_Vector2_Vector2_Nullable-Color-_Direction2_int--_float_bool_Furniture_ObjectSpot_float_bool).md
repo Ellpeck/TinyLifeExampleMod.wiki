@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;, MLEM.Misc.Direction2, int[], float, bool, TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, float, bool) Method
 Draws this furniture in the world with the given settings.  
-This is a more generalized version of [Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)](./Furniture-Draw(GameTime_SpriteBatch_Vector2_Nullable-Color-).md 'TinyLife.Objects.Furniture.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)')  
+This is a more generalized version of [Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)](Furniture-Draw(GameTime_SpriteBatch_Vector2_Nullable-Color-) 'TinyLife.Objects.Furniture.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)')  
 ```csharp
 public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 pos, Microsoft.Xna.Framework.Vector2 drawPos, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor, MLEM.Misc.Direction2 rotation, int[] colors, float drawScale, bool pivot, TinyLife.Objects.Furniture parent, TinyLife.Objects.ObjectSpot parentSpot, float depthOffset, bool held);
 ```
@@ -44,11 +44,11 @@ The scale to draw the furniture with
 Whether or not to move the furniture by its texture's pivot point  
   
 <a name='TinyLife-Objects-Furniture-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Nullable-Microsoft-Xna-Framework-Color-_MLEM-Misc-Direction2_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool)-parent'></a>
-`parent` [Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+`parent` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The object that this furniture is latched on to, or null if there is none  
   
 <a name='TinyLife-Objects-Furniture-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Nullable-Microsoft-Xna-Framework-Color-_MLEM-Misc-Direction2_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool)-parentSpot'></a>
-`parentSpot` [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+`parentSpot` [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 The object spot that this furntiture is in, or null if there is none  
   
 <a name='TinyLife-Objects-Furniture-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Nullable-Microsoft-Xna-Framework-Color-_MLEM-Misc-Direction2_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool)-depthOffset'></a>
@@ -57,5 +57,5 @@ A value that is added onto the calculated depth of the object
   
 <a name='TinyLife-Objects-Furniture-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Nullable-Microsoft-Xna-Framework-Color-_MLEM-Misc-Direction2_int--_float_bool_TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_float_bool)-held'></a>
 `held` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether or not this item is currently being held by a [Person](./Person.md 'TinyLife.Objects.Person')  
+Whether or not this item is currently being held by a [Person](Person 'TinyLife.Objects.Person')  
   

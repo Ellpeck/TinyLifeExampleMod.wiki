@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.StartedAutomatically Property
-If this value is true, this action was started using [PersonAi](./PersonAi.md 'TinyLife.Objects.PersonAi') or through another action rather than by the player  
+If this value is true, this action was started using [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') or through another action rather than by the player  
 ```csharp
 public bool StartedAutomatically { get; set; }
 ```

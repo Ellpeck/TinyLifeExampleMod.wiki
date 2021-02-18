@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[OpeningType](./OpeningType.md 'TinyLife.World.OpeningType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[OpeningType](OpeningType 'TinyLife.World.OpeningType')
 ## OpeningType.DrawUi(MLEM.Ui.Elements.Element, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.GameTime, int, float) Method
 Draws this opening in ui space rather than world space  
 ```csharp

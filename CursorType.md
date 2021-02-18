@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Uis](./TinyLife-Uis.md 'TinyLife.Uis')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Uis](TinyLife-Uis 'TinyLife.Uis')
 ## CursorType Enum
-An enumeration that defines types of cursor graphics that can be set using [SetCursor(TinyLife.Uis.CursorType)](./Cursor-SetCursor(CursorType).md 'TinyLife.Uis.Cursor.SetCursor(TinyLife.Uis.CursorType)')  
+An enumeration that defines types of cursor graphics that can be set using [SetCursor(TinyLife.Uis.CursorType)](Cursor-SetCursor(CursorType) 'TinyLife.Uis.Cursor.SetCursor(TinyLife.Uis.CursorType)')  
 ```csharp
 public enum CursorType
 ```

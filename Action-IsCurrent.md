@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.IsCurrent Property
 Returns true if this action instance is currently active.  
-This is a shorthand for a [CurrentActions](./Person-CurrentActions.md 'TinyLife.Objects.Person.CurrentActions') containment check.  
+This is a shorthand for a [CurrentActions](Person-CurrentActions 'TinyLife.Objects.Person.CurrentActions') containment check.  
 ```csharp
 public bool IsCurrent { get; }
 ```

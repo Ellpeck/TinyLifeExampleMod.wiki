@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.IsInBounds(Microsoft.Xna.Framework.Point) Method
-Returns whether the given position is in bounds of this map's [Size](./Map-Size.md 'TinyLife.World.Map.Size')  
+Returns whether the given position is in bounds of this map's [Size](Map-Size 'TinyLife.World.Map.Size')  
 ```csharp
 public bool IsInBounds(Microsoft.Xna.Framework.Point pos);
 ```

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetLot(Microsoft.Xna.Framework.Point) Method
 Returns the lot that is present at the given position.  
-The lot returned will always have its [Area](./Lot-Area.md 'TinyLife.World.Lot.Area') contain the passed position.  
+The lot returned will always have its [Area](Lot-Area 'TinyLife.World.Lot.Area') contain the passed position.  
 ```csharp
 public TinyLife.World.Lot GetLot(Microsoft.Xna.Framework.Point pos);
 ```
@@ -12,5 +12,5 @@ public TinyLife.World.Lot GetLot(Microsoft.Xna.Framework.Point pos);
 The position to query  
   
 #### Returns
-[Lot](./Lot.md 'TinyLife.World.Lot')  
+[Lot](Lot 'TinyLife.World.Lot')  
 The lot at that position, or null if there is none  

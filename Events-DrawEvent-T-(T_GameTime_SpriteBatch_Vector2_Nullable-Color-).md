@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[Events](./Events.md 'TinyLife.Mods.Events')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[Events](Events 'TinyLife.Mods.Events')
 ## Events.DrawEvent&lt;T&gt;(T, Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;) Delegate
 A delegate used by events that are invoked when something is drawn.  
-This event has no [EventPhase](./EventPhase.md 'TinyLife.Mods.EventPhase') attached to it, since drawing is done in a sorted fashion anyway.  
+This event has no [EventPhase](EventPhase 'TinyLife.Mods.EventPhase') attached to it, since drawing is done in a sorted fashion anyway.  
 ```csharp
 public delegate void Events.DrawEvent<in T>(T obj, Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor);
 ```

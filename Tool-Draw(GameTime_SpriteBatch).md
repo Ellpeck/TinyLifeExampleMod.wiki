@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch) Method
-This method is called every draw frame for the [CurrentTool](./GameImpl-CurrentTool.md 'TinyLife.GameImpl.CurrentTool').  
+This method is called every draw frame for the [CurrentTool](GameImpl-CurrentTool 'TinyLife.GameImpl.CurrentTool').  
 Note that this method is only called if the mouse is not hovering over any ui elements.  
 ```csharp
 public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch);

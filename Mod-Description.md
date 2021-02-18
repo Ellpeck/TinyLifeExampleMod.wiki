@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Mods](./TinyLife-Mods.md 'TinyLife.Mods').[Mod](./Mod.md 'TinyLife.Mods.Mod')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Mods](TinyLife-Mods 'TinyLife.Mods').[Mod](Mod 'TinyLife.Mods.Mod')
 ## Mod.Description Property
 The description of this mod, which will be visible in the options menu.  
-To localize the description, use [Localization](./Localization.md 'TinyLife.Localization').  
+To localize the description, use [Localization](Localization 'TinyLife.Localization').  
 ```csharp
 public abstract string Description { get; }
 ```

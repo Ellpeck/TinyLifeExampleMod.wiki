@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife')
 ## GenealogyType Enum
-An enumeration that represents the type that a [Relationship](./Relationship.md 'TinyLife.Relationship')'s genealogy can have.  
+An enumeration that represents the type that a [Relationship](Relationship 'TinyLife.Relationship')'s genealogy can have.  
 Note that these typs are deliberately gender-neutral.  
 ```csharp
 public enum GenealogyType

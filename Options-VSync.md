@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.VSync Field
 Whether vertical synchronization is currently turned on  
 ```csharp

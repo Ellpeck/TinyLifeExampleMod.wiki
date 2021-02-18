@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.Map Property
 The map that the game is currently on, or ```csharp
 null
@@ -9,4 +9,4 @@ ain menu
 public TinyLife.World.Map Map { get; set; }
 ```
 #### Property Value
-[Map](./Map.md 'TinyLife.World.Map')  
+[Map](Map 'TinyLife.World.Map')  

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
 ## Wallpaper.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, TinyLife.World.WallMode, bool, bool, float, float, bool) Method
 Draws this wallpaper on the given wall with the given data.  
 ```csharp
@@ -19,8 +19,8 @@ The sprite batch used for rendering
 The position, in screen coordinates, that the wall should be drawn at  
   
 <a name='TinyLife-World-Wallpaper-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_TinyLife-World-WallMode_bool_bool_float_float_bool)-mode'></a>
-`mode` [WallMode](./WallMode.md 'TinyLife.World.WallMode')  
-The [WallMode](./WallMode.md 'TinyLife.World.WallMode') that the wall should be drawn with  
+`mode` [WallMode](WallMode 'TinyLife.World.WallMode')  
+The [WallMode](WallMode 'TinyLife.World.WallMode') that the wall should be drawn with  
   
 <a name='TinyLife-World-Wallpaper-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_Microsoft-Xna-Framework-Vector2_TinyLife-World-WallMode_bool_bool_float_float_bool)-isDown'></a>
 `isDown` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

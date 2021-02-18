@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Tile](./Tile.md 'TinyLife.World.Tile')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Tile](Tile 'TinyLife.World.Tile')
 ## Tile.CanBuy Field
 A field that indicates whether this tile can be bought without the "ShowNonBuyable" cheat enabled  
 ```csharp

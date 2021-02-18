@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Opening](./Opening.md 'TinyLife.World.Opening')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Opening](Opening 'TinyLife.World.Opening')
 ## Opening.Color Field
-The index of the [OpeningType](./OpeningType.md 'TinyLife.World.OpeningType')'s [ColorScheme](./OpeningType-ColorScheme.md 'TinyLife.World.OpeningType.ColorScheme') that this opening instance has  
+The index of the [OpeningType](OpeningType 'TinyLife.World.OpeningType')'s [ColorScheme](OpeningType-ColorScheme 'TinyLife.World.OpeningType.ColorScheme') that this opening instance has  
 ```csharp
 public readonly int Color;
 ```

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
+#### [Tiny Life](Home 'Home')
 ## TinyLife.Uis Namespace
 ### Classes
-- [CharacterCreator](./CharacterCreator.md 'TinyLife.Uis.CharacterCreator')
-- [Cursor](./Cursor.md 'TinyLife.Uis.Cursor')
-- [Notifications](./Notifications.md 'TinyLife.Uis.Notifications')
+- [CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator')
+- [Cursor](Cursor 'TinyLife.Uis.Cursor')
+- [Notifications](Notifications 'TinyLife.Uis.Notifications')
 ### Enums
-- [CursorType](./CursorType.md 'TinyLife.Uis.CursorType')
+- [CursorType](CursorType 'TinyLife.Uis.CursorType')

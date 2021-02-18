@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[Skill](./Skill.md 'TinyLife.Skills.Skill')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[Skill](Skill 'TinyLife.Skills.Skill')
 ## Skill.GetRequiredPointsToNextLevel() Method
 Returns the amount of skill points that is required to reach the next level.  
-This value is depenedent on the current [Level](./Skill-Level.md 'TinyLife.Skills.Skill.Level'), meaning higher skill levels are harder to reach.  
+This value is depenedent on the current [Level](Skill-Level 'TinyLife.Skills.Skill.Level'), meaning higher skill levels are harder to reach.  
 ```csharp
 public int GetRequiredPointsToNextLevel();
 ```

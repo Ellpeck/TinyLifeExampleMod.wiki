@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Need](./Need.md 'TinyLife.Need')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Need](Need 'TinyLife.Need')
 ## Need.Value Property
 The current value of this need.  
-Automatically gets clamped to a number between 0 and [Max](./Need-Max.md 'TinyLife.Need.Max').  
+Automatically gets clamped to a number between 0 and [Max](Need-Max 'TinyLife.Need.Max').  
 ```csharp
 public float Value { get; set; }
 ```

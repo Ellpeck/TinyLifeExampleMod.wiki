@@ -1,18 +1,21 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.SetHeldObject&lt;T&gt;(TinyLife.Objects.FurnitureType, int[], System.Nullable&lt;System.Guid&gt;) Method
 Sets the person's held object to the given furniture type, with the given data, and returns the created instance.  
 ```csharp
-public T SetHeldObject<T>(TinyLife.Objects.FurnitureType type, int[] colors=null, System.Nullable<System.Guid> id=null);
+public T SetHeldObject<T>(TinyLife.Objects.FurnitureType type, int[] colors=null, System.Nullable<System.Guid> id=null)
+    where T : TinyLife.Objects.Furniture;
 ```
 #### Type parameters
 <a name='TinyLife-Objects-Person-SetHeldObject-T-(TinyLife-Objects-FurnitureType_int--_System-Nullable-System-Guid-)-T'></a>
 `T`  
 The type that the created furniture is expected to have  
+
+Constraints [Furniture](Furniture 'TinyLife.Objects.Furniture')  
   
 #### Parameters
 <a name='TinyLife-Objects-Person-SetHeldObject-T-(TinyLife-Objects-FurnitureType_int--_System-Nullable-System-Guid-)-type'></a>
-`type` [FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')  
+`type` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The type of furniture to construct  
   
 <a name='TinyLife-Objects-Person-SetHeldObject-T-(TinyLife-Objects-FurnitureType_int--_System-Nullable-System-Guid-)-colors'></a>

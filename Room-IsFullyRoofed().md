@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Room](./Room.md 'TinyLife.World.Room')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Room](Room 'TinyLife.World.Room')
 ## Room.IsFullyRoofed() Method
-Returns whether or not this room has a [Roof](./Roof.md 'TinyLife.World.Roof') on all of its [Tiles](./Room-Tiles.md 'TinyLife.World.Room.Tiles')  
+Returns whether or not this room has a [Roof](Roof 'TinyLife.World.Roof') on all of its [Tiles](Room-Tiles 'TinyLife.World.Room.Tiles')  
 ```csharp
 public bool IsFullyRoofed();
 ```

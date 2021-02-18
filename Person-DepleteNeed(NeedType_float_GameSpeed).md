@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.DepleteNeed(TinyLife.NeedType, float, TinyLife.GameSpeed) Method
-Depletes this person's [Need](./Need.md 'TinyLife.Need') with the given [NeedType](./NeedType.md 'TinyLife.NeedType') by the given amount  
+Depletes this person's [Need](Need 'TinyLife.Need') with the given [NeedType](NeedType 'TinyLife.NeedType') by the given amount  
 Note that, when the "NoNeed" cheat is active, this method does nothing.  
 ```csharp
 public void DepleteNeed(TinyLife.NeedType type, float amount, TinyLife.GameSpeed speed);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-DepleteNeed(TinyLife-NeedType_float_TinyLife-GameSpeed)-type'></a>
-`type` [NeedType](./NeedType.md 'TinyLife.NeedType')  
+`type` [NeedType](NeedType 'TinyLife.NeedType')  
 The type of need to deplete  
   
 <a name='TinyLife-Objects-Person-DepleteNeed(TinyLife-NeedType_float_TinyLife-GameSpeed)-amount'></a>
@@ -16,6 +16,6 @@ The type of need to deplete
 The amount to deplete the need by  
   
 <a name='TinyLife-Objects-Person-DepleteNeed(TinyLife-NeedType_float_TinyLife-GameSpeed)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The speed that the need depletion should be influenced by  
   

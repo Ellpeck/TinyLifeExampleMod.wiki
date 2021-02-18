@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[ActionVariety](./ActionVariety.md 'TinyLife.Actions.ActionVariety')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')
 ## ActionVariety(string) Constructor
 Creates a new action variety with the given name  
 ```csharp

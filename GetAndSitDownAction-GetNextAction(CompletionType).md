@@ -1,12 +1,17 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[GetAndSitDownAction](./GetAndSitDownAction.md 'TinyLife.Actions.GetAndSitDownAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[GetAndSitDownAction](GetAndSitDownAction 'TinyLife.Actions.GetAndSitDownAction')
 ## GetAndSitDownAction.GetNextAction(TinyLife.Actions.Action.CompletionType) Method
+Returns an action that should be queued up immediately after this action completes.  
+The queued up action is immediately started in the slot that this action occupied.  
+Can be null, and is null by default.  
 ```csharp
 public override TinyLife.Actions.Action GetNextAction(TinyLife.Actions.Action.CompletionType completion);
 ```
 #### Parameters
 <a name='TinyLife-Actions-GetAndSitDownAction-GetNextAction(TinyLife-Actions-Action-CompletionType)-completion'></a>
-`completion` [Action.CompletionType](./Action-CompletionType.md 'TinyLife.Actions.Action.CompletionType')  
+`completion` [Action.CompletionType](Action-CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The type that this action completed with  
   
 #### Returns
-[Action](./Action.md 'TinyLife.Actions.Action')  
+[Action](Action 'TinyLife.Actions.Action')  
+The follow-up action  

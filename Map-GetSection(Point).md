@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetSection(Microsoft.Xna.Framework.Point) Method
-Returns the [MapSection](./MapSection.md 'TinyLife.World.MapSection') at the given tile position  
+Returns the [MapSection](MapSection 'TinyLife.World.MapSection') at the given tile position  
 ```csharp
 public TinyLife.World.MapSection GetSection(Microsoft.Xna.Framework.Point pos);
 ```
@@ -11,5 +11,5 @@ public TinyLife.World.MapSection GetSection(Microsoft.Xna.Framework.Point pos);
 The tile position  
   
 #### Returns
-[MapSection](./MapSection.md 'TinyLife.World.MapSection')  
+[MapSection](MapSection 'TinyLife.World.MapSection')  
 The section at that position  

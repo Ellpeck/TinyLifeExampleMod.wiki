@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wall](./Wall.md 'TinyLife.World.Wall')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wall](Wall 'TinyLife.World.Wall')
 ## Wall(Microsoft.Xna.Framework.Point[]) Constructor
 Creates a new wall at the given position, with the implicitly given verticality  
 ```csharp

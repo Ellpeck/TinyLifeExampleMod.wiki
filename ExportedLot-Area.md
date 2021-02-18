@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[ExportedLot](./ExportedLot.md 'TinyLife.World.ExportedLot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[ExportedLot](ExportedLot 'TinyLife.World.ExportedLot')
 ## ExportedLot.Area Field
 The area that this lot covers in the world  
 ```csharp

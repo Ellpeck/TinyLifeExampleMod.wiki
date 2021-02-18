@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.DisplayAsTab Field
-Whether or not this tool should be displayed as a tab (like the [RemoveTool](./Tool-RemoveTool.md 'TinyLife.Tools.Tool.RemoveTool')) or a button in the build menu  
+Whether or not this tool should be displayed as a tab (like the [RemoveTool](Tool-RemoveTool 'TinyLife.Tools.Tool.RemoveTool')) or a button in the build menu  
 ```csharp
 public readonly bool DisplayAsTab;
 ```

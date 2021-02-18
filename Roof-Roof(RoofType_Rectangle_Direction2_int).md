@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Roof](./Roof.md 'TinyLife.World.Roof')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Roof](Roof 'TinyLife.World.Roof')
 ## Roof(TinyLife.World.RoofType, Microsoft.Xna.Framework.Rectangle, MLEM.Misc.Direction2, int) Constructor
 Creates a new roof with the given settings  
 ```csharp
@@ -7,7 +7,7 @@ public Roof(TinyLife.World.RoofType type, Microsoft.Xna.Framework.Rectangle area
 ```
 #### Parameters
 <a name='TinyLife-World-Roof-Roof(TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int)-type'></a>
-`type` [RoofType](./RoofType.md 'TinyLife.World.RoofType')  
+`type` [RoofType](RoofType 'TinyLife.World.RoofType')  
 The type of the roof  
   
 <a name='TinyLife-World-Roof-Roof(TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int)-area'></a>

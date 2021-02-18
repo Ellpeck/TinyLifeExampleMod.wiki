@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.Weekday Property
-The current in-game weekday, based on [CurrentTime](./GameImpl-CurrentTime.md 'TinyLife.GameImpl.CurrentTime')  
+The current in-game weekday, based on [CurrentTime](GameImpl-CurrentTime 'TinyLife.GameImpl.CurrentTime')  
 ```csharp
 public System.DayOfWeek Weekday { get; }
 ```

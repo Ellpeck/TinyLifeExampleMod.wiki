@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[MapSection](./MapSection.md 'TinyLife.World.MapSection')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[MapSection](MapSection 'TinyLife.World.MapSection')
 ## MapSection.RemoveOutdatedRooms() Method
 Removes all outdated rooms on this map.  
-This is called by [AddWall(TinyLife.World.Wall, bool)](./Map-AddWall(Wall_bool).md 'TinyLife.World.Map.AddWall(TinyLife.World.Wall, bool)') and a few other methods.  
+This is called by [AddWall(TinyLife.World.Wall, bool)](Map-AddWall(Wall_bool) 'TinyLife.World.Map.AddWall(TinyLife.World.Wall, bool)') and a few other methods.  
 ```csharp
 public bool RemoveOutdatedRooms();
 ```

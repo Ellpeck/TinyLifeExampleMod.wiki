@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[WornClothes](./WornClothes.md 'TinyLife.Objects.WornClothes')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[WornClothes](WornClothes 'TinyLife.Objects.WornClothes')
 ## WornClothes.GetColor(int) Method
 Returns the [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color') of the given layer  
 ```csharp
@@ -12,4 +12,4 @@ The layer to query the color for
   
 #### Returns
 [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')  
-The color that the layer has, based on [Colors](./WornClothes-Colors.md 'TinyLife.Objects.WornClothes.Colors')  
+The color that the layer has, based on [Colors](WornClothes-Colors 'TinyLife.Objects.WornClothes.Colors')  

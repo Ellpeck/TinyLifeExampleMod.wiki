@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.DepthOverride Field
 An optional override for this particle's depth calculations.  
-If this value is set, it is used as the depth position of this particle, and [DepthOffset](./Particle-DepthOffset.md 'TinyLife.Objects.Particle.DepthOffset') is ignored.  
+If this value is set, it is used as the depth position of this particle, and [DepthOffset](Particle-DepthOffset 'TinyLife.Objects.Particle.DepthOffset') is ignored.  
 ```csharp
 public Nullable<float> DepthOverride;
 ```

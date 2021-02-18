@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[Job](./Job.md 'TinyLife.Goals.Job')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[Job](Job 'TinyLife.Goals.Job')
 ## Job.Performance Property
 This job's current performance, ranging from 0 to 1, representing the percentage of work performance.  
 The default value is 0.5.  

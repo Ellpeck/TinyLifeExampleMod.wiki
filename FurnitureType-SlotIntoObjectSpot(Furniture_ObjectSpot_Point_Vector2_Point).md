@@ -1,17 +1,17 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.SlotIntoObjectSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point) Method
-A helper method that modifies [depthPos](#TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-depthPos 'TinyLife.Objects.FurnitureType.SlotIntoObjectSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point).depthPos') and [drawSize](#TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-drawSize 'TinyLife.Objects.FurnitureType.SlotIntoObjectSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point).drawSize') to make an object look like it is slotted into the given [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+A helper method that modifies [depthPos](#TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-depthPos 'TinyLife.Objects.FurnitureType.SlotIntoObjectSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point).depthPos') and [drawSize](#TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-drawSize 'TinyLife.Objects.FurnitureType.SlotIntoObjectSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Point).drawSize') to make an object look like it is slotted into the given [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 ```csharp
 public static void SlotIntoObjectSpot(TinyLife.Objects.Furniture parent, TinyLife.Objects.ObjectSpot spot, Microsoft.Xna.Framework.Point furnitureSize, ref Microsoft.Xna.Framework.Vector2 depthPos, out Microsoft.Xna.Framework.Point drawSize);
 ```
 #### Parameters
 <a name='TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-parent'></a>
-`parent` [Furniture](./Furniture.md 'TinyLife.Objects.Furniture')  
+`parent` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The furniture that the object spot belongs to  
   
 <a name='TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-spot'></a>
-`spot` [ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')  
+`spot` [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 The object spot to slot into  
   
 <a name='TinyLife-Objects-FurnitureType-SlotIntoObjectSpot(TinyLife-Objects-Furniture_TinyLife-Objects-ObjectSpot_Microsoft-Xna-Framework-Point_Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Point)-furnitureSize'></a>

@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.AddWall(TinyLife.World.Wall, bool) Method
 Adds the given wall to the given position.  
-Optionally, the [Room](./Room.md 'TinyLife.World.Room') related to that wall is re-calculated.  
+Optionally, the [Room](Room 'TinyLife.World.Room') related to that wall is re-calculated.  
 ```csharp
 public bool AddWall(TinyLife.World.Wall wall, bool initializeRooms=true);
 ```
 #### Parameters
 <a name='TinyLife-World-Map-AddWall(TinyLife-World-Wall_bool)-wall'></a>
-`wall` [Wall](./Wall.md 'TinyLife.World.Wall')  
+`wall` [Wall](Wall 'TinyLife.World.Wall')  
 The wall to add  
   
 <a name='TinyLife-World-Map-AddWall(TinyLife-World-Wall_bool)-initializeRooms'></a>

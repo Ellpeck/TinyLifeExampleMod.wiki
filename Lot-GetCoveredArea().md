@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Lot](./Lot.md 'TinyLife.World.Lot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Lot](Lot 'TinyLife.World.Lot')
 ## Lot.GetCoveredArea() Method
 Returns a [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF') that represents the area that this lot actually covers.  
-The area covered by this lot is always bounded by its [Area](./Lot-Area.md 'TinyLife.World.Lot.Area'), but will be smaller if there are fewer objects on the lot.  
+The area covered by this lot is always bounded by its [Area](Lot-Area 'TinyLife.World.Lot.Area'), but will be smaller if there are fewer objects on the lot.  
 ```csharp
 public MLEM.Misc.RectangleF GetCoveredArea();
 ```

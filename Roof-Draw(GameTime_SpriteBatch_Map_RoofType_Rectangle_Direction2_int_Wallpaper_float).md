@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Roof](./Roof.md 'TinyLife.World.Roof')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Roof](Roof 'TinyLife.World.Roof')
 ## Roof.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, TinyLife.World.Map, TinyLife.World.RoofType, Microsoft.Xna.Framework.Rectangle, MLEM.Misc.Direction2, int, TinyLife.World.Wallpaper, float) Method
-Draws the given [Roof](./Roof.md 'TinyLife.World.Roof') in world space  
+Draws the given [Roof](Roof 'TinyLife.World.Roof') in world space  
 ```csharp
 public static void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, TinyLife.World.Map map, TinyLife.World.RoofType type, Microsoft.Xna.Framework.Rectangle area, MLEM.Misc.Direction2 rotation, int colorIndex, TinyLife.World.Wallpaper wallpaper, float depthOffset=0f);
 ```
@@ -15,11 +15,11 @@ The game's current time
 The sprite batch to use for drawing  
   
 <a name='TinyLife-World-Roof-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_TinyLife-World-Map_TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int_TinyLife-World-Wallpaper_float)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to draw on  
   
 <a name='TinyLife-World-Roof-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_TinyLife-World-Map_TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int_TinyLife-World-Wallpaper_float)-type'></a>
-`type` [RoofType](./RoofType.md 'TinyLife.World.RoofType')  
+`type` [RoofType](RoofType 'TinyLife.World.RoofType')  
 The type of roof to draw  
   
 <a name='TinyLife-World-Roof-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_TinyLife-World-Map_TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int_TinyLife-World-Wallpaper_float)-area'></a>
@@ -35,7 +35,7 @@ The roof's rotation
 The color index in [TinyLife.Utilities.ColorScheme.WarmDark](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Utilities.ColorScheme.WarmDark 'TinyLife.Utilities.ColorScheme.WarmDark')  
   
 <a name='TinyLife-World-Roof-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_TinyLife-World-Map_TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int_TinyLife-World-Wallpaper_float)-wallpaper'></a>
-`wallpaper` [Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper')  
+`wallpaper` [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')  
 The wallpaper applied to the roof  
   
 <a name='TinyLife-World-Roof-Draw(Microsoft-Xna-Framework-GameTime_Microsoft-Xna-Framework-Graphics-SpriteBatch_TinyLife-World-Map_TinyLife-World-RoofType_Microsoft-Xna-Framework-Rectangle_MLEM-Misc-Direction2_int_TinyLife-World-Wallpaper_float)-depthOffset'></a>

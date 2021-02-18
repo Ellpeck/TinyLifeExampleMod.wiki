@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills')
 ## SkillCategory Enum
-A flag enumeration that determines the categories that a [SkillType](./SkillType.md 'TinyLife.Skills.SkillType') has  
+A flag enumeration that determines the categories that a [SkillType](SkillType 'TinyLife.Skills.SkillType') has  
 ```csharp
 public enum SkillCategory
 ```

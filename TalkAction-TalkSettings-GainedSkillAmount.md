@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[TalkAction](./TalkAction.md 'TinyLife.Actions.TalkAction').[TalkAction.TalkSettings](./TalkAction-TalkSettings.md 'TinyLife.Actions.TalkAction.TalkSettings')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[TalkAction](TalkAction 'TinyLife.Actions.TalkAction').[TalkAction.TalkSettings](TalkAction-TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings')
 ## TalkAction.TalkSettings.GainedSkillAmount Field
-The amount of the [GainedSkill](./TalkAction-TalkSettings-GainedSkill.md 'TinyLife.Actions.TalkAction.TalkSettings.GainedSkill') that is gained  
+The amount of the [GainedSkill](TalkAction-TalkSettings-GainedSkill 'TinyLife.Actions.TalkAction.TalkSettings.GainedSkill') that is gained  
 ```csharp
 public int GainedSkillAmount;
 ```

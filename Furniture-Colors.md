@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Furniture](./Furniture.md 'TinyLife.Objects.Furniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Furniture](Furniture 'TinyLife.Objects.Furniture')
 ## Furniture.Colors Field
 The indices of the colors that this furniture has.  
-Refer to [ColorSchemes](./FurnitureType-TypeSettings-ColorSchemes.md 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes') for the actual colors that these indices represent.  
+Refer to [ColorSchemes](FurnitureType-TypeSettings-ColorSchemes 'TinyLife.Objects.FurnitureType.TypeSettings.ColorSchemes') for the actual colors that these indices represent.  
 ```csharp
 public int[] Colors;
 ```

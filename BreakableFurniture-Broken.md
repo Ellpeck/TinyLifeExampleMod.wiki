@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[BreakableFurniture](./BreakableFurniture.md 'TinyLife.Objects.BreakableFurniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture')
 ## BreakableFurniture.Broken Field
 A field that stores whether this furniture is currently broken  
 ```csharp

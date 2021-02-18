@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Relationship](./Relationship.md 'TinyLife.Relationship')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Relationship](Relationship 'TinyLife.Relationship')
 ## Relationship(System.Guid) Constructor
 Creates a new relationship to the given other person  
 ```csharp

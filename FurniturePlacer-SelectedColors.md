@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[FurniturePlacer](./FurniturePlacer.md 'TinyLife.Tools.FurniturePlacer')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[FurniturePlacer](FurniturePlacer 'TinyLife.Tools.FurniturePlacer')
 ## FurniturePlacer.SelectedColors Property
-The color indices that are currently selected for the [SelectedFurniture](./FurniturePlacer-SelectedFurniture.md 'TinyLife.Tools.FurniturePlacer.SelectedFurniture')  
+The color indices that are currently selected for the [SelectedFurniture](FurniturePlacer-SelectedFurniture 'TinyLife.Tools.FurniturePlacer.SelectedFurniture')  
 ```csharp
 public int[] SelectedColors { get; set; }
 ```

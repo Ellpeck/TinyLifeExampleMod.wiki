@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[FurniturePlacer](./FurniturePlacer.md 'TinyLife.Tools.FurniturePlacer')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[FurniturePlacer](FurniturePlacer 'TinyLife.Tools.FurniturePlacer')
 ## FurniturePlacer.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch) Method
-Draws the [SelectedPreview](./FurniturePlacer-SelectedPreview.md 'TinyLife.Tools.FurniturePlacer.SelectedPreview') of this furniture placer  
+Draws the [SelectedPreview](FurniturePlacer-SelectedPreview 'TinyLife.Tools.FurniturePlacer.SelectedPreview') of this furniture placer  
 ```csharp
 public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch);
 ```

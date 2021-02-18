@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
 ## ObjectCategory Enum
-An object category is a way to tell the [Action](./Action.md 'TinyLife.Actions.Action') and [AbstractSpot](./AbstractSpot.md 'TinyLife.Objects.AbstractSpot') system what type an object is.  
+An object category is a way to tell the [Action](Action 'TinyLife.Actions.Action') and [AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot') system what type an object is.  
 An object can have any number of categories attached to it, since this is a [System.FlagsAttribute](https://docs.microsoft.com/en-us/dotnet/api/System.FlagsAttribute 'System.FlagsAttribute') enumeration.  
-Custom modded categories can be added and retrieved using [GetModCategory(string)](./MapObject-GetModCategory(string).md 'TinyLife.Objects.MapObject.GetModCategory(string)').  
+Custom modded categories can be added and retrieved using [GetModCategory(string)](MapObject-GetModCategory(string) 'TinyLife.Objects.MapObject.GetModCategory(string)').  
 ```csharp
 public enum ObjectCategory : System.Int64
 ```
@@ -50,7 +50,7 @@ An object category that represents objects that can sit on [Counter](#ObjectCate
   
 <a name='ObjectCategory-NonBuyable'></a>
 `NonBuyable` 512  
-An object category that represents objects that cannot be bought in the [FurnitureTool](./FurnitureTool.md 'TinyLife.Tools.FurnitureTool')  
+An object category that represents objects that cannot be bought in the [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool')  
   
 <a name='ObjectCategory-Table'></a>
 `Table` 1024  
@@ -58,7 +58,7 @@ An object category that represents objects where one can place [SmallObject](#Ob
   
 <a name='ObjectCategory-Holdable'></a>
 `Holdable` 2048  
-An object category that represents objects that can be held by a [Person](./Person.md 'TinyLife.Objects.Person')  
+An object category that represents objects that can be held by a [Person](Person 'TinyLife.Objects.Person')  
   
 <a name='ObjectCategory-DeskObject'></a>
 `DeskObject` 4096  
@@ -86,7 +86,7 @@ An object category that represents objects that can be cleaned in a [Sink](#Obje
   
 <a name='ObjectCategory-People'></a>
 `People` 262144  
-An object category that all [Person](./Person.md 'TinyLife.Objects.Person') instances hae  
+An object category that all [Person](Person 'TinyLife.Objects.Person') instances hae  
   
 <a name='ObjectCategory-Mailbox'></a>
 `Mailbox` 524288  
@@ -94,7 +94,7 @@ An object category that represents mailboxes
   
 <a name='ObjectCategory-Wardrobe'></a>
 `Wardrobe` 1048576  
-An object category that represents objects where a [Person](./Person.md 'TinyLife.Objects.Person') can change  
+An object category that represents objects where a [Person](Person 'TinyLife.Objects.Person') can change  
   
 <a name='ObjectCategory-NaturalGroundRequired'></a>
 `NaturalGroundRequired` 2097152  
@@ -106,11 +106,11 @@ An object category that represents the object that contains it
   
 <a name='ObjectCategory-WallHanging'></a>
 `WallHanging` 8388608  
-An object category that represents objects which need to be hung on [Wall](./Wall.md 'TinyLife.World.Wall') objects  
+An object category that represents objects which need to be hung on [Wall](Wall 'TinyLife.World.Wall') objects  
   
 <a name='ObjectCategory-ForceGridPlacement'></a>
 `ForceGridPlacement` 16777216  
-An object category that represents objects which cannot be placed off the grid using the ALT key in the [FurnitureTool](./FurnitureTool.md 'TinyLife.Tools.FurnitureTool')  
+An object category that represents objects which cannot be placed off the grid using the ALT key in the [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool')  
   
 <a name='ObjectCategory-Easel'></a>
 `Easel` 33554432  
@@ -126,7 +126,7 @@ An object category that represents things that books are stored in
   
 <a name='ObjectCategory-NonColliding'></a>
 `NonColliding` 268435456  
-An object category that represents things that a [Person](./Person.md 'TinyLife.Objects.Person') does not collide with  
+An object category that represents things that a [Person](Person 'TinyLife.Objects.Person') does not collide with  
   
 <a name='ObjectCategory-Gravestone'></a>
 `Gravestone` 536870912  
@@ -134,11 +134,11 @@ An object category that represents gravestones
   
 <a name='ObjectCategory-NonSellable'></a>
 `NonSellable` 1073741824  
-An object category that represents things that cannot be solved or removed using [RemoveTool](./RemoveTool.md 'TinyLife.Tools.RemoveTool')  
+An object category that represents things that cannot be solved or removed using [RemoveTool](RemoveTool 'TinyLife.Tools.RemoveTool')  
   
 <a name='ObjectCategory-NonMovable'></a>
 `NonMovable` 2147483648  
-An object category that represents things that cannot be moved using [MoveTool](./MoveTool.md 'TinyLife.Tools.MoveTool')  
+An object category that represents things that cannot be moved using [MoveTool](MoveTool 'TinyLife.Tools.MoveTool')  
   
 <a name='ObjectCategory-Tree'></a>
 `Tree` 4294967296  

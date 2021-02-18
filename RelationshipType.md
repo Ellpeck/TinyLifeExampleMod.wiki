@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife')
 ## RelationshipType Enum
-An enumeration type that represents the type that a [Relationship](./Relationship.md 'TinyLife.Relationship') can have  
+An enumeration type that represents the type that a [Relationship](Relationship 'TinyLife.Relationship') can have  
 ```csharp
 public enum RelationshipType
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Car](./Car.md 'TinyLife.Objects.Car')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Car](Car 'TinyLife.Objects.Car')
 ## Car.Driver Field
 The id of the person driving the car  
 ```csharp

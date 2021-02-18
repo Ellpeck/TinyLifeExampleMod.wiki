@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[MapSection](./MapSection.md 'TinyLife.World.MapSection')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[MapSection](MapSection 'TinyLife.World.MapSection')
 ## MapSection.Size Field
 The constant size of each map section.  
 This value is set to 8.  

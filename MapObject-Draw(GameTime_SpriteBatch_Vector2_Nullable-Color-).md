@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;) Method
-Draws this object on the current [Map](./MapObject-Map.md 'TinyLife.Objects.MapObject.Map'), at the current [Position](./MapObject-Position.md 'TinyLife.Objects.MapObject.Position').  
+Draws this object on the current [Map](MapObject-Map 'TinyLife.Objects.MapObject.Map'), at the current [Position](MapObject-Position 'TinyLife.Objects.MapObject.Position').  
 ```csharp
 public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor);
 ```

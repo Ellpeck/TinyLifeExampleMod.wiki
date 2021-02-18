@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
 ## ClothesLayer Enum
-A flag enumeration that defines a set of layers that a [Person](./Person.md 'TinyLife.Objects.Person')'s [Clothes](./Clothes.md 'TinyLife.Objects.Clothes') are rendered with.  
+A flag enumeration that defines a set of layers that a [Person](Person 'TinyLife.Objects.Person')'s [Clothes](Clothes 'TinyLife.Objects.Clothes') are rendered with.  
 The ordering is based on the order that these should be drawn in.  
 ```csharp
 public enum ClothesLayer

@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[ActionInfo](./ActionInfo.md 'TinyLife.Actions.ActionInfo')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')
 ## ActionInfo.Person Property
-The [Person](./ActionInfo-Person.md 'TinyLife.Actions.ActionInfo.Person') that is currently executing the action  
+The [Person](ActionInfo-Person 'TinyLife.Actions.ActionInfo.Person') that is currently executing the action  
 ```csharp
 public TinyLife.Objects.Person Person { get; set; }
 ```
 #### Property Value
-[Person](./Person.md 'TinyLife.Objects.Person')  
+[Person](Person 'TinyLife.Objects.Person')  

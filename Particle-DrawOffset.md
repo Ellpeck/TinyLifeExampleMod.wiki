@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.DrawOffset Field
-The amount of tiles that this particle's display position is offset by, from its [Position](./Particle-Position.md 'TinyLife.Objects.Particle.Position')  
+The amount of tiles that this particle's display position is offset by, from its [Position](Particle-Position 'TinyLife.Objects.Particle.Position')  
 ```csharp
 public Vector2 DrawOffset;
 ```

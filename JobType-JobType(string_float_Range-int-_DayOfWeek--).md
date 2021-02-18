@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[JobType](./JobType.md 'TinyLife.Goals.JobType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[JobType](JobType 'TinyLife.Goals.JobType')
 ## JobType(string, float, MonoGame.Extended.Range&lt;int&gt;, System.DayOfWeek[]) Constructor
 Creates a new job type with the given settings  
 ```csharp

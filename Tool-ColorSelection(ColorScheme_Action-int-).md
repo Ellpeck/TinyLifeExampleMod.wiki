@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.ColorSelection(TinyLife.Utilities.ColorScheme, System.Action&lt;int&gt;) Method
 Creates a new [MLEM.Ui.Elements.Group](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Group 'MLEM.Ui.Elements.Group') that resembles a set of color selection buttons.  
-This is used by [CharacterCreator](./CharacterCreator.md 'TinyLife.Uis.CharacterCreator'), as well as tools like the [FurnitureTool](./FurnitureTool.md 'TinyLife.Tools.FurnitureTool').  
+This is used by [CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator'), as well as tools like the [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool').  
 ```csharp
 public static MLEM.Ui.Elements.Group ColorSelection(TinyLife.Utilities.ColorScheme colors, System.Action<int> onPressed);
 ```
 #### Parameters
 <a name='TinyLife-Tools-Tool-ColorSelection(TinyLife-Utilities-ColorScheme_System-Action-int-)-colors'></a>
-`colors` [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')  
+`colors` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  
 The color scheme to create buttons for  
   
 <a name='TinyLife-Tools-Tool-ColorSelection(TinyLife-Utilities-ColorScheme_System-Action-int-)-onPressed'></a>

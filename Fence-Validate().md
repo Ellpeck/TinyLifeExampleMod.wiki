@@ -1,8 +1,12 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Fence](./Fence.md 'TinyLife.Objects.Fence')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Fence](Fence 'TinyLife.Objects.Fence')
 ## Fence.Validate() Method
+This method is called when this object is loaded from disk.  
+Returning false on this method causes the object to be removed from the map.  
+By default, this method does nothing.  
 ```csharp
 public override bool Validate();
 ```
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+false if the object is not valid, true otherwise  

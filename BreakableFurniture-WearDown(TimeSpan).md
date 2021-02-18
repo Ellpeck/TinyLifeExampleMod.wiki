@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[BreakableFurniture](./BreakableFurniture.md 'TinyLife.Objects.BreakableFurniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture')
 ## BreakableFurniture.WearDown(System.TimeSpan) Method
-Causes this furniture to wear down, increasing the likelihood of it becoming [Broken](./BreakableFurniture-Broken.md 'TinyLife.Objects.BreakableFurniture.Broken') and randomly breaking it  
+Causes this furniture to wear down, increasing the likelihood of it becoming [Broken](BreakableFurniture-Broken 'TinyLife.Objects.BreakableFurniture.Broken') and randomly breaking it  
 ```csharp
 public void WearDown(System.TimeSpan passedInGame);
 ```

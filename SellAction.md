@@ -1,14 +1,14 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions')
 ## SellAction Class
+A multi action is an action that can have different actions executed before and/or after itself.  
+This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
 ```csharp
-public class SellAction : MultiAction
+public class SellAction : TinyLife.Actions.MultiAction
 ```
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](./Action.md 'TinyLife.Actions.Action') &#129106; [MultiAction](./MultiAction.md 'TinyLife.Actions.MultiAction') &#129106; SellAction  
-### Constructors
-- [SellAction(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo, float)](./SellAction-SellAction(ActionType_ActionInfo_float).md 'TinyLife.Actions.SellAction.SellAction(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo, float)')
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') &#129106; SellAction  
 ### Methods
-- [AndThenInitialize()](./SellAction-AndThenInitialize().md 'TinyLife.Actions.SellAction.AndThenInitialize()')
-- [AndThenIsCompleted()](./SellAction-AndThenIsCompleted().md 'TinyLife.Actions.SellAction.AndThenIsCompleted()')
-- [CreateFirstActions()](./SellAction-CreateFirstActions().md 'TinyLife.Actions.SellAction.CreateFirstActions()')
-- [GetSoldObject&lt;T&gt;(TinyLife.Actions.ActionInfo)](./SellAction-GetSoldObject-T-(ActionInfo).md 'TinyLife.Actions.SellAction.GetSoldObject&lt;T&gt;(TinyLife.Actions.ActionInfo)')
+- [AndThenInitialize()](SellAction-AndThenInitialize() 'TinyLife.Actions.SellAction.AndThenInitialize()')
+- [AndThenIsCompleted()](SellAction-AndThenIsCompleted() 'TinyLife.Actions.SellAction.AndThenIsCompleted()')
+- [CreateFirstActions()](SellAction-CreateFirstActions() 'TinyLife.Actions.SellAction.CreateFirstActions()')
+- [GetSoldObject&lt;T&gt;(TinyLife.Actions.ActionInfo)](SellAction-GetSoldObject-T-(ActionInfo) 'TinyLife.Actions.SellAction.GetSoldObject&lt;T&gt;(TinyLife.Actions.ActionInfo)')

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.CurrentTime Field
 The current in-game total time since the start of the game.  
 ```csharp

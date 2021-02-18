@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[BreakableFurniture](./BreakableFurniture.md 'TinyLife.Objects.BreakableFurniture')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture')
 ## BreakableFurniture.BrokenBehavior Enum
-A set of enumeration flags that can be used to determine the behavior that a [BreakableFurniture](./BreakableFurniture.md 'TinyLife.Objects.BreakableFurniture') has when it is broken  
+A set of enumeration flags that can be used to determine the behavior that a [BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture') has when it is broken  
 ```csharp
 public enum BreakableFurniture.BrokenBehavior
 ```

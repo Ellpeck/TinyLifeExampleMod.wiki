@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Room](./Room.md 'TinyLife.World.Room')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Room](Room 'TinyLife.World.Room')
 ## Room.IsSameRoom(System.Collections.Generic.ICollection&lt;Microsoft.Xna.Framework.Point&gt;) Method
-Returns whether this room has the same covered [Tiles](./Room-Tiles.md 'TinyLife.World.Room.Tiles') as the given collection  
+Returns whether this room has the same covered [Tiles](Room-Tiles 'TinyLife.World.Room.Tiles') as the given collection  
 ```csharp
 public bool IsSameRoom(System.Collections.Generic.ICollection<Microsoft.Xna.Framework.Point> tiles);
 ```

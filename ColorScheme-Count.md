@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')
 ## ColorScheme.Count Property
 Stores the amount of [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color') instances that are part of this color scheme  
 ```csharp

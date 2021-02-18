@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World')
 ## WallMode Enum
-This enumeration defines the possible rendering types for [Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper').  
-By default, [Full](#WallMode-Full 'TinyLife.World.WallMode.Full') is rendered, but an [Opening](./Opening.md 'TinyLife.World.Opening') can change the type to allow for windows, doors etc.  
+This enumeration defines the possible rendering types for [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper').  
+By default, [Full](#WallMode-Full 'TinyLife.World.WallMode.Full') is rendered, but an [Opening](Opening 'TinyLife.World.Opening') can change the type to allow for windows, doors etc.  
 ```csharp
 public enum WallMode
 ```
@@ -21,13 +21,13 @@ A wall mode that represents a wall with a door-shaped hole in it
   
 <a name='WallMode-Roof'></a>
 `Roof` 3  
-A wall mode that represents a wall used on the faces of a [Roof](./Roof.md 'TinyLife.World.Roof') that are straight  
+A wall mode that represents a wall used on the faces of a [Roof](Roof 'TinyLife.World.Roof') that are straight  
   
 <a name='WallMode-RoofGable'></a>
 `RoofGable` 4  
-A wall mode that represents a wall used on the faces of a [Roof](./Roof.md 'TinyLife.World.Roof') that are gabled  
+A wall mode that represents a wall used on the faces of a [Roof](Roof 'TinyLife.World.Roof') that are gabled  
   
 <a name='WallMode-RoofGableInverse'></a>
 `RoofGableInverse` 5  
-A wall mode that represents a wall used on the faces of a [Roof](./Roof.md 'TinyLife.World.Roof') that are gabled in the opposite direction as [RoofGable](#WallMode-RoofGable 'TinyLife.World.WallMode.RoofGable')  
+A wall mode that represents a wall used on the faces of a [Roof](Roof 'TinyLife.World.Roof') that are gabled in the opposite direction as [RoofGable](#WallMode-RoofGable 'TinyLife.World.WallMode.RoofGable')  
   

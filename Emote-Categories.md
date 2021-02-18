@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Emote](./Emote.md 'TinyLife.Actions.Emote')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Emote](Emote 'TinyLife.Actions.Emote')
 ## Emote.Categories Field
-A combined [EmoteCategory](./EmoteCategory.md 'TinyLife.Actions.EmoteCategory') flag that determines the categories that this emote belongs to  
+A combined [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory') flag that determines the categories that this emote belongs to  
 ```csharp
 public readonly EmoteCategory Categories;
 ```
 #### Field Value
-[EmoteCategory](./EmoteCategory.md 'TinyLife.Actions.EmoteCategory')  
+[EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  

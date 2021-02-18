@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[FoodType](./FoodType.md 'TinyLife.Skills.FoodType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[FoodType](FoodType 'TinyLife.Skills.FoodType')
 ## FoodType.NeedsCooking Field
 Whether or not this food item needs to be cooked on a stove to be created.  
 If this value is false, the food will instantly go from being on a cutting board to being finished.  

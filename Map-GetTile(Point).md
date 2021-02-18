@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetTile(Microsoft.Xna.Framework.Point) Method
 Returns the tile at the given position on this map  
 ```csharp
@@ -11,5 +11,5 @@ public TinyLife.World.Tile GetTile(Microsoft.Xna.Framework.Point pos);
 The position to query  
   
 #### Returns
-[Tile](./Tile.md 'TinyLife.World.Tile')  
+[Tile](Tile 'TinyLife.World.Tile')  
 The tile at that position  

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](./FurnitureType-TypeSettings.md 'TinyLife.Objects.FurnitureType.TypeSettings')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType').[FurnitureType.TypeSettings](FurnitureType-TypeSettings 'TinyLife.Objects.FurnitureType.TypeSettings')
 ## TypeSettings(string, Microsoft.Xna.Framework.Point, TinyLife.Objects.ObjectCategory, float, TinyLife.Utilities.ColorScheme[]) Constructor
-Initializes a new [FurnitureType.TypeSettings](./FurnitureType-TypeSettings.md 'TinyLife.Objects.FurnitureType.TypeSettings') instance with the given data  
+Initializes a new [FurnitureType.TypeSettings](FurnitureType-TypeSettings 'TinyLife.Objects.FurnitureType.TypeSettings') instance with the given data  
 ```csharp
 public TypeSettings(string name, Microsoft.Xna.Framework.Point size, TinyLife.Objects.ObjectCategory categories, float price, params TinyLife.Utilities.ColorScheme[] colorSchemes);
 ```
@@ -15,7 +15,7 @@ The name that this furniture type should have
 The size that this furniture type should have  
   
 <a name='TinyLife-Objects-FurnitureType-TypeSettings-TypeSettings(string_Microsoft-Xna-Framework-Point_TinyLife-Objects-ObjectCategory_float_TinyLife-Utilities-ColorScheme--)-categories'></a>
-`categories` [ObjectCategory](./ObjectCategory.md 'TinyLife.Objects.ObjectCategory')  
+`categories` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The categories that this furniture type should have  
   
 <a name='TinyLife-Objects-FurnitureType-TypeSettings-TypeSettings(string_Microsoft-Xna-Framework-Point_TinyLife-Objects-ObjectCategory_float_TinyLife-Utilities-ColorScheme--)-price'></a>
@@ -23,6 +23,6 @@ The categories that this furniture type should have
 The price of this furniture type  
   
 <a name='TinyLife-Objects-FurnitureType-TypeSettings-TypeSettings(string_Microsoft-Xna-Framework-Point_TinyLife-Objects-ObjectCategory_float_TinyLife-Utilities-ColorScheme--)-colorSchemes'></a>
-`colorSchemes` [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+`colorSchemes` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 The color schemes that this furniture type should have. Cannot be empty.  
   

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[AbstractSpot](./AbstractSpot.md 'TinyLife.Objects.AbstractSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot')
 ## AbstractSpot.Group Field
 The groups that this spot has, which is interpreted as a bit flag.  
 Two action spots with overlapping groups ((g1 AND g2) != 0) cannot both be occupied by two different people.  

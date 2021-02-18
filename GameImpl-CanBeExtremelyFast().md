@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.CanBeExtremelyFast() Method
-Returns whether the game allows changing the speed to [ExtremelyFast](./GameSpeed.md#GameSpeed-ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') at the current time.  
-If this returns true, and [Speed](./GameImpl-Speed.md 'TinyLife.GameImpl.Speed') is set to [VeryFast](./GameSpeed.md#GameSpeed-VeryFast 'TinyLife.GameSpeed.VeryFast'), the [ExtremelyFast](./GameSpeed.md#GameSpeed-ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed is automatically engaged.  
+Returns whether the game allows changing the speed to [ExtremelyFast](GameSpeed#GameSpeed-ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') at the current time.  
+If this returns true, and [Speed](GameImpl-Speed 'TinyLife.GameImpl.Speed') is set to [VeryFast](GameSpeed#GameSpeed-VeryFast 'TinyLife.GameSpeed.VeryFast'), the [ExtremelyFast](GameSpeed#GameSpeed-ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed is automatically engaged.  
 ```csharp
 public bool CanBeExtremelyFast();
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[JobType](./JobType.md 'TinyLife.Goals.JobType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[JobType](JobType 'TinyLife.Goals.JobType')
 ## JobType.WorkHours Field
 A [System.Range](https://docs.microsoft.com/en-us/dotnet/api/System.Range 'System.Range') of hours that this job requires each day.  
 Note that the [MonoGame.Extended.Range&lt;&gt;.Min](https://docs.microsoft.com/en-us/dotnet/api/MonoGame.Extended.Range-1.Min 'MonoGame.Extended.Range`1.Min') value is inclusive, but the [MonoGame.Extended.Range&lt;&gt;.Max](https://docs.microsoft.com/en-us/dotnet/api/MonoGame.Extended.Range-1.Max 'MonoGame.Extended.Range`1.Max') value is exclusive.  

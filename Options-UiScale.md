@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.UiScale Field
 A modifier that is applied to the game's [MLEM.Ui.UiSystem](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem 'MLEM.Ui.UiSystem')'s [MLEM.Ui.UiSystem.GlobalScale](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem.GlobalScale 'MLEM.Ui.UiSystem.GlobalScale')  
 ```csharp

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[ExportedHousehold](./ExportedHousehold.md 'TinyLife.World.ExportedHousehold')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[ExportedHousehold](ExportedHousehold 'TinyLife.World.ExportedHousehold')
 ## ExportedHousehold.Money Field
 The money that this household has  
 ```csharp

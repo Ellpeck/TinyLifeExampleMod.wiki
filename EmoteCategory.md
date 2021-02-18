@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions')
 ## EmoteCategory Enum
-A flag enumeration that represents the types of [Emote](./Emote.md 'TinyLife.Actions.Emote') that are available  
+A flag enumeration that represents the types of [Emote](Emote 'TinyLife.Actions.Emote') that are available  
 ```csharp
 public enum EmoteCategory
 ```

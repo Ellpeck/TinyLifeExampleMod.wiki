@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Household](./Household.md 'TinyLife.World.Household')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Household](Household 'TinyLife.World.Household')
 ## Household.IsCurrent Property
-A property that indicates whether or not this household is the same as [CurrentHousehold](./GameImpl-CurrentHousehold.md 'TinyLife.GameImpl.CurrentHousehold')  
+A property that indicates whether or not this household is the same as [CurrentHousehold](GameImpl-CurrentHousehold 'TinyLife.GameImpl.CurrentHousehold')  
 ```csharp
 public bool IsCurrent { get; }
 ```

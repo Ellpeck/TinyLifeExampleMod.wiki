@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Options](./Options.md 'TinyLife.Options')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Options](Options 'TinyLife.Options')
 ## Options.Instance Property
-The static singleton instance of [Options](./Options.md 'TinyLife.Options')  
+The static singleton instance of [Options](Options 'TinyLife.Options')  
 ```csharp
 public static TinyLife.Options Instance { get; set; }
 ```
 #### Property Value
-[Options](./Options.md 'TinyLife.Options')  
+[Options](Options 'TinyLife.Options')  

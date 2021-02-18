@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[SocialAction](./SocialAction.md 'TinyLife.Actions.SocialAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[SocialAction](SocialAction 'TinyLife.Actions.SocialAction')
 ## SocialAction.DisplayConversationEmotes(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, int) Method
 Helper method to display emotes over each conversation partner in a back and forth fashion to make it seem like they are conversing  
 ```csharp
@@ -11,11 +11,11 @@ protected bool DisplayConversationEmotes(Microsoft.Xna.Framework.GameTime time, 
 The current game time  
   
 <a name='TinyLife-Actions-SocialAction-DisplayConversationEmotes(Microsoft-Xna-Framework-GameTime_TinyLife-GameSpeed_TinyLife-Actions-EmoteCategory_int)-speed'></a>
-`speed` [GameSpeed](./GameSpeed.md 'TinyLife.GameSpeed')  
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's current speed  
   
 <a name='TinyLife-Actions-SocialAction-DisplayConversationEmotes(Microsoft-Xna-Framework-GameTime_TinyLife-GameSpeed_TinyLife-Actions-EmoteCategory_int)-possibleCategories'></a>
-`possibleCategories` [EmoteCategory](./EmoteCategory.md 'TinyLife.Actions.EmoteCategory')  
+`possibleCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
 A combined flag representing the categories that emotes can be picked from  
   
 <a name='TinyLife-Actions-SocialAction-DisplayConversationEmotes(Microsoft-Xna-Framework-GameTime_TinyLife-GameSpeed_TinyLife-Actions-EmoteCategory_int)-totalEmoteAmount'></a>

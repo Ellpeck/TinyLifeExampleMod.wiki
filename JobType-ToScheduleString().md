@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Goals](./TinyLife-Goals.md 'TinyLife.Goals').[JobType](./JobType.md 'TinyLife.Goals.JobType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Goals](TinyLife-Goals 'TinyLife.Goals').[JobType](JobType 'TinyLife.Goals.JobType')
 ## JobType.ToScheduleString() Method
 Returns a string representation of the schedule.  
-The string includes a line that states the [WorkHours](./JobType-WorkHours.md 'TinyLife.Goals.JobType.WorkHours') and a line that states the [OffWorkDays](./JobType-OffWorkDays.md 'TinyLife.Goals.JobType.OffWorkDays').  
+The string includes a line that states the [WorkHours](JobType-WorkHours 'TinyLife.Goals.JobType.WorkHours') and a line that states the [OffWorkDays](JobType-OffWorkDays 'TinyLife.Goals.JobType.OffWorkDays').  
 ```csharp
 public string ToScheduleString();
 ```

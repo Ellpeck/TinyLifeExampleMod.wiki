@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Clothes](./Clothes.md 'TinyLife.Objects.Clothes')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Clothes](Clothes 'TinyLife.Objects.Clothes')
 ## Clothes(string, TinyLife.Objects.ClothesLayer, MLEM.Textures.TextureRegion, float, MLEM.Textures.TextureRegion, bool, TinyLife.Utilities.ColorScheme[]) Constructor
 Creates a new clothes item with the given data  
 ```csharp
@@ -11,8 +11,8 @@ public Clothes(string name, TinyLife.Objects.ClothesLayer layer, MLEM.Textures.T
 The name of this clothes item  
   
 <a name='TinyLife-Objects-Clothes-Clothes(string_TinyLife-Objects-ClothesLayer_MLEM-Textures-TextureRegion_float_MLEM-Textures-TextureRegion_bool_TinyLife-Utilities-ColorScheme--)-layer'></a>
-`layer` [ClothesLayer](./ClothesLayer.md 'TinyLife.Objects.ClothesLayer')  
-The [ClothesLayer](./ClothesLayer.md 'TinyLife.Objects.ClothesLayer') that this clothes item should render on  
+`layer` [ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')  
+The [ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer') that this clothes item should render on  
   
 <a name='TinyLife-Objects-Clothes-Clothes(string_TinyLife-Objects-ClothesLayer_MLEM-Textures-TextureRegion_float_MLEM-Textures-TextureRegion_bool_TinyLife-Utilities-ColorScheme--)-region'></a>
 `region` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
@@ -31,6 +31,6 @@ The character creator icon for this object, which represents the category / them
 Whether this item should be unable to be bought in the character creator  
   
 <a name='TinyLife-Objects-Clothes-Clothes(string_TinyLife-Objects-ClothesLayer_MLEM-Textures-TextureRegion_float_MLEM-Textures-TextureRegion_bool_TinyLife-Utilities-ColorScheme--)-colors'></a>
-`colors` [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
-The [ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme') that this clothes item can have its colors selected from  
+`colors` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme') that this clothes item can have its colors selected from  
   

@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
 ## PersonalityType.Name Field
 The name of this personality type.  
-As this is used for [Types](./PersonalityType-Types.md 'TinyLife.PersonalityType.Types'), this name needs to be unique across all installed mods.  
+As this is used for [Types](PersonalityType-Types 'TinyLife.PersonalityType.Types'), this name needs to be unique across all installed mods.  
 ```csharp
 public readonly string Name;
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionType](./EmotionType.md 'TinyLife.Emotions.EmotionType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
 ## EmotionType(string, MLEM.Textures.TextureRegion, Microsoft.Xna.Framework.Color, TinyLife.Emotions.EmotionType.TypeCategory) Constructor
 Creates a new emotion type with the given settings  
 ```csharp
@@ -19,6 +19,6 @@ The emotion type's icon
 The emotion type's color  
   
 <a name='TinyLife-Emotions-EmotionType-EmotionType(string_MLEM-Textures-TextureRegion_Microsoft-Xna-Framework-Color_TinyLife-Emotions-EmotionType-TypeCategory)-category'></a>
-`category` [EmotionType.TypeCategory](./EmotionType-TypeCategory.md 'TinyLife.Emotions.EmotionType.TypeCategory')  
+`category` [EmotionType.TypeCategory](EmotionType-TypeCategory 'TinyLife.Emotions.EmotionType.TypeCategory')  
 This emotion type's category  
   

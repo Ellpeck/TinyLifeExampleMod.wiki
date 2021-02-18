@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[FoodType](./FoodType.md 'TinyLife.Skills.FoodType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[FoodType](FoodType 'TinyLife.Skills.FoodType')
 ## FoodType.Texture Field
 This food type's texture region.  
-The texture is loaded from the [GetCustomFurnitureTextures()](./Mod-GetCustomFurnitureTextures().md 'TinyLife.Mods.Mod.GetCustomFurnitureTextures()') as "Food[Name](./FoodType-Name.md 'TinyLife.Skills.FoodType.Name')"  
+The texture is loaded from the [GetCustomFurnitureTextures()](Mod-GetCustomFurnitureTextures() 'TinyLife.Mods.Mod.GetCustomFurnitureTextures()') as "Food[Name](FoodType-Name 'TinyLife.Skills.FoodType.Name')"  
 Since the plate will automatically be rendered below this food type, the texture only needs to contain the dish itself.  
 ```csharp
 public readonly TextureRegion Texture;

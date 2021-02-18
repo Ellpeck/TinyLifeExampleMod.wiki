@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.RemoveWall(TinyLife.World.Wall) Method
 Removes the given wall from the map  
 ```csharp
@@ -7,7 +7,7 @@ public bool RemoveWall(TinyLife.World.Wall wall);
 ```
 #### Parameters
 <a name='TinyLife-World-Map-RemoveWall(TinyLife-World-Wall)-wall'></a>
-`wall` [Wall](./Wall.md 'TinyLife.World.Wall')  
+`wall` [Wall](Wall 'TinyLife.World.Wall')  
 The wall to remove  
   
 #### Returns

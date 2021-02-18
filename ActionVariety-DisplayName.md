@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[ActionVariety](./ActionVariety.md 'TinyLife.Actions.ActionVariety')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')
 ## ActionVariety.DisplayName Field
 A function that is called to describe this action variety.  
-This is used in the menu that pops up when the underlying [ActionType](./ActionType.md 'TinyLife.Actions.ActionType') is picked.  
+This is used in the menu that pops up when the underlying [ActionType](ActionType 'TinyLife.Actions.ActionType') is picked.  
 ```csharp
 public Func<string> DisplayName;
 ```

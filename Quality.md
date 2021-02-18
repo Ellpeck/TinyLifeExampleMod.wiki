@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills')
 ## Quality Enum
 An enumeration for qualitites of objects like [TinyLife.Objects.FurnitureType.CustomPainting](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.CustomPainting 'TinyLife.Objects.FurnitureType.CustomPainting').  
-To receive a random quality based on a person's [Skill](./Skill.md 'TinyLife.Skills.Skill') level, use [GetRandomQuality(TinyLife.Objects.Person, System.Random, bool, bool)](./SkillType-GetRandomQuality(Person_Random_bool_bool).md 'TinyLife.Skills.SkillType.GetRandomQuality(TinyLife.Objects.Person, System.Random, bool, bool)').  
+To receive a random quality based on a person's [Skill](Skill 'TinyLife.Skills.Skill') level, use [GetRandomQuality(TinyLife.Objects.Person, System.Random, bool, bool)](SkillType-GetRandomQuality(Person_Random_bool_bool) 'TinyLife.Skills.SkillType.GetRandomQuality(TinyLife.Objects.Person, System.Random, bool, bool)').  
 ```csharp
 public enum Quality
 ```
@@ -30,5 +30,5 @@ A quality for objects that are considered perfect
 <a name='Quality-Masterpiece'></a>
 `Masterpiece` 5  
 A quality for objects that are masterpieces.  
-When an object with this quality is created, a [Notifications](./Notifications.md 'TinyLife.Uis.Notifications') notification should be displayed to the user  
+When an object with this quality is created, a [Notifications](Notifications 'TinyLife.Uis.Notifications') notification should be displayed to the user  
   

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Localization](./Localization.md 'TinyLife.Localization')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Localization](Localization 'TinyLife.Localization')
 ## Localization.Get(TinyLife.LnCategory, string, object[]) Method
 Gets a localized string in the given category with the given key.  
 If the localization is not found, the key, surrounded by question marks, is returned instead.  
@@ -8,7 +8,7 @@ public static string Get(TinyLife.LnCategory category, string key, params object
 ```
 #### Parameters
 <a name='TinyLife-Localization-Get(TinyLife-LnCategory_string_object--)-category'></a>
-`category` [LnCategory](./LnCategory.md 'TinyLife.LnCategory')  
+`category` [LnCategory](LnCategory 'TinyLife.LnCategory')  
 The category that contains the localization  
   
 <a name='TinyLife-Localization-Get(TinyLife-LnCategory_string_object--)-key'></a>

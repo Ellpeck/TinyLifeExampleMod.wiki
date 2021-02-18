@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Wallpaper](./Wallpaper.md 'TinyLife.World.Wallpaper')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
 ## Wallpaper.Price Field
-The price of this wallpaper. Can be retrieved easily using [GetPrice()](./Wallpaper-GetPrice().md 'TinyLife.World.Wallpaper.GetPrice()').  
+The price of this wallpaper. Can be retrieved easily using [GetPrice()](Wallpaper-GetPrice() 'TinyLife.World.Wallpaper.GetPrice()').  
 ```csharp
 public readonly int Price;
 ```

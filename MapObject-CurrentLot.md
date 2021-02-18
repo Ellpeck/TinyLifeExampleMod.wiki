@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.CurrentLot Property
-A property that returns the [CurrentLot](./MapObject-CurrentLot.md 'TinyLife.Objects.MapObject.CurrentLot') that this object is currently on  
+A property that returns the [CurrentLot](MapObject-CurrentLot 'TinyLife.Objects.MapObject.CurrentLot') that this object is currently on  
 ```csharp
 public TinyLife.World.Lot CurrentLot { get; }
 ```
 #### Property Value
-[Lot](./Lot.md 'TinyLife.World.Lot')  
+[Lot](Lot 'TinyLife.World.Lot')  

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife')
 ## Set Enum
 An enumeration that represents all of the sets of the game.  
 Sets are groups of themed game content whose art were created by an artist from the community.  

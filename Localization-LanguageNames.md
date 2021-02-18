@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[Localization](./Localization.md 'TinyLife.Localization')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[Localization](Localization 'TinyLife.Localization')
 ## Localization.LanguageNames Field
 A list of the full names of all of the languages that the game supports  
 ```csharp

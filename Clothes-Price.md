@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Clothes](./Clothes.md 'TinyLife.Objects.Clothes')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Clothes](Clothes 'TinyLife.Objects.Clothes')
 ## Clothes.Price Field
 The price of this piece of clothing.  
-Use [GetPrice()](./Clothes-GetPrice().md 'TinyLife.Objects.Clothes.GetPrice()') to retrieve this value for consistency.  
+Use [GetPrice()](Clothes-GetPrice() 'TinyLife.Objects.Clothes.GetPrice()') to retrieve this value for consistency.  
 ```csharp
 public readonly float Price;
 ```

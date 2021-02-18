@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2) Constructor
 Creates a new person with the given settings  
 ```csharp
@@ -7,7 +7,7 @@ public Person(TinyLife.World.Map map, Microsoft.Xna.Framework.Vector2 position);
 ```
 #### Parameters
 <a name='TinyLife-Objects-Person-Person(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map to place this person on  
   
 <a name='TinyLife-Objects-Person-Person(TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-position'></a>

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.IsFreeSpot(Microsoft.Xna.Framework.Point) Method
-Returns whether or not the given position on the given map is free for a [Person](./Person.md 'TinyLife.Objects.Person') to stand in  
+Returns whether or not the given position on the given map is free for a [Person](Person 'TinyLife.Objects.Person') to stand in  
 ```csharp
 public bool IsFreeSpot(Microsoft.Xna.Framework.Point pos);
 ```

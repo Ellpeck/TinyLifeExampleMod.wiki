@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.Random Field
-A [Random](./Action-Random.md 'TinyLife.Actions.Action.Random') instance that can be used by actions.  
+A [Random](Action-Random 'TinyLife.Actions.Action.Random') instance that can be used by actions.  
 This value has the default seed.  
 ```csharp
 protected static readonly Random Random;

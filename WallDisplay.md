@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife')
 ## WallDisplay Enum
-The possible modes that a [Wall](./Wall.md 'TinyLife.World.Wall') and [Roof](./Roof.md 'TinyLife.World.Roof') can display in.  
+The possible modes that a [Wall](Wall 'TinyLife.World.Wall') and [Roof](Roof 'TinyLife.World.Roof') can display in.  
 The ordering of this enumeration is based on how much of the walls (and roofs) can be seen.  
 ```csharp
 public enum WallDisplay

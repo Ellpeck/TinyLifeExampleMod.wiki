@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject(System.Guid, TinyLife.World.Map, Microsoft.Xna.Framework.Vector2) Constructor
 Creates a new map object with the given settings  
 ```csharp
@@ -11,7 +11,7 @@ public MapObject(System.Guid id, TinyLife.World.Map map, Microsoft.Xna.Framework
 The object's id  
   
 <a name='TinyLife-Objects-MapObject-MapObject(System-Guid_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-map'></a>
-`map` [Map](./Map.md 'TinyLife.World.Map')  
+`map` [Map](Map 'TinyLife.World.Map')  
 The map the object should be on  
   
 <a name='TinyLife-Objects-MapObject-MapObject(System-Guid_TinyLife-World-Map_Microsoft-Xna-Framework-Vector2)-position'></a>

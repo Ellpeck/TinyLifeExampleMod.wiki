@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Emotions](./TinyLife-Emotions.md 'TinyLife.Emotions').[EmotionModifier](./EmotionModifier.md 'TinyLife.Emotions.EmotionModifier').[EmotionModifier.Instance](./EmotionModifier-Instance.md 'TinyLife.Emotions.EmotionModifier.Instance')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Emotions](TinyLife-Emotions 'TinyLife.Emotions').[EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier').[EmotionModifier.Instance](EmotionModifier-Instance 'TinyLife.Emotions.EmotionModifier.Instance')
 ## EmotionModifier.Instance.Time Property
-The amount of in-game time remaining of this modifier, out of [TotalTime](./EmotionModifier-Instance-TotalTime.md 'TinyLife.Emotions.EmotionModifier.Instance.TotalTime')  
+The amount of in-game time remaining of this modifier, out of [TotalTime](EmotionModifier-Instance-TotalTime 'TinyLife.Emotions.EmotionModifier.Instance.TotalTime')  
 ```csharp
 public System.TimeSpan Time { get; set; }
 ```

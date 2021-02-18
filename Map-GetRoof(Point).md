@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Map](./Map.md 'TinyLife.World.Map')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Map](Map 'TinyLife.World.Map')
 ## Map.GetRoof(Microsoft.Xna.Framework.Point) Method
-Gets a [Roof](./Roof.md 'TinyLife.World.Roof') whose area contains the given position  
+Gets a [Roof](Roof 'TinyLife.World.Roof') whose area contains the given position  
 ```csharp
 public TinyLife.World.Roof GetRoof(Microsoft.Xna.Framework.Point pos);
 ```
@@ -11,5 +11,5 @@ public TinyLife.World.Roof GetRoof(Microsoft.Xna.Framework.Point pos);
 The position to find a roof at  
   
 #### Returns
-[Roof](./Roof.md 'TinyLife.World.Roof')  
+[Roof](Roof 'TinyLife.World.Roof')  
 The roof at that position, or null if there is none  

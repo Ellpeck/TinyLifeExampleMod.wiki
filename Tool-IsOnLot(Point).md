@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Tools](./TinyLife-Tools.md 'TinyLife.Tools').[Tool](./Tool.md 'TinyLife.Tools.Tool')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Tools](TinyLife-Tools 'TinyLife.Tools').[Tool](Tool 'TinyLife.Tools.Tool')
 ## Tool.IsOnLot(Microsoft.Xna.Framework.Point) Method
-Returns whether or not the passed position is on the currently edited lot ([CurrentLot](./GameImpl-CurrentLot.md 'TinyLife.GameImpl.CurrentLot'))  
+Returns whether or not the passed position is on the currently edited lot ([CurrentLot](GameImpl-CurrentLot 'TinyLife.GameImpl.CurrentLot'))  
 ```csharp
 public static bool IsOnLot(Microsoft.Xna.Framework.Point pos);
 ```

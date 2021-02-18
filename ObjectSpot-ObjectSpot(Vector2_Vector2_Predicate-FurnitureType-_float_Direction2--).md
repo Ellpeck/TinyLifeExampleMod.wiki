@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[ObjectSpot](./ObjectSpot.md 'TinyLife.Objects.ObjectSpot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')
 ## ObjectSpot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, System.Predicate&lt;TinyLife.Objects.FurnitureType&gt;, float, MLEM.Misc.Direction2[]) Constructor
 Creates a new object spot with the given settings  
 ```csharp
@@ -15,8 +15,8 @@ The offset on both the x and y axis that this spot has
 The visual offset on both the x and y axis that this spot has  
   
 <a name='TinyLife-Objects-ObjectSpot-ObjectSpot(Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Predicate-TinyLife-Objects-FurnitureType-_float_MLEM-Misc-Direction2--)-isFurnitureAllowed'></a>
-`isFurnitureAllowed` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
-A predicate that determines if the given [FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType') is allowed to be put into this spot  
+`isFurnitureAllowed` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+A predicate that determines if the given [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') is allowed to be put into this spot  
   
 <a name='TinyLife-Objects-ObjectSpot-ObjectSpot(Microsoft-Xna-Framework-Vector2_Microsoft-Xna-Framework-Vector2_System-Predicate-TinyLife-Objects-FurnitureType-_float_MLEM-Misc-Direction2--)-yOffset'></a>
 `yOffset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  

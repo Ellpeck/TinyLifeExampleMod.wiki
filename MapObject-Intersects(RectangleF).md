@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[MapObject](./MapObject.md 'TinyLife.Objects.MapObject')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[MapObject](MapObject 'TinyLife.Objects.MapObject')
 ## MapObject.Intersects(MLEM.Misc.RectangleF) Method
 Returns whether this map object intersects with the given rectangle.  
-This is used for [GetObjects&lt;T&gt;(MLEM.Misc.RectangleF)](./Map-GetObjects-T-(RectangleF).md 'TinyLife.World.Map.GetObjects&lt;T&gt;(MLEM.Misc.RectangleF)')  
+This is used for [GetObjects&lt;T&gt;(MLEM.Misc.RectangleF)](Map-GetObjects-T-(RectangleF) 'TinyLife.World.Map.GetObjects&lt;T&gt;(MLEM.Misc.RectangleF)')  
 ```csharp
 public virtual bool Intersects(MLEM.Misc.RectangleF rectangle);
 ```

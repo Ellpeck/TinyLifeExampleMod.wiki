@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[TellPeopleToLeaveRoomAction](./TellPeopleToLeaveRoomAction.md 'TinyLife.Actions.TellPeopleToLeaveRoomAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[TellPeopleToLeaveRoomAction](TellPeopleToLeaveRoomAction 'TinyLife.Actions.TellPeopleToLeaveRoomAction')
 ## TellPeopleToLeaveRoomAction.ExcludedPeople Field
-A list of [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') ids of [Person](./Person.md 'TinyLife.Objects.Person') objects that should not be asked to leave the room  
+A list of [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') ids of [Person](Person 'TinyLife.Objects.Person') objects that should not be asked to leave the room  
 ```csharp
 public readonly List<Guid> ExcludedPeople;
 ```

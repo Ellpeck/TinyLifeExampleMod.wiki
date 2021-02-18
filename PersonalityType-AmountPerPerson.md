@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[PersonalityType](./PersonalityType.md 'TinyLife.PersonalityType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
 ## PersonalityType.AmountPerPerson Field
-The amount of personality types that each [Person](./Person.md 'TinyLife.Objects.Person') can have  
+The amount of personality types that each [Person](Person 'TinyLife.Objects.Person') can have  
 ```csharp
 public const int AmountPerPerson = 2;
 ```

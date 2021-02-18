@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Utilities](./TinyLife-Utilities.md 'TinyLife.Utilities').[ColorScheme](./ColorScheme.md 'TinyLife.Utilities.ColorScheme')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Utilities](TinyLife-Utilities 'TinyLife.Utilities').[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')
 ## ColorScheme.this[int] Property
 Returns the [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color') at the given index in this color scheme  
 ```csharp

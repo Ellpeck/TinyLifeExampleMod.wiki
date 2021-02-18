@@ -1,9 +1,9 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Person](./Person.md 'TinyLife.Objects.Person')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Person](Person 'TinyLife.Objects.Person')
 ## Person.CurrentRoom Property
-The [Room](./Room.md 'TinyLife.World.Room') that this person is currently in  
+The [Room](Room 'TinyLife.World.Room') that this person is currently in  
 ```csharp
 public TinyLife.World.Room CurrentRoom { get; set; }
 ```
 #### Property Value
-[Room](./Room.md 'TinyLife.World.Room')  
+[Room](Room 'TinyLife.World.Room')  

@@ -1,7 +1,7 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife](./TinyLife.md 'TinyLife').[GameImpl](./GameImpl.md 'TinyLife.GameImpl')
+#### [Tiny Life](Home 'Home')
+### [TinyLife](TinyLife 'TinyLife').[GameImpl](GameImpl 'TinyLife.GameImpl')
 ## GameImpl.Camera Property
-The game's in-world camera, created in [LoadContent()](./GameImpl-LoadContent().md 'TinyLife.GameImpl.LoadContent()')  
+The game's in-world camera, created in [TinyLife.GameImpl.LoadContent](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.GameImpl.LoadContent 'TinyLife.GameImpl.LoadContent')  
 ```csharp
 public MLEM.Cameras.Camera Camera { get; set; }
 ```

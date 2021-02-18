@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[Particle](./Particle.md 'TinyLife.Objects.Particle')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[Particle](Particle 'TinyLife.Objects.Particle')
 ## Particle.GroundLevel Field
 An optional y value for the position that this particle should treat as the ground.  
-If this is set, this particle will have [Gravity](./Particle-Gravity.md 'TinyLife.Objects.Particle.Gravity').  
+If this is set, this particle will have [Gravity](Particle-Gravity 'TinyLife.Objects.Particle.Gravity').  
 ```csharp
 public Nullable<float> GroundLevel;
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Skills](./TinyLife-Skills.md 'TinyLife.Skills').[SkillType](./SkillType.md 'TinyLife.Skills.SkillType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Skills](TinyLife-Skills 'TinyLife.Skills').[SkillType](SkillType 'TinyLife.Skills.SkillType')
 ## SkillType.MaxLevel Field
 The maximum level that this skill can reach.  
 Most skills should default to 5 or 10 for consistency.  

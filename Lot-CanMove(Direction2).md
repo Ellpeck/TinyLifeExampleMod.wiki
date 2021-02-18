@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Lot](./Lot.md 'TinyLife.World.Lot')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Lot](Lot 'TinyLife.World.Lot')
 ## Lot.CanMove(MLEM.Misc.Direction2) Method
 Returns whether or not the entire lot can be moved in the given direction.  
-The decision is based on this lot's [GetCoveredArea()](./Lot-GetCoveredArea().md 'TinyLife.World.Lot.GetCoveredArea()') and its [Area](./Lot-Area.md 'TinyLife.World.Lot.Area').  
+The decision is based on this lot's [GetCoveredArea()](Lot-GetCoveredArea() 'TinyLife.World.Lot.GetCoveredArea()') and its [Area](Lot-Area 'TinyLife.World.Lot.Area').  
 ```csharp
 public bool CanMove(MLEM.Misc.Direction2 direction);
 ```

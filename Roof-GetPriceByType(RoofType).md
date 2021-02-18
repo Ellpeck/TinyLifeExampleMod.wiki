@@ -1,13 +1,13 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.World](./TinyLife-World.md 'TinyLife.World').[Roof](./Roof.md 'TinyLife.World.Roof')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.World](TinyLife-World 'TinyLife.World').[Roof](Roof 'TinyLife.World.Roof')
 ## Roof.GetPriceByType(TinyLife.World.RoofType) Method
-Returns the price of the given [RoofType](./RoofType.md 'TinyLife.World.RoofType')  
+Returns the price of the given [RoofType](RoofType 'TinyLife.World.RoofType')  
 ```csharp
 public static int GetPriceByType(TinyLife.World.RoofType type);
 ```
 #### Parameters
 <a name='TinyLife-World-Roof-GetPriceByType(TinyLife-World-RoofType)-type'></a>
-`type` [RoofType](./RoofType.md 'TinyLife.World.RoofType')  
+`type` [RoofType](RoofType 'TinyLife.World.RoofType')  
 The type of roof to query  
   
 #### Returns

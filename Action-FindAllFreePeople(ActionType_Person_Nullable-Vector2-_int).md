@@ -1,17 +1,17 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[Action](./Action.md 'TinyLife.Actions.Action')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[Action](Action 'TinyLife.Actions.Action')
 ## Action.FindAllFreePeople(TinyLife.Actions.ActionType, TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int) Method
-A helper method to find a set of all [Person](./Action-Person.md 'TinyLife.Actions.Action.Person') instances that are currently valid for interaction with the passed [Person](./Action-Person.md 'TinyLife.Actions.Action.Person')  
+A helper method to find a set of all [Person](Action-Person 'TinyLife.Actions.Action.Person') instances that are currently valid for interaction with the passed [Person](Action-Person 'TinyLife.Actions.Action.Person')  
 ```csharp
 public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> FindAllFreePeople(TinyLife.Actions.ActionType type, TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, int radius=32);
 ```
 #### Parameters
 <a name='TinyLife-Actions-Action-FindAllFreePeople(TinyLife-Actions-ActionType_TinyLife-Objects-Person_System-Nullable-Microsoft-Xna-Framework-Vector2-_int)-type'></a>
-`type` [ActionType](./ActionType.md 'TinyLife.Actions.ActionType')  
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 The type of action we want to start  
   
 <a name='TinyLife-Actions-Action-FindAllFreePeople(TinyLife-Actions-ActionType_TinyLife-Objects-Person_System-Nullable-Microsoft-Xna-Framework-Vector2-_int)-person'></a>
-`person` [Person](./Person.md 'TinyLife.Objects.Person')  
+`person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to start the aciton  
   
 <a name='TinyLife-Actions-Action-FindAllFreePeople(TinyLife-Actions-ActionType_TinyLife-Objects-Person_System-Nullable-Microsoft-Xna-Framework-Vector2-_int)-position'></a>
@@ -23,5 +23,5 @@ The position that we should find people around, or null to use the passed person
 The radius that should be searched for people in, or 32 by default  
   
 #### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](./Person.md 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of valid interaction partners  

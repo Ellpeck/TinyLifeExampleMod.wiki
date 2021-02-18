@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Uis](./TinyLife-Uis.md 'TinyLife.Uis').[CharacterCreator](./CharacterCreator.md 'TinyLife.Uis.CharacterCreator')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Uis](TinyLife-Uis 'TinyLife.Uis').[CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator')
 ## CharacterCreator.CanSwitchPeople() Method
 Returns whether or not this character creator instance currently allows switching the selected character.  
-The return value is based on the selected person's [FullName](./Person-FullName.md 'TinyLife.Objects.Person.FullName') and [PersonalityTypes](./Person-PersonalityTypes.md 'TinyLife.Objects.Person.PersonalityTypes').  
+The return value is based on the selected person's [FullName](Person-FullName 'TinyLife.Objects.Person.FullName') and [PersonalityTypes](Person-PersonalityTypes 'TinyLife.Objects.Person.PersonalityTypes').  
 ```csharp
 public bool CanSwitchPeople();
 ```

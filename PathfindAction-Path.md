@@ -1,8 +1,8 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Actions](./TinyLife-Actions.md 'TinyLife.Actions').[PathfindAction](./PathfindAction.md 'TinyLife.Actions.PathfindAction')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions').[PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')
 ## PathfindAction.Path Property
 The path that this action has found.  
-WHen [OnPathReady()](./PathfindAction-OnPathReady().md 'TinyLife.Actions.PathfindAction.OnPathReady()') is called, this has a value.  
+WHen [OnPathReady()](PathfindAction-OnPathReady() 'TinyLife.Actions.PathfindAction.OnPathReady()') is called, this has a value.  
 ```csharp
 public System.Collections.Generic.Stack<Microsoft.Xna.Framework.Point> Path { get; set; }
 ```

@@ -1,5 +1,5 @@
-#### [Tiny Life](./Home.md 'Home')
-### [TinyLife.Objects](./TinyLife-Objects.md 'TinyLife.Objects').[FurnitureType](./FurnitureType.md 'TinyLife.Objects.FurnitureType')
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects').[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ## FurnitureType.SlotIntoActionSpot(Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, float, int, Microsoft.Xna.Framework.Vector2, float) Method
 A helper method that modifies [depthPos](#TinyLife-Objects-FurnitureType-SlotIntoActionSpot(Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_float_int_Microsoft-Xna-Framework-Vector2_float)-depthPos 'TinyLife.Objects.FurnitureType.SlotIntoActionSpot(Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, float, int, Microsoft.Xna.Framework.Vector2, float).depthPos') and [depthOffset](#TinyLife-Objects-FurnitureType-SlotIntoActionSpot(Microsoft-Xna-Framework-Vector2_MLEM-Misc-Direction2_float_int_Microsoft-Xna-Framework-Vector2_float)-depthOffset 'TinyLife.Objects.FurnitureType.SlotIntoActionSpot(Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2, float, int, Microsoft.Xna.Framework.Vector2, float).depthOffset') so that they can be used for depth calculations that will make an object look as if it was slotted into the given action spot  
 ```csharp
