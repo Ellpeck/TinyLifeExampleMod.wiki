@@ -11,6 +11,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Fields
 - [ClothesStorage](Household-ClothesStorage 'TinyLife.World.Household.ClothesStorage')
 - [FurnitureStorage](Household-FurnitureStorage 'TinyLife.World.Household.FurnitureStorage')
+- [UnopenedMail](Household-UnopenedMail 'TinyLife.World.Household.UnopenedMail')
 ### Properties
 - [IsCurrent](Household-IsCurrent 'TinyLife.World.Household.IsCurrent')
 - [Lot](Household-Lot 'TinyLife.World.Household.Lot')
@@ -19,10 +20,10 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 - [Name](Household-Name 'TinyLife.World.Household.Name')
 ### Methods
 - [Add(TinyLife.Objects.Person)](Household-Add(Person) 'TinyLife.World.Household.Add(TinyLife.Objects.Person)')
+- [AreUtilitiesDisabled(System.Nullable&lt;System.TimeSpan&gt;)](Household-AreUtilitiesDisabled(Nullable-TimeSpan-) 'TinyLife.World.Household.AreUtilitiesDisabled(System.Nullable&lt;System.TimeSpan&gt;)')
 - [Export()](Household-Export() 'TinyLife.World.Household.Export()')
 - [GetAverageFriendshipTo(TinyLife.Objects.Person)](Household-GetAverageFriendshipTo(Person) 'TinyLife.World.Household.GetAverageFriendshipTo(TinyLife.Objects.Person)')
 - [HasMember(System.Guid)](Household-HasMember(Guid) 'TinyLife.World.Household.HasMember(System.Guid)')
-- [HasMember(TinyLife.Objects.Person)](Household-HasMember(Person) 'TinyLife.World.Household.HasMember(TinyLife.Objects.Person)')
 - [Import(TinyLife.World.ExportedHousehold)](Household-Import(ExportedHousehold) 'TinyLife.World.Household.Import(TinyLife.World.ExportedHousehold)')
 - [IsLotVisible(TinyLife.World.Lot)](Household-IsLotVisible(Lot) 'TinyLife.World.Household.IsLotVisible(TinyLife.World.Lot)')
 - [MarkLotNonVisible(TinyLife.World.Lot)](Household-MarkLotNonVisible(Lot) 'TinyLife.World.Household.MarkLotNonVisible(TinyLife.World.Lot)')

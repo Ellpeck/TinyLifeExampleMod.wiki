@@ -66,3 +66,7 @@ A result that should be returned if the [BreakableFurniture](BreakableFurniture 
 `NoMatchingObjectAround` 14  
 A result that should be returned if some object that is required for an action is missing, like a sink for cleaning a dish  
   
+<a name='ActionType-CanExecuteResult-UtilitiesDisabled'></a>
+`UtilitiesDisabled` 15  
+A result that should be returned if the [Household](Household 'TinyLife.World.Household')'s utilities are disabled due to unpaid bills  
+  

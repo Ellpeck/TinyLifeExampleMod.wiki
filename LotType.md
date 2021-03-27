@@ -13,5 +13,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 - [Name](LotType-Name 'TinyLife.World.LotType.Name')
 - [RequiredFurniture](LotType-RequiredFurniture 'TinyLife.World.LotType.RequiredFurniture')
 - [Types](LotType-Types 'TinyLife.World.LotType.Types')
+### Properties
+- [Employments](LotType-Employments 'TinyLife.World.LotType.Employments')
 ### Methods
 - [Register(TinyLife.World.LotType)](LotType-Register(LotType) 'TinyLife.World.LotType.Register(TinyLife.World.LotType)')

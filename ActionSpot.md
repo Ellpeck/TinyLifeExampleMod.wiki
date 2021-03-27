@@ -14,5 +14,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 - [CategoryRestriction](ActionSpot-CategoryRestriction 'TinyLife.Objects.ActionSpot.CategoryRestriction')
 - [DrawLayer](ActionSpot-DrawLayer 'TinyLife.Objects.ActionSpot.DrawLayer')
 ### Methods
+- [BedSpots(bool)](ActionSpot-BedSpots(bool) 'TinyLife.Objects.ActionSpot.BedSpots(bool)')
 - [GetFreeDirections(TinyLife.Objects.Furniture, TinyLife.Objects.Person)](ActionSpot-GetFreeDirections(Furniture_Person) 'TinyLife.Objects.ActionSpot.GetFreeDirections(TinyLife.Objects.Furniture, TinyLife.Objects.Person)')
 - [GetOccupants(TinyLife.Objects.Furniture, bool)](ActionSpot-GetOccupants(Furniture_bool) 'TinyLife.Objects.ActionSpot.GetOccupants(TinyLife.Objects.Furniture, bool)')

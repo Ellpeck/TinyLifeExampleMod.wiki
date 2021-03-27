@@ -10,6 +10,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 - [Map(string, Microsoft.Xna.Framework.Point)](Map-Map(string_Point) 'TinyLife.World.Map.Map(string, Microsoft.Xna.Framework.Point)')
 ### Fields
+- [MailToSend](Map-MailToSend 'TinyLife.World.Map.MailToSend')
 - [Name](Map-Name 'TinyLife.World.Map.Name')
 - [RoadRadius](Map-RoadRadius 'TinyLife.World.Map.RoadRadius')
 ### Properties
@@ -26,10 +27,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 - [AddWall(TinyLife.World.Wall, bool)](Map-AddWall(Wall_bool) 'TinyLife.World.Map.AddWall(TinyLife.World.Wall, bool)')
 - [Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, bool)](Map-Draw(GameTime_SpriteBatch_bool) 'TinyLife.World.Map.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, bool)')
 - [GetClosestEmptyTile(Microsoft.Xna.Framework.Vector2, int, bool, bool, bool)](Map-GetClosestEmptyTile(Vector2_int_bool_bool_bool) 'TinyLife.World.Map.GetClosestEmptyTile(Microsoft.Xna.Framework.Vector2, int, bool, bool, bool)')
+- [GetClosestExitRoad(Microsoft.Xna.Framework.Vector2)](Map-GetClosestExitRoad(Vector2) 'TinyLife.World.Map.GetClosestExitRoad(Microsoft.Xna.Framework.Vector2)')
 - [GetClosestRoad(Microsoft.Xna.Framework.Point, int)](Map-GetClosestRoad(Point_int) 'TinyLife.World.Map.GetClosestRoad(Microsoft.Xna.Framework.Point, int)')
 - [GetClosestSidewalk(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2)](Map-GetClosestSidewalk(Point_Vector2) 'TinyLife.World.Map.GetClosestSidewalk(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Vector2)')
 - [GetDeadPerson(System.Guid)](Map-GetDeadPerson(Guid) 'TinyLife.World.Map.GetDeadPerson(System.Guid)')
 - [GetDepth(Microsoft.Xna.Framework.Vector2, float, bool)](Map-GetDepth(Vector2_float_bool) 'TinyLife.World.Map.GetDepth(Microsoft.Xna.Framework.Vector2, float, bool)')
+- [GetExitRoads()](Map-GetExitRoads() 'TinyLife.World.Map.GetExitRoads()')
 - [GetHousehold(TinyLife.Objects.Person)](Map-GetHousehold(Person) 'TinyLife.World.Map.GetHousehold(TinyLife.Objects.Person)')
 - [GetHousehold(TinyLife.World.Lot)](Map-GetHousehold(Lot) 'TinyLife.World.Map.GetHousehold(TinyLife.World.Lot)')
 - [GetHouseholds()](Map-GetHouseholds() 'TinyLife.World.Map.GetHouseholds()')

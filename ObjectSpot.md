@@ -13,6 +13,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Fields
 - [IsFurnitureAllowed](ObjectSpot-IsFurnitureAllowed 'TinyLife.Objects.ObjectSpot.IsFurnitureAllowed')
 ### Methods
+- [BarSpots()](ObjectSpot-BarSpots() 'TinyLife.Objects.ObjectSpot.BarSpots()')
 - [CounterSpots(bool)](ObjectSpot-CounterSpots(bool) 'TinyLife.Objects.ObjectSpot.CounterSpots(bool)')
+- [DoubleShelf(float)](ObjectSpot-DoubleShelf(float) 'TinyLife.Objects.ObjectSpot.DoubleShelf(float)')
 - [GetContents&lt;T&gt;(TinyLife.Objects.Furniture, bool)](ObjectSpot-GetContents-T-(Furniture_bool) 'TinyLife.Objects.ObjectSpot.GetContents&lt;T&gt;(TinyLife.Objects.Furniture, bool)')
 - [TableSpots(Microsoft.Xna.Framework.Point)](ObjectSpot-TableSpots(Point) 'TinyLife.Objects.ObjectSpot.TableSpots(Microsoft.Xna.Framework.Point)')

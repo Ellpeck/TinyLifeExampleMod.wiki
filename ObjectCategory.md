@@ -152,3 +152,7 @@ An object category that represents objects that should be culled more gently (in
 `Television` 17179869184  
 An object category that represents televisions  
   
+<a name='ObjectCategory-BartendingObject'></a>
+`BartendingObject` 34359738368  
+An object category that represents objects a bartender can use  
+  

@@ -23,3 +23,7 @@ Implements [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotne
 ### Properties
 - [Categories](ActionType-TypeSettings-Categories 'TinyLife.Actions.ActionType.TypeSettings.Categories')
 - [NameWithoutCategory](ActionType-TypeSettings-NameWithoutCategory 'TinyLife.Actions.ActionType.TypeSettings.NameWithoutCategory')
+### Methods
+- [GetData&lt;T&gt;(string)](ActionType-TypeSettings-GetData-T-(string) 'TinyLife.Actions.ActionType.TypeSettings.GetData&lt;T&gt;(string)')
+- [GetDataKeys()](ActionType-TypeSettings-GetDataKeys() 'TinyLife.Actions.ActionType.TypeSettings.GetDataKeys()')
+- [SetData(string, object)](ActionType-TypeSettings-SetData(string_object) 'TinyLife.Actions.ActionType.TypeSettings.SetData(string, object)')

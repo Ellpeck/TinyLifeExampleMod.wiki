@@ -1,12 +1,16 @@
 #### [Tiny Life](Home 'Home')
 ## TinyLife.World Namespace
 ### Classes
+- [BillsMail](BillsMail 'TinyLife.World.BillsMail')
 - [Door](Door 'TinyLife.World.Door')
 - [ExportedHousehold](ExportedHousehold 'TinyLife.World.ExportedHousehold')
 - [ExportedLot](ExportedLot 'TinyLife.World.ExportedLot')
 - [Household](Household 'TinyLife.World.Household')
 - [Lot](Lot 'TinyLife.World.Lot')
+- [LotEmployment](LotEmployment 'TinyLife.World.LotEmployment')
+- [LotEmployment.Instance](LotEmployment-Instance 'TinyLife.World.LotEmployment.Instance')
 - [LotType](LotType 'TinyLife.World.LotType')
+- [Mail](Mail 'TinyLife.World.Mail')
 - [Map](Map 'TinyLife.World.Map')
 - [MapSection](MapSection 'TinyLife.World.MapSection')
 - [Opening](Opening 'TinyLife.World.Opening')

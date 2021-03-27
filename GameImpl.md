@@ -26,5 +26,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 - [CanBeExtremelyFast()](GameImpl-CanBeExtremelyFast() 'TinyLife.GameImpl.CanBeExtremelyFast()')
 - [CanSaveOrSwitchModes()](GameImpl-CanSaveOrSwitchModes() 'TinyLife.GameImpl.CanSaveOrSwitchModes()')
+- [DoDraw(Microsoft.Xna.Framework.GameTime)](GameImpl-DoDraw(GameTime) 'TinyLife.GameImpl.DoDraw(Microsoft.Xna.Framework.GameTime)')
+- [DoUpdate(Microsoft.Xna.Framework.GameTime)](GameImpl-DoUpdate(GameTime) 'TinyLife.GameImpl.DoUpdate(Microsoft.Xna.Framework.GameTime)')
 - [IsMouseOnUi()](GameImpl-IsMouseOnUi() 'TinyLife.GameImpl.IsMouseOnUi()')
+- [LoadContent()](GameImpl-LoadContent() 'TinyLife.GameImpl.LoadContent()')
 - [SwitchGameMode(TinyLife.GameImpl.GameMode)](GameImpl-SwitchGameMode(GameMode) 'TinyLife.GameImpl.SwitchGameMode(TinyLife.GameImpl.GameMode)')

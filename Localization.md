@@ -11,4 +11,5 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 - [Get(TinyLife.LnCategory, string)](Localization-Get(LnCategory_string) 'TinyLife.Localization.Get(TinyLife.LnCategory, string)')
 - [Get(TinyLife.LnCategory, string, object[])](Localization-Get(LnCategory_string_object--) 'TinyLife.Localization.Get(TinyLife.LnCategory, string, object[])')
+- [GetKeys(TinyLife.LnCategory)](Localization-GetKeys(LnCategory) 'TinyLife.Localization.GetKeys(TinyLife.LnCategory)')
 - [SetLanguage(string)](Localization-SetLanguage(string) 'TinyLife.Localization.SetLanguage(string)')

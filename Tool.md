@@ -31,6 +31,7 @@ Derived
 - [RemoveTool](Tool-RemoveTool 'TinyLife.Tools.Tool.RemoveTool')
 - [Texture](Tool-Texture 'TinyLife.Tools.Tool.Texture')
 ### Properties
+- [Input](Tool-Input 'TinyLife.Tools.Tool.Input')
 - [Map](Tool-Map 'TinyLife.Tools.Tool.Map')
 - [Money](Tool-Money 'TinyLife.Tools.Tool.Money')
 - [SelectedObject](Tool-SelectedObject 'TinyLife.Tools.Tool.SelectedObject')

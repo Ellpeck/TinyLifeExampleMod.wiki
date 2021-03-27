@@ -43,3 +43,7 @@ A localization category for text related to [Job](Job 'TinyLife.Goals.Job')
 `Emotions` 8  
 A localization category for text related to [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') and [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')  
   
+<a name='LnCategory-Hints'></a>
+`Hints` 9  
+A localization category for hints that display in the loading screen  
+  

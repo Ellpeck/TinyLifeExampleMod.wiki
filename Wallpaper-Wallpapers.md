@@ -2,7 +2,7 @@
 ### [TinyLife.World](TinyLife-World 'TinyLife.World').[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
 ## Wallpaper.Wallpapers Field
 The registry for all [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper') objects in the game and mods.  
-Use [Register(string, int, MLEM.Textures.UniformTextureAtlas, Microsoft.Xna.Framework.Point, TinyLife.Utilities.ColorScheme, MLEM.Textures.TextureRegion)](Wallpaper-Register(string_int_UniformTextureAtlas_Point_ColorScheme_TextureRegion) 'TinyLife.World.Wallpaper.Register(string, int, MLEM.Textures.UniformTextureAtlas, Microsoft.Xna.Framework.Point, TinyLife.Utilities.ColorScheme, MLEM.Textures.TextureRegion)') to register custom wallpapers.  
+Use [Register(string, int, MLEM.Textures.UniformTextureAtlas, Microsoft.Xna.Framework.Point, MLEM.Textures.TextureRegion, TinyLife.Utilities.ColorScheme[])](Wallpaper-Register(string_int_UniformTextureAtlas_Point_TextureRegion_ColorScheme--) 'TinyLife.World.Wallpaper.Register(string, int, MLEM.Textures.UniformTextureAtlas, Microsoft.Xna.Framework.Point, MLEM.Textures.TextureRegion, TinyLife.Utilities.ColorScheme[])') to register custom wallpapers.  
 ```csharp
 public static readonly IDictionary<string,Wallpaper[]> Wallpapers;
 ```
