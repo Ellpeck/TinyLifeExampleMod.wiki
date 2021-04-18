@@ -1,33 +1,238 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
+### [TinyLife.Objects](TinyLife_Objects 'TinyLife.Objects')
 ## Particle Class
 A particle is a [MLEM.Animations.SpriteAnimation](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Animations.SpriteAnimation 'MLEM.Animations.SpriteAnimation') that can be moved and displayed in world space.  
 A particle is simply a [MapObject](MapObject 'TinyLife.Objects.MapObject') that does not collide or interact directly with the world, but has all of the same properties.  
-A new particle can be added for display using [Spawn(TinyLife.Objects.Particle)](Particle-Spawn(Particle) 'TinyLife.Objects.Particle.Spawn(TinyLife.Objects.Particle)').  
+A new particle can be added for display using [Spawn(Particle)](Particle#TinyLife_Objects_Particle_Spawn(TinyLife_Objects_Particle) 'TinyLife.Objects.Particle.Spawn(TinyLife.Objects.Particle)').  
 ```csharp
 public class Particle
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Particle  
 ### Constructors
-- [Particle(MLEM.Animations.SpriteAnimation, System.TimeSpan, Microsoft.Xna.Framework.Vector2)](Particle-Particle(SpriteAnimation_TimeSpan_Vector2) 'TinyLife.Objects.Particle.Particle(MLEM.Animations.SpriteAnimation, System.TimeSpan, Microsoft.Xna.Framework.Vector2)')
-- [Particle(MLEM.Textures.TextureRegion, System.TimeSpan, Microsoft.Xna.Framework.Vector2)](Particle-Particle(TextureRegion_TimeSpan_Vector2) 'TinyLife.Objects.Particle.Particle(MLEM.Textures.TextureRegion, System.TimeSpan, Microsoft.Xna.Framework.Vector2)')
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Animations_SpriteAnimation_System_TimeSpan_Microsoft_Xna_Framework_Vector2)'></a>
+## Particle.Particle(SpriteAnimation, TimeSpan, Vector2) Constructor
+Creates a new particle with the given settings  
+```csharp
+public Particle(MLEM.Animations.SpriteAnimation animation, System.TimeSpan timeToLive, Microsoft.Xna.Framework.Vector2 position);
+```
+#### Parameters
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Animations_SpriteAnimation_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_animation'></a>
+`animation` [MLEM.Animations.SpriteAnimation](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Animations.SpriteAnimation 'MLEM.Animations.SpriteAnimation')  
+The animation that this particle should display with
+  
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Animations_SpriteAnimation_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_timeToLive'></a>
+`timeToLive` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of real time that this particle should stay alive for
+  
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Animations_SpriteAnimation_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_position'></a>
+`position` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position that this particle should have, in world space
+  
+  
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Textures_TextureRegion_System_TimeSpan_Microsoft_Xna_Framework_Vector2)'></a>
+## Particle.Particle(TextureRegion, TimeSpan, Vector2) Constructor
+Creates a new particle with the given settings  
+```csharp
+public Particle(MLEM.Textures.TextureRegion region, System.TimeSpan timeToLive, Microsoft.Xna.Framework.Vector2 position);
+```
+#### Parameters
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Textures_TextureRegion_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_region'></a>
+`region` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
+The texture that this particle should display with
+  
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Textures_TextureRegion_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_timeToLive'></a>
+`timeToLive` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of real time that this particle should stay alive for
+  
+<a name='TinyLife_Objects_Particle_Particle(MLEM_Textures_TextureRegion_System_TimeSpan_Microsoft_Xna_Framework_Vector2)_position'></a>
+`position` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position that this particle should have, in world space
+  
+  
 ### Fields
-- [Alpha](Particle-Alpha 'TinyLife.Objects.Particle.Alpha')
-- [Animation](Particle-Animation 'TinyLife.Objects.Particle.Animation')
-- [DepthOffset](Particle-DepthOffset 'TinyLife.Objects.Particle.DepthOffset')
-- [DepthOverride](Particle-DepthOverride 'TinyLife.Objects.Particle.DepthOverride')
-- [DrawOffset](Particle-DrawOffset 'TinyLife.Objects.Particle.DrawOffset')
-- [Friction](Particle-Friction 'TinyLife.Objects.Particle.Friction')
-- [Gravity](Particle-Gravity 'TinyLife.Objects.Particle.Gravity')
-- [GroundLevel](Particle-GroundLevel 'TinyLife.Objects.Particle.GroundLevel')
-- [Motion](Particle-Motion 'TinyLife.Objects.Particle.Motion')
-- [Position](Particle-Position 'TinyLife.Objects.Particle.Position')
-- [Scale](Particle-Scale 'TinyLife.Objects.Particle.Scale')
-- [TimeLived](Particle-TimeLived 'TinyLife.Objects.Particle.TimeLived')
-- [TimeToLive](Particle-TimeToLive 'TinyLife.Objects.Particle.TimeToLive')
+<a name='TinyLife_Objects_Particle_Alpha'></a>
+## Particle.Alpha Field
+An [MLEM.Misc.Easings.Easing](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Easings.Easing 'MLEM.Misc.Easings.Easing') that determines how this particle's alpha changes based on its [TimeToLive](Particle#TinyLife_Objects_Particle_TimeToLive 'TinyLife.Objects.Particle.TimeToLive') and [TimeLived](Particle#TinyLife_Objects_Particle_TimeLived 'TinyLife.Objects.Particle.TimeLived')
+```csharp
+public Easing Alpha;
+```
+#### Field Value
+[MLEM.Misc.Easings.Easing](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Easings.Easing 'MLEM.Misc.Easings.Easing')
+  
+<a name='TinyLife_Objects_Particle_Animation'></a>
+## Particle.Animation Field
+The [MLEM.Animations.SpriteAnimation](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Animations.SpriteAnimation 'MLEM.Animations.SpriteAnimation') that this particle displays over its lifespan  
+```csharp
+protected readonly SpriteAnimation Animation;
+```
+#### Field Value
+[MLEM.Animations.SpriteAnimation](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Animations.SpriteAnimation 'MLEM.Animations.SpriteAnimation')
+  
+<a name='TinyLife_Objects_Particle_DepthOffset'></a>
+## Particle.DepthOffset Field
+The amount of tiles that this particle's depth display calculation is offset by, from its [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position')
+```csharp
+public Vector2 DepthOffset;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_DepthOverride'></a>
+## Particle.DepthOverride Field
+An optional override for this particle's depth calculations.  
+If this value is set, it is used as the depth position of this particle, and [DepthOffset](Particle#TinyLife_Objects_Particle_DepthOffset 'TinyLife.Objects.Particle.DepthOffset') is ignored.  
+```csharp
+public Nullable<float> DepthOverride;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Objects_Particle_DrawOffset'></a>
+## Particle.DrawOffset Field
+The amount of tiles that this particle's display position is offset by, from its [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position')
+```csharp
+public Vector2 DrawOffset;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_Friction'></a>
+## Particle.Friction Field
+The friction that is applied to this particle's [Motion](Particle#TinyLife_Objects_Particle_Motion 'TinyLife.Objects.Particle.Motion') every [Update(GameTime, TimeSpan, GameSpeed)](Particle#TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.Particle.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame  
+```csharp
+public Vector2 Friction;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_Gravity'></a>
+## Particle.Gravity Field
+The amount that this particle's [Motion](Particle#TinyLife_Objects_Particle_Motion 'TinyLife.Objects.Particle.Motion') should be modified by each update frame.  
+This value only has an effect if [GroundLevel](Particle#TinyLife_Objects_Particle_GroundLevel 'TinyLife.Objects.Particle.GroundLevel') is set.  
+```csharp
+public float Gravity;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
+<a name='TinyLife_Objects_Particle_GroundLevel'></a>
+## Particle.GroundLevel Field
+An optional y value for the position that this particle should treat as the ground.  
+If this is set, this particle will have [Gravity](Particle#TinyLife_Objects_Particle_Gravity 'TinyLife.Objects.Particle.Gravity').  
+```csharp
+public Nullable<float> GroundLevel;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Objects_Particle_Motion'></a>
+## Particle.Motion Field
+The amount that this particle's [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position') is modified by each [Update(GameTime, TimeSpan, GameSpeed)](Particle#TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.Particle.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame  
+```csharp
+public Vector2 Motion;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_Position'></a>
+## Particle.Position Field
+The position in the world of this particle  
+```csharp
+public Vector2 Position;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_Scale'></a>
+## Particle.Scale Field
+An [MLEM.Misc.Easings.Easing](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Easings.Easing 'MLEM.Misc.Easings.Easing') that determines how this particle's scale (display size) changes based on its [TimeToLive](Particle#TinyLife_Objects_Particle_TimeToLive 'TinyLife.Objects.Particle.TimeToLive') and [TimeLived](Particle#TinyLife_Objects_Particle_TimeLived 'TinyLife.Objects.Particle.TimeLived')
+```csharp
+public Easing Scale;
+```
+#### Field Value
+[MLEM.Misc.Easings.Easing](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Easings.Easing 'MLEM.Misc.Easings.Easing')
+  
+<a name='TinyLife_Objects_Particle_TimeLived'></a>
+## Particle.TimeLived Field
+The amount of real time that this particle has lived for.  
+This time span will always be lower than or equal to [TimeToLive](Particle#TinyLife_Objects_Particle_TimeToLive 'TinyLife.Objects.Particle.TimeToLive').  
+```csharp
+protected TimeSpan TimeLived;
+```
+#### Field Value
+[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
+  
+<a name='TinyLife_Objects_Particle_TimeToLive'></a>
+## Particle.TimeToLive Field
+The amount of real time that this particle should stay alive for until it disappears  
+```csharp
+public TimeSpan TimeToLive;
+```
+#### Field Value
+[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
+  
 ### Properties
-- [Map](Particle-Map 'TinyLife.Objects.Particle.Map')
+<a name='TinyLife_Objects_Particle_Map'></a>
+## Particle.Map Property
+The map that this particle is on.  
+Note that this always returns [Map](GameImpl#TinyLife_GameImpl_Map 'TinyLife.GameImpl.Map')
+```csharp
+protected static TinyLife.World.Map Map { get; }
+```
+#### Property Value
+[Map](Map 'TinyLife.World.Map')
+  
 ### Methods
-- [Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2)](Particle-Draw(GameTime_SpriteBatch_Vector2) 'TinyLife.Objects.Particle.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2)')
-- [Spawn(TinyLife.Objects.Particle)](Particle-Spawn(Particle) 'TinyLife.Objects.Particle.Spawn(TinyLife.Objects.Particle)')
-- [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](Particle-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Objects.Particle.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)'></a>
+## Particle.Draw(GameTime, SpriteBatch, Vector2) Method
+Draws this particle on the current [Map](Particle#TinyLife_Objects_Particle_Map 'TinyLife.Objects.Particle.Map'), at the current [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position').  
+```csharp
+public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos);
+```
+#### Parameters
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The current time
+  
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_batch'></a>
+`batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
+The sprite batch to use for drawing
+  
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_drawPos'></a>
+`drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position, in draw space, to draw this furniture at
+  
+  
+<a name='TinyLife_Objects_Particle_Spawn(TinyLife_Objects_Particle)'></a>
+## Particle.Spawn(Particle) Method
+Adds a new particle to the map  
+```csharp
+public static void Spawn(TinyLife.Objects.Particle particle);
+```
+#### Parameters
+<a name='TinyLife_Objects_Particle_Spawn(TinyLife_Objects_Particle)_particle'></a>
+`particle` [Particle](Particle 'TinyLife.Objects.Particle')  
+The particle to spawn
+  
+  
+<a name='TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
+## Particle.Update(GameTime, TimeSpan, GameSpeed) Method
+The update method, which is called every update frame by the underlying [Map](Particle#TinyLife_Objects_Particle_Map 'TinyLife.Objects.Particle.Map')
+```csharp
+public virtual void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
+```
+#### Parameters
+<a name='TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The game's time
+  
+<a name='TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_passedInGame'></a>
+`passedInGame` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of time that has passed since the last call
+  
+<a name='TinyLife_Objects_Particle_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's speed
+  
+  

@@ -5,20 +5,125 @@ The game's options, which are displayed in the [TinyLife.Uis.Menus.InitializeOpt
 ```csharp
 public class Options
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Options  
 ### Fields
-- [AutoSaveIntervalSeconds](Options-AutoSaveIntervalSeconds 'TinyLife.Options.AutoSaveIntervalSeconds')
-- [Fullscreen](Options-Fullscreen 'TinyLife.Options.Fullscreen')
-- [GameSpeeds](Options-GameSpeeds 'TinyLife.Options.GameSpeeds')
-- [Language](Options-Language 'TinyLife.Options.Language')
-- [SoundVolume](Options-SoundVolume 'TinyLife.Options.SoundVolume')
-- [UiScale](Options-UiScale 'TinyLife.Options.UiScale')
-- [VSync](Options-VSync 'TinyLife.Options.VSync')
-- [WallDisplays](Options-WallDisplays 'TinyLife.Options.WallDisplays')
+<a name='TinyLife_Options_AutoSaveIntervalSeconds'></a>
+## Options.AutoSaveIntervalSeconds Field
+The auto-save interval in seconds.  
+Note that this value should be set to 30, 60, 180, 300 or 600, as otherwise, the options menu will display it incorrectly.  
+```csharp
+public int AutoSaveIntervalSeconds;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
+<a name='TinyLife_Options_Fullscreen'></a>
+## Options.Fullscreen Field
+Whether the game is currently in fullscreen mode  
+```csharp
+public bool Fullscreen;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Options_GameSpeeds'></a>
+## Options.GameSpeeds Field
+An array of all defined [GameSpeed](GameSpeed 'TinyLife.GameSpeed') values  
+```csharp
+public static readonly GameSpeed[] GameSpeeds;
+```
+#### Field Value
+[GameSpeed](GameSpeed 'TinyLife.GameSpeed')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
+<a name='TinyLife_Options_Language'></a>
+## Options.Language Field
+The currently selected language's language code.  
+Determines the language used by [Localization](Localization 'TinyLife.Localization').  
+```csharp
+public string Language;
+```
+#### Field Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='TinyLife_Options_SoundVolume'></a>
+## Options.SoundVolume Field
+The current sound volume as a percentage, ranging from 0 to 1  
+```csharp
+public float SoundVolume;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
+<a name='TinyLife_Options_UiScale'></a>
+## Options.UiScale Field
+A modifier that is applied to the game's [MLEM.Ui.UiSystem](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem 'MLEM.Ui.UiSystem')'s [MLEM.Ui.UiSystem.GlobalScale](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem.GlobalScale 'MLEM.Ui.UiSystem.GlobalScale')
+```csharp
+public float UiScale;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
+<a name='TinyLife_Options_VSync'></a>
+## Options.VSync Field
+Whether vertical synchronization is currently turned on  
+```csharp
+public bool VSync;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Options_WallDisplays'></a>
+## Options.WallDisplays Field
+An array of all defined [WallDisplay](WallDisplay 'TinyLife.WallDisplay') values  
+```csharp
+public static readonly WallDisplay[] WallDisplays;
+```
+#### Field Value
+[WallDisplay](WallDisplay 'TinyLife.WallDisplay')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
 ### Properties
-- [Instance](Options-Instance 'TinyLife.Options.Instance')
-- [WallMode](Options-WallMode 'TinyLife.Options.WallMode')
+<a name='TinyLife_Options_Instance'></a>
+## Options.Instance Property
+The static singleton instance of [Options](Options 'TinyLife.Options')
+```csharp
+public static TinyLife.Options Instance { get; set; }
+```
+#### Property Value
+[Options](Options 'TinyLife.Options')
+  
+<a name='TinyLife_Options_WallMode'></a>
+## Options.WallMode Property
+The currently selected [WallMode](Options#TinyLife_Options_WallMode 'TinyLife.Options.WallMode').  
+Note that this value does not always return the wall mode that has been selected by the user:  
+If [Mode](GameImpl#TinyLife_GameImpl_Mode 'TinyLife.GameImpl.Mode') is [SelectHousehold](GameImpl_GameMode#TinyLife_GameImpl_GameMode_SelectHousehold 'TinyLife.GameImpl.GameMode.SelectHousehold'), [Roofs](WallDisplay#TinyLife_WallDisplay_Roofs 'TinyLife.WallDisplay.Roofs') is returned.  
+If the [CurrentTool](GameImpl#TinyLife_GameImpl_CurrentTool 'TinyLife.GameImpl.CurrentTool') overrides [ForceWallsUp()](Tool#TinyLife_Tools_Tool_ForceWallsUp() 'TinyLife.Tools.Tool.ForceWallsUp()'), that value is returned.  
+```csharp
+public TinyLife.WallDisplay WallMode { get; set; }
+```
+#### Property Value
+[WallDisplay](WallDisplay 'TinyLife.WallDisplay')
+  
 ### Methods
-- [Apply()](Options-Apply() 'TinyLife.Options.Apply()')
-- [Load()](Options-Load() 'TinyLife.Options.Load()')
-- [Save()](Options-Save() 'TinyLife.Options.Save()')
+<a name='TinyLife_Options_Apply()'></a>
+## Options.Apply() Method
+Applies the currently selected options of this instance to the game  
+```csharp
+public void Apply();
+```
+  
+<a name='TinyLife_Options_Load()'></a>
+## Options.Load() Method
+Loads the options from the default options file path and stores them in [Instance](Options#TinyLife_Options_Instance 'TinyLife.Options.Instance').  
+If there are no options in the default options file, a new instance is created.  
+```csharp
+public static void Load();
+```
+  
+<a name='TinyLife_Options_Save()'></a>
+## Options.Save() Method
+Saves the options to the default options file path  
+```csharp
+public void Save();
+```
+  

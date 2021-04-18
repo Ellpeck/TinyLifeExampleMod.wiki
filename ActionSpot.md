@@ -1,19 +1,151 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
+### [TinyLife.Objects](TinyLife_Objects 'TinyLife.Objects')
 ## ActionSpot Class
 An action spot is a [AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot') extension that is used by [Furniture](Furniture 'TinyLife.Objects.Furniture') to declare a location that a [Person](Person 'TinyLife.Objects.Person') can interact with the furniture at  
 ```csharp
 public class ActionSpot : TinyLife.Objects.AbstractSpot
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot') &#129106; ActionSpot  
 ### Constructors
-- [ActionSpot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[])](ActionSpot-ActionSpot(Vector2_Vector2_float_Direction2--) 'TinyLife.Objects.ActionSpot.ActionSpot(Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[])')
-- [ActionSpot(Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2[])](ActionSpot-ActionSpot(Vector2_Direction2--) 'TinyLife.Objects.ActionSpot.ActionSpot(Microsoft.Xna.Framework.Vector2, MLEM.Misc.Direction2[])')
-- [ActionSpot(Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[])](ActionSpot-ActionSpot(Vector2_float_Direction2--) 'TinyLife.Objects.ActionSpot.ActionSpot(Microsoft.Xna.Framework.Vector2, float, MLEM.Misc.Direction2[])')
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)'></a>
+## ActionSpot.ActionSpot(Vector2, float, Direction2[]) Constructor
+Creates a new action spot with the given settings  
+```csharp
+public ActionSpot(Microsoft.Xna.Framework.Vector2 offset, float yOffset, params MLEM.Misc.Direction2[] validDirections);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_offset'></a>
+`offset` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The offset on both the x and y axis that this spot has
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_yOffset'></a>
+`yOffset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The offset on the visual y axis
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_validDirections'></a>
+`validDirections` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The directions that this spot can be accessed from
+  
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)'></a>
+## ActionSpot.ActionSpot(Vector2, Vector2, float, Direction2[]) Constructor
+Creates a new action spot with the given settings  
+```csharp
+public ActionSpot(Microsoft.Xna.Framework.Vector2 offset, Microsoft.Xna.Framework.Vector2 visualOffset, float yOffset, params MLEM.Misc.Direction2[] validDirections);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_offset'></a>
+`offset` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The offset on both the x and y axis that this spot has
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_visualOffset'></a>
+`visualOffset` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The visual offset on both the x and y axis that this spot has
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_yOffset'></a>
+`yOffset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The offset on the visual y axis
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)_validDirections'></a>
+`validDirections` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The directions that this spot can be accessed from
+  
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2__)'></a>
+## ActionSpot.ActionSpot(Vector2, Direction2[]) Constructor
+Creates a new action spot with the given settings  
+```csharp
+public ActionSpot(Microsoft.Xna.Framework.Vector2 offset, params MLEM.Misc.Direction2[] validDirections);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2__)_offset'></a>
+`offset` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The offset on both the x and y axis that this spot has
+  
+<a name='TinyLife_Objects_ActionSpot_ActionSpot(Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2__)_validDirections'></a>
+`validDirections` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The directions that this spot can be accessed from
+  
+  
 ### Fields
-- [CategoryRestriction](ActionSpot-CategoryRestriction 'TinyLife.Objects.ActionSpot.CategoryRestriction')
-- [DrawLayer](ActionSpot-DrawLayer 'TinyLife.Objects.ActionSpot.DrawLayer')
+<a name='TinyLife_Objects_ActionSpot_CategoryRestriction'></a>
+## ActionSpot.CategoryRestriction Field
+The categories that this [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') is restricted to.  
+This is used by things like [TinyLife.Objects.FurnitureType.ModernBed](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.ModernBed 'TinyLife.Objects.FurnitureType.ModernBed') to declare separate spots for sitting on and sleeping on.  
+By default, this is set to null.  
+```csharp
+public Nullable<ObjectCategory> CategoryRestriction;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Objects_ActionSpot_DrawLayer'></a>
+## ActionSpot.DrawLayer Field
+The layer that a person slotted into this action spot using [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)') is drawn on.  
+By default, this is set to 0, meaning it will be drawn on top of the first layer of this furniture.  
+```csharp
+public int DrawLayer;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 ### Methods
-- [BedSpots(bool)](ActionSpot-BedSpots(bool) 'TinyLife.Objects.ActionSpot.BedSpots(bool)')
-- [GetFreeDirections(TinyLife.Objects.Furniture, TinyLife.Objects.Person)](ActionSpot-GetFreeDirections(Furniture_Person) 'TinyLife.Objects.ActionSpot.GetFreeDirections(TinyLife.Objects.Furniture, TinyLife.Objects.Person)')
-- [GetOccupants(TinyLife.Objects.Furniture, bool)](ActionSpot-GetOccupants(Furniture_bool) 'TinyLife.Objects.ActionSpot.GetOccupants(TinyLife.Objects.Furniture, bool)')
+<a name='TinyLife_Objects_ActionSpot_BedSpots(bool)'></a>
+## ActionSpot.BedSpots(bool) Method
+A helper method that returns an array of [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') instances at the locations that they have to be for a bed.  
+The spots returned also contain spots that a person can sit on if there's not already someone laying in the bed.  
+This method can be used for single and double beds.  
+```csharp
+public static TinyLife.Objects.ActionSpot[] BedSpots(bool single=false);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_BedSpots(bool)_single'></a>
+`single` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the bed in question is a single bed (or a double bed)
+  
+#### Returns
+[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+A set of action spots for the bed
+  
+<a name='TinyLife_Objects_ActionSpot_GetFreeDirections(TinyLife_Objects_Furniture_TinyLife_Objects_Person)'></a>
+## ActionSpot.GetFreeDirections(Furniture, Person) Method
+Returns a set of [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') values that this spot can be accessed from.  
+Valid directions will have an empty space that a [Person](Person 'TinyLife.Objects.Person') can stand in, but not necessarily walk to.  
+The returned value is used by [GetFreeActionSpots(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpots(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpots(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)') and [GetFreeActionSpotInfo(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpotInfo(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)') to find a location adjacent to this action spot that a [Person](Person 'TinyLife.Objects.Person') can walk to.  
+```csharp
+public System.Collections.Generic.IEnumerable<MLEM.Misc.Direction2> GetFreeDirections(TinyLife.Objects.Furniture furniture, TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_GetFreeDirections(TinyLife_Objects_Furniture_TinyLife_Objects_Person)_furniture'></a>
+`furniture` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The furnituret that this action spot belongs to
+  
+<a name='TinyLife_Objects_ActionSpot_GetFreeDirections(TinyLife_Objects_Furniture_TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person trying to use this action spot
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of directions that are considered free, or an empty set if there are none
+  
+<a name='TinyLife_Objects_ActionSpot_GetOccupants(TinyLife_Objects_Furniture_bool)'></a>
+## ActionSpot.GetOccupants(Furniture, bool) Method
+Returns a set of the [Person](Person 'TinyLife.Objects.Person') instances that are currently occupying this action spot.  
+Note that an action spot is also marked as occupied if the person is currently on their way to it.  
+```csharp
+public System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> GetOccupants(TinyLife.Objects.Furniture furniture, bool includeGroup=false);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_GetOccupants(TinyLife_Objects_Furniture_bool)_furniture'></a>
+`furniture` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The furnituret that this action spot belongs to
+  
+<a name='TinyLife_Objects_ActionSpot_GetOccupants(TinyLife_Objects_Furniture_bool)_includeGroup'></a>
+`includeGroup` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether to include other action spots that have at least one of the same [Group](AbstractSpot#TinyLife_Objects_AbstractSpot_Group 'TinyLife.Objects.AbstractSpot.Group')
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of people interacting with this action spot
+  

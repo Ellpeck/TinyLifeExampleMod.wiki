@@ -1,15 +1,71 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions')
+### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## UnderlyingAction Class
-An UnderlyingAction is a class that can instantiate a single [Action](UnderlyingAction-Action 'TinyLife.Actions.UnderlyingAction.Action') that will be executed as part of the action it is used in.  
-Note that, when using this class, [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](UnderlyingAction-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Actions.UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') and [Validate(TinyLife.Objects.Person)](UnderlyingAction-Validate(Person) 'TinyLife.Actions.UnderlyingAction.Validate(TinyLife.Objects.Person)') have to be called in the appropriate places.  
+An UnderlyingAction is a class that can instantiate a single [Action](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Action 'TinyLife.Actions.UnderlyingAction.Action') that will be executed as part of the action it is used in.  
+Note that, when using this class, [Update(GameTime, TimeSpan, GameSpeed)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') and [Validate(Person)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Validate(TinyLife_Objects_Person) 'TinyLife.Actions.UnderlyingAction.Validate(TinyLife.Objects.Person)') have to be called in the appropriate places.  
 ```csharp
 public class UnderlyingAction
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; UnderlyingAction  
 ### Properties
-- [Action](UnderlyingAction-Action 'TinyLife.Actions.UnderlyingAction.Action')
+<a name='TinyLife_Actions_UnderlyingAction_Action'></a>
+## UnderlyingAction.Action Property
+The underlying action.  
+This should be initialized using [Initialize(ActionType, ActionInfo)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo) 'TinyLife.Actions.UnderlyingAction.Initialize(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)').  
+```csharp
+public TinyLife.Actions.Action Action { get; set; }
+```
+#### Property Value
+[Action](Action 'TinyLife.Actions.Action')
+  
 ### Methods
-- [Initialize(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)](UnderlyingAction-Initialize(ActionType_ActionInfo) 'TinyLife.Actions.UnderlyingAction.Initialize(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)')
-- [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](UnderlyingAction-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Actions.UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')
-- [Validate(TinyLife.Objects.Person)](UnderlyingAction-Validate(Person) 'TinyLife.Actions.UnderlyingAction.Validate(TinyLife.Objects.Person)')
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
+## UnderlyingAction.Initialize(ActionType, ActionInfo) Method
+Initializes the underlying action of this action  
+```csharp
+public void Initialize(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+```
+#### Parameters
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type of action to initialize
+  
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The info to pass to the action
+  
+  
+<a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
+## UnderlyingAction.Update(GameTime, TimeSpan, GameSpeed) Method
+Updates the [Action](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Action 'TinyLife.Actions.UnderlyingAction.Action'), if it exists.  
+This action should be called in [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+```csharp
+public void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
+```
+#### Parameters
+<a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The current game time
+  
+<a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_passedInGame'></a>
+`passedInGame` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of time that has passed, in game time
+  
+<a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's current speed setting
+  
+  
+<a name='TinyLife_Actions_UnderlyingAction_Validate(TinyLife_Objects_Person)'></a>
+## UnderlyingAction.Validate(Person) Method
+Validates this action container and its [Action](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Action 'TinyLife.Actions.UnderlyingAction.Action').  
+This method should be called in [Validate(Person)](Action#TinyLife_Actions_Action_Validate(TinyLife_Objects_Person) 'TinyLife.Actions.Action.Validate(TinyLife.Objects.Person)').  
+```csharp
+public void Validate(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Actions_UnderlyingAction_Validate(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+  
+  

@@ -1,0 +1,200 @@
+#### [Tiny Life](Home 'Home')
+### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions').[ActionType](ActionType 'TinyLife.Actions.ActionType')
+## ActionType.TypeSettings Struct
+A struct that contains information about an [ActionType](ActionType 'TinyLife.Actions.ActionType')
+```csharp
+public struct ActionType.TypeSettings :
+MLEM.Misc.IGenericDataHolder
+```
+
+Implements [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder 'MLEM.Misc.IGenericDataHolder')  
+### Constructors
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)'></a>
+## ActionType.TypeSettings.TypeSettings(string, ObjectCategory, Func&lt;ActionType,ActionInfo,Action&gt;) Constructor
+Creates a new type settings instance with the given values  
+```csharp
+public TypeSettings(string name, TinyLife.Objects.ObjectCategory context, System.Func<TinyLife.Actions.ActionType,TinyLife.Actions.ActionInfo,TinyLife.Actions.Action> construct);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The name of this action type
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_context'></a>
+`context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_construct'></a>
+`construct` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+A function that is called in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance.
+  
+  
+### Fields
+<a name='TinyLife_Actions_ActionType_TypeSettings_Ai'></a>
+## ActionType.TypeSettings.Ai Field
+A set of settings for [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') invocation of this action.  
+This value defaults to default.  
+```csharp
+public AiSettings Ai;
+```
+#### Field Value
+[AiSettings](ActionType_AiSettings 'TinyLife.Actions.ActionType.AiSettings')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_CanExecute'></a>
+## ActionType.TypeSettings.CanExecute Field
+A delegate that returns a [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult') based on whether the given situation allows this action to be executed.  
+This value is initialized always return [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid').  
+```csharp
+public CanExecuteDelegate CanExecute;
+```
+#### Field Value
+[CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_Construct'></a>
+## ActionType.TypeSettings.Construct Field
+A function that is called in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance.  
+This should return a new instance of your custom type that extends [Action](Action 'TinyLife.Actions.Action').  
+```csharp
+public Func<ActionType,ActionInfo,Action> Construct;
+```
+#### Field Value
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_Context'></a>
+## ActionType.TypeSettings.Context Field
+A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on  
+```csharp
+public ObjectCategory Context;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_GetDisplayName'></a>
+## ActionType.TypeSettings.GetDisplayName Field
+A function that determines this action's actual display name.  
+The function is given the default display name ([GetDisplayName(ActionInfo)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)')) and an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for the current situation.  
+If this value is null (which it is by default), the default display name will be displayed.  
+```csharp
+public Func<string,ActionInfo,string> GetDisplayName;
+```
+#### Field Value
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_IconName'></a>
+## ActionType.TypeSettings.IconName Field
+The name of the icon that this action type should display in front of its name.  
+To make the icon work, its name needs to be added to the [MLEM.Ui.UiSystem](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem 'MLEM.Ui.UiSystem')'s [MLEM.Formatting.TextFormatter](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.TextFormatter 'MLEM.Formatting.TextFormatter') using [MLEM.Formatting.Codes.ImageCodeExtensions.AddImage(MLEM.Formatting.TextFormatter,System.String,MLEM.Textures.TextureRegion,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.Codes.ImageCodeExtensions.AddImage#MLEM_Formatting_Codes_ImageCodeExtensions_AddImage_MLEM_Formatting_TextFormatter,System_String,MLEM_Textures_TextureRegion,System_Boolean_ 'MLEM.Formatting.Codes.ImageCodeExtensions.AddImage(MLEM.Formatting.TextFormatter,System.String,MLEM.Textures.TextureRegion,System.Boolean)').  
+```csharp
+public string IconName;
+```
+#### Field Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_IsInappropriateElsewhere'></a>
+## ActionType.TypeSettings.IsInappropriateElsewhere Field
+If this value is true, this action will not automatically be invoked by [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') on lots that the person does not own.  
+Additionally, when the player invokes an action with this value set to true, the lot's owner will come up to them and tell them to stop.  
+```csharp
+public bool IsInappropriateElsewhere;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_Name'></a>
+## ActionType.TypeSettings.Name Field
+The name of this action type  
+```csharp
+public string Name;
+```
+#### Field Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_Texture'></a>
+## ActionType.TypeSettings.Texture Field
+The texture region used in the top left action queue display in-game.  
+If this value is null, [GetIconObject()](Action#TinyLife_Actions_Action_GetIconObject() 'TinyLife.Actions.Action.GetIconObject()') is used for the icon instead.  
+```csharp
+public TextureRegion Texture;
+```
+#### Field Value
+[MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_Varieties'></a>
+## ActionType.TypeSettings.Varieties Field
+A set of [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety') instances that represent different versions of this action.  
+If this is set, a menu pops up (like when cooking food) that displays all of the varieties as options to the user.  
+When the [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') invokes an action with a variety, it chooses a variety randomly based on its [PassivePriority](ActionVariety#TinyLife_Actions_ActionVariety_PassivePriority 'TinyLife.Actions.ActionVariety.PassivePriority')
+```csharp
+public ActionVariety[] Varieties;
+```
+#### Field Value
+[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
+### Properties
+<a name='TinyLife_Actions_ActionType_TypeSettings_Categories'></a>
+## ActionType.TypeSettings.Categories Property
+The categories of this action type. The categories are strings at the start of this action type's [Name](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Name 'TinyLife.Actions.ActionType.TypeSettings.Name') delimited with a slash (/) character.  
+This property automatically returns a substring of [Name](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Name 'TinyLife.Actions.ActionType.TypeSettings.Name'), converted to an array.  
+```csharp
+public string[] Categories { get; }
+```
+#### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_NameWithoutCategory'></a>
+## ActionType.TypeSettings.NameWithoutCategory Property
+The [Name](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Name 'TinyLife.Actions.ActionType.TypeSettings.Name') of this action type, but without a possible category prefix.  
+This property automatically returns a substring of [Name](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Name 'TinyLife.Actions.ActionType.TypeSettings.Name').  
+```csharp
+public string NameWithoutCategory { get; }
+```
+#### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+### Methods
+<a name='TinyLife_Actions_ActionType_TypeSettings_GetData_T_(string)'></a>
+## ActionType.TypeSettings.GetData&lt;T&gt;(string) Method
+Returns a piece of generic data of the given type on this object.  
+```csharp
+public T GetData<T>(string key);
+```
+#### Type parameters
+<a name='TinyLife_Actions_ActionType_TypeSettings_GetData_T_(string)_T'></a>
+`T`  
+The type of the data stored
+  
+#### Parameters
+<a name='TinyLife_Actions_ActionType_TypeSettings_GetData_T_(string)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The key that the data is stored by
+  
+#### Returns
+[T](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_GetData_T_(string)_T 'TinyLife.Actions.ActionType.TypeSettings.GetData&lt;T&gt;(string).T')  
+The data, or default if it doesn't exist
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_GetDataKeys()'></a>
+## ActionType.TypeSettings.GetDataKeys() Method
+Returns all of the generic data that this object stores.  
+```csharp
+public System.Collections.Generic.IReadOnlyCollection<string> GetDataKeys();
+```
+#### Returns
+[System.Collections.Generic.IReadOnlyCollection&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')  
+The generic data on this object
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_SetData(string_object)'></a>
+## ActionType.TypeSettings.SetData(string, object) Method
+Store a piece of generic data on this object.  
+```csharp
+public void SetData(string key, object data);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_TypeSettings_SetData(string_object)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The key to store the data by
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_SetData(string_object)_data'></a>
+`data` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+The data to store in the object
+  
+  

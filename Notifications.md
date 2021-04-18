@@ -1,12 +1,45 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Uis](TinyLife-Uis 'TinyLife.Uis')
+### [TinyLife.Uis](TinyLife_Uis 'TinyLife.Uis')
 ## Notifications Class
 This class holds information about the current and past notifications that are displayed in the top center of the screen.  
-To create custom notifications, use [Add(TinyLife.Objects.MapObject, string)](Notifications-Add(MapObject_string) 'TinyLife.Uis.Notifications.Add(TinyLife.Objects.MapObject, string)') or [Add(MLEM.Textures.TextureRegion, string)](Notifications-Add(TextureRegion_string) 'TinyLife.Uis.Notifications.Add(MLEM.Textures.TextureRegion, string)').  
+To create custom notifications, use [Add(MapObject, string)](Notifications#TinyLife_Uis_Notifications_Add(TinyLife_Objects_MapObject_string) 'TinyLife.Uis.Notifications.Add(TinyLife.Objects.MapObject, string)') or [Add(TextureRegion, string)](Notifications#TinyLife_Uis_Notifications_Add(MLEM_Textures_TextureRegion_string) 'TinyLife.Uis.Notifications.Add(MLEM.Textures.TextureRegion, string)').  
 ```csharp
 public static class Notifications
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Notifications  
 ### Methods
-- [Add(MLEM.Textures.TextureRegion, string)](Notifications-Add(TextureRegion_string) 'TinyLife.Uis.Notifications.Add(MLEM.Textures.TextureRegion, string)')
-- [Add(TinyLife.Objects.MapObject, string)](Notifications-Add(MapObject_string) 'TinyLife.Uis.Notifications.Add(TinyLife.Objects.MapObject, string)')
+<a name='TinyLife_Uis_Notifications_Add(MLEM_Textures_TextureRegion_string)'></a>
+## Notifications.Add(TextureRegion, string) Method
+Adds a new notification related to nothing.  
+The passed icon is displayed instead of an object.  
+```csharp
+public static void Add(MLEM.Textures.TextureRegion icon, string content);
+```
+#### Parameters
+<a name='TinyLife_Uis_Notifications_Add(MLEM_Textures_TextureRegion_string)_icon'></a>
+`icon` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
+The icon that should be displayed in the notification
+  
+<a name='TinyLife_Uis_Notifications_Add(MLEM_Textures_TextureRegion_string)_content'></a>
+`content` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The content of the notification. Should be localized using [Localization](Localization 'TinyLife.Localization')
+  
+  
+<a name='TinyLife_Uis_Notifications_Add(TinyLife_Objects_MapObject_string)'></a>
+## Notifications.Add(MapObject, string) Method
+Adds a new notification related to the given map object.  
+The passed object is also the one that will be displayed in the notification.  
+```csharp
+public static void Add(TinyLife.Objects.MapObject obj, string content);
+```
+#### Parameters
+<a name='TinyLife_Uis_Notifications_Add(TinyLife_Objects_MapObject_string)_obj'></a>
+`obj` [MapObject](MapObject 'TinyLife.Objects.MapObject')  
+The map object that this notification relates to
+  
+<a name='TinyLife_Uis_Notifications_Add(TinyLife_Objects_MapObject_string)_content'></a>
+`content` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The content of the notification. Should be localized using [Localization](Localization 'TinyLife.Localization')
+  
+  

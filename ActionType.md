@@ -1,29 +1,323 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions')
+### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## ActionType Class
-Action types are blueprints for [Action](Action 'TinyLife.Actions.Action') instances which can be registered using [Register(TinyLife.Actions.ActionType.TypeSettings)](ActionType-Register(TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)').  
-An action type contains information about its action and can create an instance using [Construct](ActionType-TypeSettings-Construct 'TinyLife.Actions.ActionType.TypeSettings.Construct').  
+Action types are blueprints for [Action](Action 'TinyLife.Actions.Action') instances which can be registered using [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)').  
+An action type contains information about its action and can create an instance using [Construct](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Construct 'TinyLife.Actions.ActionType.TypeSettings.Construct').  
 ```csharp
 public class ActionType
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; ActionType  
 ### Fields
-- [Types](ActionType-Types 'TinyLife.Actions.ActionType.Types')
+<a name='TinyLife_Actions_ActionType_Types'></a>
+## ActionType.Types Field
+A list of all available action types.  
+To register your own action types, use the [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)') method.  
+```csharp
+public static readonly IDictionary<ObjectCategory,List<ActionType>> Types;
+```
+#### Field Value
+[System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
+  
 ### Properties
-- [Settings](ActionType-Settings 'TinyLife.Actions.ActionType.Settings')
+<a name='TinyLife_Actions_ActionType_Settings'></a>
+## ActionType.Settings Property
+The [TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings') for this action type, which actually contain this type's properties.  
+```csharp
+public TinyLife.Actions.ActionType.TypeSettings Settings { get; }
+```
+#### Property Value
+[TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')
+  
 ### Methods
-- [CanExecuteAll(TinyLife.Actions.ActionInfo, bool, TinyLife.Actions.ActionType.CanExecuteDelegate[])](ActionType-CanExecuteAll(ActionInfo_bool_CanExecuteDelegate--) 'TinyLife.Actions.ActionType.CanExecuteAll(TinyLife.Actions.ActionInfo, bool, TinyLife.Actions.ActionType.CanExecuteDelegate[])')
-- [CanPlaceHeldItem(TinyLife.Actions.ActionInfo, bool)](ActionType-CanPlaceHeldItem(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanPlaceHeldItem(TinyLife.Actions.ActionInfo, bool)')
-- [CanWorkAtComputer(TinyLife.Actions.ActionInfo, bool)](ActionType-CanWorkAtComputer(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanWorkAtComputer(TinyLife.Actions.ActionInfo, bool)')
-- [Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)](ActionType-Construct(ActionInfo_Nullable-ActionVariety-) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)')
-- [GetDisplayName(TinyLife.Actions.ActionInfo)](ActionType-GetDisplayName(ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)')
-- [GetMatchingActions(TinyLife.Objects.ObjectCategory)](ActionType-GetMatchingActions(ObjectCategory) 'TinyLife.Actions.ActionType.GetMatchingActions(TinyLife.Objects.ObjectCategory)')
-- [HasChair(TinyLife.Actions.ActionInfo, bool)](ActionType-HasChair(ActionInfo_bool) 'TinyLife.Actions.ActionType.HasChair(TinyLife.Actions.ActionInfo, bool)')
-- [IsComfortable(TinyLife.Actions.ActionInfo, bool)](ActionType-IsComfortable(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsComfortable(TinyLife.Actions.ActionInfo, bool)')
-- [IsDislikedOrMean(TinyLife.Actions.ActionInfo, bool)](ActionType-IsDislikedOrMean(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsDislikedOrMean(TinyLife.Actions.ActionInfo, bool)')
-- [IsEmptyHanded(TinyLife.Actions.ActionInfo, bool)](ActionType-IsEmptyHanded(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsEmptyHanded(TinyLife.Actions.ActionInfo, bool)')
-- [IsFunctional(TinyLife.Actions.ActionInfo, bool)](ActionType-IsFunctional(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsFunctional(TinyLife.Actions.ActionInfo, bool)')
-- [IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;)](ActionType-IsHoldingOrPlaceableOn(ActionInfo_ObjectCategory_Predicate-Furniture-) 'TinyLife.Actions.ActionType.IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;)')
-- [IsNotEmbarrassed(TinyLife.Actions.ActionInfo, bool)](ActionType-IsNotEmbarrassed(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsNotEmbarrassed(TinyLife.Actions.ActionInfo, bool)')
-- [IsReadyForRomance(TinyLife.Actions.ActionInfo, bool)](ActionType-IsReadyForRomance(ActionInfo_bool) 'TinyLife.Actions.ActionType.IsReadyForRomance(TinyLife.Actions.ActionInfo, bool)')
-- [Register(TinyLife.Actions.ActionType.TypeSettings)](ActionType-Register(TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)')
+<a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)'></a>
+## ActionType.CanExecuteAll(ActionInfo, bool, CanExecuteDelegate[]) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if all of the passed [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') checks pass.  
+If one of the passed checks does not pass, its result is returned. If all of them pass, [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') is returned.  
+This method is designed to be used with the other helper methods in this class, for example:  
+```csharp
+  
+CanExecuteAll(info, automatic, HasChair, IsFunctional, IsEmptyHanded)  
+```
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult CanExecuteAll(TinyLife.Actions.ActionInfo info, bool automatic, params TinyLife.Actions.ActionType.CanExecuteDelegate[] conditions);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic
+  
+<a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)_conditions'></a>
+`conditions` [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The conditions that should be checked
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if all of the conditions are valid, else the first invalid result
+  
+<a name='TinyLife_Actions_ActionType_CanPlaceHeldItem(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanPlaceHeldItem(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether or not the item that is currently held by the given person can be placed in an object spot on the given object.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult CanPlaceHeldItem(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanPlaceHeldItem(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanPlaceHeldItem(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not this action is started automatically. This property is unused, but present for ease of use with [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute')
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the object has a free object spot, otherwise [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden')
+  
+<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanWorkAtComputer(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action object (which is expected to be a computer) meets all of the criteria for working at it  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult CanWorkAtComputer(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the computer can be worked at, several possible results like [NoChair](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_NoChair 'TinyLife.Actions.ActionType.CanExecuteResult.NoChair') and [HoldingItem](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_HoldingItem 'TinyLife.Actions.ActionType.CanExecuteResult.HoldingItem') otherwise
+  
+<a name='TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_)'></a>
+## ActionType.Construct(ActionInfo, Nullable&lt;ActionVariety&gt;) Method
+Creates a new [Action](Action 'TinyLife.Actions.Action') instance of this [ActionType](ActionType 'TinyLife.Actions.ActionType').  
+```csharp
+public TinyLife.Actions.Action Construct(TinyLife.Actions.ActionInfo info, System.Nullable<TinyLife.Actions.ActionVariety> variety=null);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The info that this action should be constructed with
+  
+<a name='TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_)_variety'></a>
+`variety` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The variety, or null if this action has no varieties
+  
+#### Returns
+[Action](Action 'TinyLife.Actions.Action')  
+A new action instance with the given information
+  
+<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo)'></a>
+## ActionType.GetDisplayName(ActionInfo) Method
+Returns a localized string that explains this action type in short.  
+Note that, for instantiated actions, [GetDisplayName()](Action#TinyLife_Actions_Action_GetDisplayName() 'TinyLife.Actions.Action.GetDisplayName()') should be used.  
+```csharp
+public string GetDisplayName(TinyLife.Actions.ActionInfo info);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+  
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+This action type's display name
+  
+<a name='TinyLife_Actions_ActionType_GetMatchingActions(TinyLife_Objects_ObjectCategory)'></a>
+## ActionType.GetMatchingActions(ObjectCategory) Method
+Returns a set of actions that match any the given [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag values.  
+No check occurs that determines whether or not the action is valid in any given circumstance, other than the category.  
+```csharp
+public static System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionType> GetMatchingActions(TinyLife.Objects.ObjectCategory contextFlags);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_GetMatchingActions(TinyLife_Objects_ObjectCategory)_contextFlags'></a>
+`contextFlags` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The categories that should be checked, can be a combined flag
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of action types that match the given flag
+  
+<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.HasChair(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the given object is sat on a table or desk that has a chair.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult HasChair(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not this action is started automatically. This property is unused, but present for ease of use with [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute')
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if there is a chair, [NoChair](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_NoChair 'TinyLife.Actions.ActionType.CanExecuteResult.NoChair') if there is no valid chair
+  
+<a name='TinyLife_Actions_ActionType_IsComfortable(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsComfortable(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the person is comfortable enough to execute an action.  
+A comfortable person is one that doesn't have the [TinyLife.Emotions.EmotionType.Uncomfortable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Uncomfortable 'TinyLife.Emotions.EmotionType.Uncomfortable') or [TinyLife.Emotions.EmotionType.Sad](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Sad 'TinyLife.Emotions.EmotionType.Sad') emotions.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsComfortable(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsComfortable(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsComfortable(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the person is comfortable, [TooUncomfortable](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_TooUncomfortable 'TinyLife.Actions.ActionType.CanExecuteResult.TooUncomfortable') otherwise
+  
+<a name='TinyLife_Actions_ActionType_IsDislikedOrMean(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsDislikedOrMean(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action is executed manually, the given [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s person has the [TinyLife.PersonalityType.Mean](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.PersonalityType.Mean 'TinyLife.PersonalityType.Mean') personality type, or if the interaction partner has the [Disliked](RelationshipType#TinyLife_RelationshipType_Disliked 'TinyLife.RelationshipType.Disliked') relationship type (or lower).  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsDislikedOrMean(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsDislikedOrMean(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsDislikedOrMean(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if any of the conditions are met, otherwise [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden')
+  
+<a name='TinyLife_Actions_ActionType_IsEmptyHanded(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsEmptyHanded(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the person is not holding an item.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsEmptyHanded(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsEmptyHanded(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsEmptyHanded(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the person's hands are empty, [HoldingItem](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_HoldingItem 'TinyLife.Actions.ActionType.CanExecuteResult.HoldingItem') otherwise
+  
+<a name='TinyLife_Actions_ActionType_IsFunctional(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsFunctional(ActionInfo, bool) Method
+A helper method inteded to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action object is broken or if utilities are disabled ([AreUtilitiesDisabled(Nullable&lt;TimeSpan&gt;)](Household#TinyLife_World_Household_AreUtilitiesDisabled(System_Nullable_System_TimeSpan_) 'TinyLife.World.Household.AreUtilitiesDisabled(System.Nullable&lt;System.TimeSpan&gt;)')) for the lot that the object is on  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsFunctional(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsFunctional(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsFunctional(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[ObjectBroken](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_ObjectBroken 'TinyLife.Actions.ActionType.CanExecuteResult.ObjectBroken') if the object is broken, [UtilitiesDisabled](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_UtilitiesDisabled 'TinyLife.Actions.ActionType.CanExecuteResult.UtilitiesDisabled') if utilities are disabled, or otherwise [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid')
+  
+<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)'></a>
+## ActionType.IsHoldingOrPlaceableOn(ActionInfo, ObjectCategory, Predicate&lt;Furniture&gt;) Method
+A helper method to check whether or not the person in the given [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') is an item that matches the predicate ([isAllowed](ActionType#TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed 'TinyLife.Actions.ActionType.IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;).isAllowed')) and the [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()') is of the required type ([goalParent](ActionType#TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent 'TinyLife.Actions.ActionType.IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;).goalParent')) or if the action object itself matches the predicate.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo info, TinyLife.Objects.ObjectCategory goalParent, System.Predicate<TinyLife.Objects.Furniture> isAllowed);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent'></a>
+`goalParent` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The object that the required item should be a child of
+  
+<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed'></a>
+`isAllowed` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+A predicate that checks if the given item is the one searched for
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+A result that represents the validity of the action
+  
+<a name='TinyLife_Actions_ActionType_IsNotEmbarrassed(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsNotEmbarrassed(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the person is [TinyLife.Emotions.EmotionType.Embarrassed](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Embarrassed 'TinyLife.Emotions.EmotionType.Embarrassed') or not  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsNotEmbarrassed(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsNotEmbarrassed(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsNotEmbarrassed(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the person is not embarrassed, [TooEmbarrassed](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_TooEmbarrassed 'TinyLife.Actions.ActionType.CanExecuteResult.TooEmbarrassed') otherwise
+  
+<a name='TinyLife_Actions_ActionType_IsReadyForRomance(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsReadyForRomance(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person') and their interaction partner are [Unrelated](GenealogyType#TinyLife_GenealogyType_Unrelated 'TinyLife.GenealogyType.Unrelated') and whether the action is executed manually or their [RomanceLevel](Relationship#TinyLife_Relationship_RomanceLevel 'TinyLife.Relationship.RomanceLevel') is higher than 0.  
+This method will also return [TooSad](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_TooSad 'TinyLife.Actions.ActionType.CanExecuteResult.TooSad') if the person is currently feeling [TinyLife.Emotions.EmotionType.Sad](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Sad 'TinyLife.Emotions.EmotionType.Sad').  
+This method should be used for [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') actions that are romantic in nature.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsReadyForRomance(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsReadyForRomance(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsReadyForRomance(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if any of the conditions are met, otherwise [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden')
+  
+<a name='TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings)'></a>
+## ActionType.Register(TypeSettings) Method
+Registers a new action type with the given [TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')
+```csharp
+public static TinyLife.Actions.ActionType Register(TinyLife.Actions.ActionType.TypeSettings settings);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings)_settings'></a>
+`settings` [TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')  
+The settings that the action type should have
+  
+#### Returns
+[ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The resulting action type instance
+  

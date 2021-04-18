@@ -1,59 +1,610 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Actions](TinyLife-Actions 'TinyLife.Actions')
+### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## Action Class
 An action is something that a [Person](Person 'TinyLife.Objects.Person') does.  
 An action is always derived from an underlying [ActionType](ActionType 'TinyLife.Actions.ActionType') that contains various action settings.  
-Actions can be queued up for a person ([ActionQueue](Person-ActionQueue 'TinyLife.Objects.Person.ActionQueue')) or currently active ([CurrentActions](Person-CurrentActions 'TinyLife.Objects.Person.CurrentActions')).  
+Actions can be queued up for a person ([ActionQueue](Person#TinyLife_Objects_Person_ActionQueue 'TinyLife.Objects.Person.ActionQueue')) or currently active ([CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions')).  
 To create a more complex action, it is best to extend [MultiAction](MultiAction 'TinyLife.Actions.MultiAction').  
 ```csharp
 public abstract class Action : MLEM.Misc.GenericDataHolder
 ```
+
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; Action  
 
 Derived  
-&#8627; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction')  
-&#8627; [PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')  
-&#8627; [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')  
+&#8627; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction')
+&#8627; [PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')
+&#8627; [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')
 &#8627; [TellPeopleToLeaveRoomAction](TellPeopleToLeaveRoomAction 'TinyLife.Actions.TellPeopleToLeaveRoomAction')  
 ### Constructors
-- [Action(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)](Action-Action(ActionType_ActionInfo) 'TinyLife.Actions.Action.Action(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)')
+<a name='TinyLife_Actions_Action_Action(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
+## Action.Action(ActionType, ActionInfo) Constructor
+Creates a new action from the given [ActionType](ActionType 'TinyLife.Actions.ActionType')
+```csharp
+public Action(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_Action(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type to create this action from
+  
+<a name='TinyLife_Actions_Action_Action(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The information for this action
+  
+  
 ### Fields
-- [ForceFail](Action-ForceFail 'TinyLife.Actions.Action.ForceFail')
-- [Info](Action-Info 'TinyLife.Actions.Action.Info')
-- [Random](Action-Random 'TinyLife.Actions.Action.Random')
-- [Type](Action-Type 'TinyLife.Actions.Action.Type')
+<a name='TinyLife_Actions_Action_ForceFail'></a>
+## Action.ForceFail Field
+This value can be set to true to force [IsCompleted()](Action#TinyLife_Actions_Action_IsCompleted() 'TinyLife.Actions.Action.IsCompleted()') to return [Failed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Failed 'TinyLife.Actions.Action.CompletionType.Failed').  
+This is useful if there is an erroring calculation in your [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') code etc.  
+```csharp
+protected bool ForceFail;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_Action_Info'></a>
+## Action.Info Field
+The [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for this action that contains the clicked (or otherwise targeted) objects and more  
+```csharp
+public readonly ActionInfo Info;
+```
+#### Field Value
+[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')
+  
+<a name='TinyLife_Actions_Action_Random'></a>
+## Action.Random Field
+A [Random](Action#TinyLife_Actions_Action_Random 'TinyLife.Actions.Action.Random') instance that can be used by actions.  
+This value has the default seed.  
+```csharp
+protected static readonly Random Random;
+```
+#### Field Value
+[System.Random](https://docs.microsoft.com/en-us/dotnet/api/System.Random 'System.Random')
+  
+<a name='TinyLife_Actions_Action_Type'></a>
+## Action.Type Field
+The [ActionType](ActionType 'TinyLife.Actions.ActionType') that this action instance derives from  
+```csharp
+public readonly ActionType Type;
+```
+#### Field Value
+[ActionType](ActionType 'TinyLife.Actions.ActionType')
+  
 ### Properties
-- [ElapsedTime](Action-ElapsedTime 'TinyLife.Actions.Action.ElapsedTime')
-- [IsCurrent](Action-IsCurrent 'TinyLife.Actions.Action.IsCurrent')
-- [IsUnderlying](Action-IsUnderlying 'TinyLife.Actions.Action.IsUnderlying')
-- [Map](Action-Map 'TinyLife.Actions.Action.Map')
-- [Person](Action-Person 'TinyLife.Actions.Action.Person')
-- [StartedAutomatically](Action-StartedAutomatically 'TinyLife.Actions.Action.StartedAutomatically')
-- [Variety](Action-Variety 'TinyLife.Actions.Action.Variety')
+<a name='TinyLife_Actions_Action_ElapsedTime'></a>
+## Action.ElapsedTime Property
+The amount of in-game time that has elapsed since this action has started  
+```csharp
+public System.TimeSpan ElapsedTime { get; set; }
+```
+#### Property Value
+[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
+  
+<a name='TinyLife_Actions_Action_IsCurrent'></a>
+## Action.IsCurrent Property
+Returns true if this action instance is currently active.  
+This is a shorthand for a [CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions') containment check.  
+```csharp
+public bool IsCurrent { get; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_Action_IsUnderlying'></a>
+## Action.IsUnderlying Property
+Stores whether this action is an underlying action of either a [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') or a [UnderlyingAction](UnderlyingAction 'TinyLife.Actions.UnderlyingAction')
+```csharp
+public bool IsUnderlying { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_Action_Map'></a>
+## Action.Map Property
+The [Map](Action#TinyLife_Actions_Action_Map 'TinyLife.Actions.Action.Map') that this action occurs on  
+```csharp
+public TinyLife.World.Map Map { get; }
+```
+#### Property Value
+[Map](Map 'TinyLife.World.Map')
+  
+<a name='TinyLife_Actions_Action_Person'></a>
+## Action.Person Property
+The [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') that this action is being executed by  
+```csharp
+public TinyLife.Objects.Person Person { get; }
+```
+#### Property Value
+[Person](Person 'TinyLife.Objects.Person')
+  
+<a name='TinyLife_Actions_Action_StartedAutomatically'></a>
+## Action.StartedAutomatically Property
+If this value is true, this action was started using [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') or through another action rather than by the player  
+```csharp
+public bool StartedAutomatically { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_Action_Variety'></a>
+## Action.Variety Property
+The [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety') that this action was initialized with.  
+If this is null, then the underlying [ActionType](ActionType 'TinyLife.Actions.ActionType') has no varieties.  
+```csharp
+public System.Nullable<TinyLife.Actions.ActionVariety> Variety { get; set; }
+```
+#### Property Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
 ### Methods
-- [CanCancel(TinyLife.Actions.Action)](Action-CanCancel(Action) 'TinyLife.Actions.Action.CanCancel(TinyLife.Actions.Action)')
-- [CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType)](Action-CanEnqueueConversation(Person_ActionType) 'TinyLife.Actions.Action.CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType)')
-- [CanMultitask(TinyLife.Actions.Action)](Action-CanMultitask(Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action)')
-- [CanMultitask(TinyLife.Actions.Action, TinyLife.Actions.Action)](Action-CanMultitask(Action_Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action, TinyLife.Actions.Action)')
-- [CausesExtremelyFastSpeed()](Action-CausesExtremelyFastSpeed() 'TinyLife.Actions.Action.CausesExtremelyFastSpeed()')
-- [CompleteIfNeedFull(TinyLife.NeedType, TinyLife.Actions.Action.CompletionType)](Action-CompleteIfNeedFull(NeedType_CompletionType) 'TinyLife.Actions.Action.CompleteIfNeedFull(TinyLife.NeedType, TinyLife.Actions.Action.CompletionType)')
-- [CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float)](Action-CompleteInTime(TimeSpan_SkillType_float) 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float)')
-- [FindAllFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, bool, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int, bool)](Action-FindAllFreeFurniture(Person_ObjectCategory_FurnitureType_bool_Nullable-Vector2-_int_bool) 'TinyLife.Actions.Action.FindAllFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, bool, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int, bool)')
-- [FindAllFreePeople(TinyLife.Actions.ActionType, TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int)](Action-FindAllFreePeople(ActionType_Person_Nullable-Vector2-_int) 'TinyLife.Actions.Action.FindAllFreePeople(TinyLife.Actions.ActionType, TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int)')
-- [FindFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, bool)](Action-FindFreeFurniture(Person_ObjectCategory_FurnitureType_Nullable-Vector2-_bool) 'TinyLife.Actions.Action.FindFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, bool)')
-- [GetChair(TinyLife.Objects.Furniture)](Action-GetChair(Furniture) 'TinyLife.Actions.Action.GetChair(TinyLife.Objects.Furniture)')
-- [GetDisplayName()](Action-GetDisplayName() 'TinyLife.Actions.Action.GetDisplayName()')
-- [GetIconObject()](Action-GetIconObject() 'TinyLife.Actions.Action.GetIconObject()')
-- [GetInProgressTime()](Action-GetInProgressTime() 'TinyLife.Actions.Action.GetInProgressTime()')
-- [GetNextAction(TinyLife.Actions.Action.CompletionType)](Action-GetNextAction(CompletionType) 'TinyLife.Actions.Action.GetNextAction(TinyLife.Actions.Action.CompletionType)')
-- [GetPlaceDirection(TinyLife.Objects.FurnitureType)](Action-GetPlaceDirection(FurnitureType) 'TinyLife.Actions.Action.GetPlaceDirection(TinyLife.Objects.FurnitureType)')
-- [GetTableSpot(TinyLife.Objects.Furniture)](Action-GetTableSpot(Furniture) 'TinyLife.Actions.Action.GetTableSpot(TinyLife.Objects.Furniture)')
-- [Initialize()](Action-Initialize() 'TinyLife.Actions.Action.Initialize()')
-- [IsCompleted()](Action-IsCompleted() 'TinyLife.Actions.Action.IsCompleted()')
-- [IsFullyInProgress()](Action-IsFullyInProgress() 'TinyLife.Actions.Action.IsFullyInProgress()')
-- [OnCompleted(TinyLife.Actions.Action.CompletionType)](Action-OnCompleted(CompletionType) 'TinyLife.Actions.Action.OnCompleted(TinyLife.Actions.Action.CompletionType)')
-- [PutDownOrGoTo(TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType[])](Action-PutDownOrGoTo(ObjectCategory_FurnitureType--) 'TinyLife.Actions.Action.PutDownOrGoTo(TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType[])')
-- [Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed)](Action-Sit(Furniture_GameSpeed) 'TinyLife.Actions.Action.Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed)')
-- [TryForceFail(TinyLife.Actions.ActionType.CanExecuteResult)](Action-TryForceFail(CanExecuteResult) 'TinyLife.Actions.Action.TryForceFail(TinyLife.Actions.ActionType.CanExecuteResult)')
-- [Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)](Action-Update(GameTime_TimeSpan_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')
-- [Validate(TinyLife.Objects.Person)](Action-Validate(Person) 'TinyLife.Actions.Action.Validate(TinyLife.Objects.Person)')
+<a name='TinyLife_Actions_Action_CanCancel(TinyLife_Actions_Action)'></a>
+## Action.CanCancel(Action) Method
+Returns whether or not this action can be canceled by the given outside source.  
+Note that the outside source can be null, and if it is, it means that the player canceled the action manually.  
+By default, actions can only be canceled if the [cancelSource](Action#TinyLife_Actions_Action_CanCancel(TinyLife_Actions_Action)_cancelSource 'TinyLife.Actions.Action.CanCancel(TinyLife.Actions.Action).cancelSource') is null.  
+```csharp
+public virtual bool CanCancel(TinyLife.Actions.Action cancelSource);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CanCancel(TinyLife_Actions_Action)_cancelSource'></a>
+`cancelSource` [Action](Action 'TinyLife.Actions.Action')  
+The source of the cancelation, or null if the player canceled it
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if the action can be canceled
+  
+<a name='TinyLife_Actions_Action_CanEnqueueConversation(TinyLife_Objects_Person_TinyLife_Actions_ActionType)'></a>
+## Action.CanEnqueueConversation(Person, ActionType) Method
+Returns true if the given [person](Action#TinyLife_Actions_Action_CanEnqueueConversation(TinyLife_Objects_Person_TinyLife_Actions_ActionType)_person 'TinyLife.Actions.Action.CanEnqueueConversation(TinyLife.Objects.Person, TinyLife.Actions.ActionType).person') can (automatically) enqueue a social action with the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') that is executing this action.  
+Note that enqueueing a social action manually is still possible even if this method returns false.  
+By default, only [TinyLife.Actions.SleepAction](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.SleepAction 'TinyLife.Actions.SleepAction') returns false on this method.  
+```csharp
+protected virtual bool CanEnqueueConversation(TinyLife.Objects.Person person, TinyLife.Actions.ActionType type);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CanEnqueueConversation(TinyLife_Objects_Person_TinyLife_Actions_ActionType)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that wants to converse with us
+  
+<a name='TinyLife_Actions_Action_CanEnqueueConversation(TinyLife_Objects_Person_TinyLife_Actions_ActionType)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type of action that should be enqueued
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not enqueueing a social action is possible
+  
+<a name='TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action)'></a>
+## Action.CanMultitask(Action, Action) Method
+A utility method that can be used whether the two [Action](Action 'TinyLife.Actions.Action') instances can currently be invoked together.  
+Internally, this checks if both actions return true on [CanMultitask(Action)](Action#TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action)').  
+```csharp
+public static bool CanMultitask(TinyLife.Actions.Action a1, TinyLife.Actions.Action a2);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action)_a1'></a>
+`a1` [Action](Action 'TinyLife.Actions.Action')  
+The first action
+  
+<a name='TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action)_a2'></a>
+`a2` [Action](Action 'TinyLife.Actions.Action')  
+The second action
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the two actions can be multi-tasked
+  
+<a name='TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action)'></a>
+## Action.CanMultitask(Action) Method
+Return true on this method if this action can be multi-tasked along with the passed [Action](Action 'TinyLife.Actions.Action').  
+To actually check this property, [CanMultitask(Action, Action)](Action#TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action, TinyLife.Actions.Action)') should be used as it compares both objects.  
+A multi-tasking is an action that [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent') along with another action.  
+By default, multi-tasking is disallowed for any action.  
+```csharp
+public virtual bool CanMultitask(TinyLife.Actions.Action other);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action)_other'></a>
+`other` [Action](Action 'TinyLife.Actions.Action')  
+The action to multi-task with
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action can be multi-tasked
+  
+<a name='TinyLife_Actions_Action_CausesExtremelyFastSpeed()'></a>
+## Action.CausesExtremelyFastSpeed() Method
+Returns true if this action, while it [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent'), should cause the [ExtremelyFast](GameSpeed#TinyLife_GameSpeed_ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed to be available.  
+By default, this method returns false.  
+```csharp
+public virtual bool CausesExtremelyFastSpeed();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the extremely fast speed should be available
+  
+<a name='TinyLife_Actions_Action_CompleteIfNeedFull(TinyLife_NeedType_TinyLife_Actions_Action_CompletionType)'></a>
+## Action.CompleteIfNeedFull(NeedType, CompletionType) Method
+A helper method that returns [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the given [Need](Need 'TinyLife.Need')'s value is at [Max](Need#TinyLife_Need_Max 'TinyLife.Need.Max').  
+```csharp
+protected TinyLife.Actions.Action.CompletionType CompleteIfNeedFull(TinyLife.NeedType type, TinyLife.Actions.Action.CompletionType els=TinyLife.Actions.Action.CompletionType.Active);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CompleteIfNeedFull(TinyLife_NeedType_TinyLife_Actions_Action_CompletionType)_type'></a>
+`type` [NeedType](NeedType 'TinyLife.NeedType')  
+The need that should be completed
+  
+<a name='TinyLife_Actions_Action_CompleteIfNeedFull(TinyLife_NeedType_TinyLife_Actions_Action_CompletionType)_els'></a>
+`els` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The action type that is returned if the need is not completed. [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') by default.
+  
+#### Returns
+[CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The appropriate completion type
+  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)'></a>
+## Action.CompleteInTime(TimeSpan, SkillType, float) Method
+A helper method that returns [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the given [time](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_time 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float).time') has passed.  
+This method makes use of [GetEfficiencyModifier(SkillType, float)](Person#TinyLife_Objects_Person_GetEfficiencyModifier(TinyLife_Skills_SkillType_float) 'TinyLife.Objects.Person.GetEfficiencyModifier(TinyLife.Skills.SkillType, float)') to return true faster or slower based on the person's current mood and skill levels.  
+```csharp
+protected TinyLife.Actions.Action.CompletionType CompleteInTime(System.TimeSpan time, TinyLife.Skills.SkillType skill=null, float levelModifier=0.1f);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_time'></a>
+`time` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The (total!) amount of time after which this action should be completed
+  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_skill'></a>
+`skill` [SkillType](SkillType 'TinyLife.Skills.SkillType')  
+A skill that optionally influences the completion time
+  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_levelModifier'></a>
+`levelModifier` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The amount that each [skill](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_skill 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float).skill') level should influence the returned time by. Defaults to 0.1.
+  
+#### Returns
+[CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)'></a>
+## Action.FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, int, bool) Method
+A helper method to find a set of all [Furniture](Furniture 'TinyLife.Objects.Furniture') instances that are currently valid for interaction with the passed [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')
+```csharp
+public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Furniture> FindAllFreeFurniture(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory categories, TinyLife.Objects.FurnitureType objectSpotType=null, bool needsFreeActionSpot=true, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, int radius=32, bool allowBroken=false);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that wants to start the aciton
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_categories'></a>
+`categories` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The categories that the furniture should have
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_objectSpotType'></a>
+`objectSpotType` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The type of item that an object spot should be available for, or null if this is not required
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_needsFreeActionSpot'></a>
+`needsFreeActionSpot` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not the furniture returned needs a non-occupied [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_position'></a>
+`position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The position that we should find people around, or null to use the passed person's position
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_radius'></a>
+`radius` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The radius that should be searched for people in, or 32 by default
+  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)_allowBroken'></a>
+`allowBroken` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether furniture that is [Broken](BreakableFurniture#TinyLife_Objects_BreakableFurniture_Broken 'TinyLife.Objects.BreakableFurniture.Broken') can be returned
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of valid furniture
+  
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__int)'></a>
+## Action.FindAllFreePeople(ActionType, Person, Nullable&lt;Vector2&gt;, int) Method
+A helper method to find a set of all [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') instances that are currently valid for interaction with the passed [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')
+```csharp
+public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> FindAllFreePeople(TinyLife.Actions.ActionType type, TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, int radius=32);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__int)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type of action we want to start
+  
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__int)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that wants to start the aciton
+  
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__int)_position'></a>
+`position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The position that we should find people around, or null to use the passed person's position
+  
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__int)_radius'></a>
+`radius` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The radius that should be searched for people in, or 32 by default
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of valid interaction partners
+  
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)'></a>
+## Action.FindFreeFurniture(Person, ObjectCategory, FurnitureType, Nullable&lt;Vector2&gt;, bool) Method
+A helper method to find the best [Furniture](Furniture 'TinyLife.Objects.Furniture') instance to interact with based on the given data.  
+Note that this method always returns a [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') related to the first result from [FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, int, bool)](Action#TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool) 'TinyLife.Actions.Action.FindAllFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, bool, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, int, bool)').  
+```csharp
+public static TinyLife.Actions.ActionInfo FindFreeFurniture(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory categories, TinyLife.Objects.FurnitureType objectSpotType=null, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, bool allowBroken=false);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that wants to start the aciton
+  
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)_categories'></a>
+`categories` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The categories that the furniture should have
+  
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)_objectSpotType'></a>
+`objectSpotType` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The type of item that an object spot should be available for, or null if this is not required
+  
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)_position'></a>
+`position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The position that we should find people around, or null to use the passed person's position
+  
+<a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)_allowBroken'></a>
+`allowBroken` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether furniture that is [Broken](BreakableFurniture#TinyLife_Objects_BreakableFurniture_Broken 'TinyLife.Objects.BreakableFurniture.Broken') can be returned
+  
+#### Returns
+[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+An action info for the best furniture, or null if there is none
+  
+<a name='TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)'></a>
+## Action.GetChair(Furniture) Method
+A helper method that returns a [Furniture](Furniture 'TinyLife.Objects.Furniture') with the [Chair](ObjectCategory#TinyLife_Objects_ObjectCategory_Chair 'TinyLife.Objects.ObjectCategory.Chair') category that is closest to the given object which is on a desk or table.  
+The furniture returned is the one that the person should [Sit(Furniture, GameSpeed)](Action#TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed)') on when interacting with the passed [deskObject](Action#TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)_deskObject 'TinyLife.Actions.Action.GetChair(TinyLife.Objects.Furniture).deskObject').  
+```csharp
+public static TinyLife.Objects.Furniture GetChair(TinyLife.Objects.Furniture deskObject);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)_deskObject'></a>
+`deskObject` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The object that is sat on a desk
+  
+#### Returns
+[Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The corresponding chair, or null if there is none
+  
+<a name='TinyLife_Actions_Action_GetDisplayName()'></a>
+## Action.GetDisplayName() Method
+Returns a localized string that explains this action in short.  
+By default, this method returns [GetDisplayName(ActionInfo)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)').  
+```csharp
+public virtual string GetDisplayName();
+```
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+This action's display name
+  
+<a name='TinyLife_Actions_Action_GetIconObject()'></a>
+## Action.GetIconObject() Method
+Returns the map object that is displayed in the action queue in the top left of the screen.  
+Note that this value is ignored if this action's type has a [Texture](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Texture 'TinyLife.Actions.ActionType.TypeSettings.Texture').  
+By default, the [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()') is returned.  
+```csharp
+public virtual TinyLife.Objects.MapObject GetIconObject();
+```
+#### Returns
+[MapObject](MapObject 'TinyLife.Objects.MapObject')  
+The icon object
+  
+<a name='TinyLife_Actions_Action_GetInProgressTime()'></a>
+## Action.GetInProgressTime() Method
+Returns the amount of time that this action has "properly" been in progress for.  
+This is used by [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') and [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
+By default, [ElapsedTime](Action#TinyLife_Actions_Action_ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is returned.  
+```csharp
+protected virtual System.TimeSpan GetInProgressTime();
+```
+#### Returns
+[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of time that this action has properly been in progress for
+  
+<a name='TinyLife_Actions_Action_GetNextAction(TinyLife_Actions_Action_CompletionType)'></a>
+## Action.GetNextAction(CompletionType) Method
+Returns an action that should be queued up immediately after this action completes.  
+The queued up action is immediately started in the slot that this action occupied.  
+Can be null, and is null by default.  
+```csharp
+public virtual TinyLife.Actions.Action GetNextAction(TinyLife.Actions.Action.CompletionType completion);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_GetNextAction(TinyLife_Actions_Action_CompletionType)_completion'></a>
+`completion` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The type that this action completed with
+  
+#### Returns
+[Action](Action 'TinyLife.Actions.Action')  
+The follow-up action
+  
+<a name='TinyLife_Actions_Action_GetPlaceDirection(TinyLife_Objects_FurnitureType)'></a>
+## Action.GetPlaceDirection(FurnitureType) Method
+Returns a [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') that represents the facing that the given [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') should be placed with.  
+The direction is determined by the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')'s current rotation.  
+```csharp
+protected MLEM.Misc.Direction2 GetPlaceDirection(TinyLife.Objects.FurnitureType item=null);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_GetPlaceDirection(TinyLife_Objects_FurnitureType)_item'></a>
+`item` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The item to place
+  
+#### Returns
+[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The facing the item should be placed with
+  
+<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture)'></a>
+## Action.GetTableSpot(Furniture) Method
+A helper method that returns the [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') on the table or desk that the given chair is connected to.  
+This is the object spot that should be used for interaction if a person sits on the given chair.  
+```csharp
+protected static TinyLife.Objects.ObjectSpot GetTableSpot(TinyLife.Objects.Furniture chair);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture)_chair'></a>
+`chair` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The chair to get the table spot for
+  
+#### Returns
+[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
+The table spot, or null if there is none
+  
+<a name='TinyLife_Actions_Action_Initialize()'></a>
+## Action.Initialize() Method
+This method is called when the action is first started by a [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person').  
+Note that it is not called when the action gets added to the [ActionQueue](Person#TinyLife_Objects_Person_ActionQueue 'TinyLife.Objects.Person.ActionQueue'), but when it is moved to [CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions').  
+```csharp
+public abstract void Initialize();
+```
+  
+<a name='TinyLife_Actions_Action_IsCompleted()'></a>
+## Action.IsCompleted() Method
+This method is called every update frame by a [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') if this action [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent') to check if it should be stopped.  
+If this returns a result other than [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed'), [OnCompleted(CompletionType)](Action#TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType) 'TinyLife.Actions.Action.OnCompleted(TinyLife.Actions.Action.CompletionType)') will be called and the action is stopped.  
+By default, only [ForceFail](Action#TinyLife_Actions_Action_ForceFail 'TinyLife.Actions.Action.ForceFail') modifies the completion type, otherwise [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') is returned.  
+```csharp
+public virtual TinyLife.Actions.Action.CompletionType IsCompleted();
+```
+#### Returns
+[CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The current completion type of this action
+  
+<a name='TinyLife_Actions_Action_IsFullyInProgress()'></a>
+## Action.IsFullyInProgress() Method
+Returns whether this action is currently "properly" in progress.  
+This is used by [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') and [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
+By default, this method returns true if [GetInProgressTime()](Action#TinyLife_Actions_Action_GetInProgressTime() 'TinyLife.Actions.Action.GetInProgressTime()') is greater than [System.TimeSpan.Zero](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan.Zero 'System.TimeSpan.Zero').  
+```csharp
+public virtual bool IsFullyInProgress();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is fully in progress
+  
+<a name='TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType)'></a>
+## Action.OnCompleted(CompletionType) Method
+This method is called when this action [IsCompleted()](Action#TinyLife_Actions_Action_IsCompleted() 'TinyLife.Actions.Action.IsCompleted()'), or if it is canceled from an outside source.  
+Note that, if this method is called as a result of [IsCompleted()](Action#TinyLife_Actions_Action_IsCompleted() 'TinyLife.Actions.Action.IsCompleted()'), the [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType') passed will be the same.  
+```csharp
+public virtual void OnCompleted(TinyLife.Actions.Action.CompletionType type);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType)_type'></a>
+`type` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The type that this action completed with
+  
+  
+<a name='TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)'></a>
+## Action.PutDownOrGoTo(ObjectCategory, FurnitureType[]) Method
+A helper method used by [TinyLife.Actions.PrepareFoodAction](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.PrepareFoodAction 'TinyLife.Actions.PrepareFoodAction') and [TinyLife.Actions.CookFoodAction](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.CookFoodAction 'TinyLife.Actions.CookFoodAction') that causes the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') to walk to a valid surface with the action item on it, plcae the action item down on a valid surface or move the action object from its current location to a valid surface.  
+The validity of the surface is determined by [parentToPutOn](Action#TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)_parentToPutOn 'TinyLife.Actions.Action.PutDownOrGoTo(TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType[]).parentToPutOn'), and the item to find is any of [items](Action#TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)_items 'TinyLife.Actions.Action.PutDownOrGoTo(TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType[]).items').  
+```csharp
+protected System.Collections.Generic.IEnumerable<TinyLife.Actions.Action> PutDownOrGoTo(TinyLife.Objects.ObjectCategory parentToPutOn, params TinyLife.Objects.FurnitureType[] items);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)_parentToPutOn'></a>
+`parentToPutOn` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+An object category that the object's surface should have
+  
+<a name='TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)_items'></a>
+`items` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The items that should be found on the surface
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of actions that cause the person to set the action object up correctly
+  
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)'></a>
+## Action.Sit(Furniture, GameSpeed) Method
+A helper method that causes the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') to sit on the given object.  
+This method causes the action spot to be occupied and the person's [CurrentPose](Person#TinyLife_Objects_Person_CurrentPose 'TinyLife.Objects.Person.CurrentPose') to be changed to [Sitting](Person_Pose#TinyLife_Objects_Person_Pose_Sitting 'TinyLife.Objects.Person.Pose.Sitting').  
+Additionally, the [TinyLife.NeedType.Energy](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.NeedType.Energy 'TinyLife.NeedType.Energy') need is restored a little bit.  
+Note that this method has to be called every [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame for the person to stay sat down.  
+```csharp
+protected bool Sit(TinyLife.Objects.Furniture chair, TinyLife.GameSpeed speed);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)_chair'></a>
+`chair` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The chair to sit on
+  
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The current game speed
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not the chair can be sat on
+  
+<a name='TinyLife_Actions_Action_TryForceFail(TinyLife_Actions_ActionType_CanExecuteResult)'></a>
+## Action.TryForceFail(CanExecuteResult) Method
+This is an external version of [ForceFail](Action#TinyLife_Actions_Action_ForceFail 'TinyLife.Actions.Action.ForceFail') which can be called from outside sources, like a [BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture') object.  
+A reason is provided that can be used to decide whether the external object can cause this action to fail.  
+By default, this action sets [ForceFail](Action#TinyLife_Actions_Action_ForceFail 'TinyLife.Actions.Action.ForceFail') to true and returns true always.  
+```csharp
+public virtual bool TryForceFail(TinyLife.Actions.ActionType.CanExecuteResult reason);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_TryForceFail(TinyLife_Actions_ActionType_CanExecuteResult)_reason'></a>
+`reason` [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+The reason for this action to fail
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action was successfully forced to fail (if returning true, [ForceFail](Action#TinyLife_Actions_Action_ForceFail 'TinyLife.Actions.Action.ForceFail') should also be set to true)
+  
+<a name='TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
+## Action.Update(GameTime, TimeSpan, GameSpeed) Method
+This method is called every update frame if this action [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent').  
+By default, only the [ElapsedTime](Action#TinyLife_Actions_Action_ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is modified in this method and [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)') is called.  
+```csharp
+public virtual void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The current game time
+  
+<a name='TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_passedInGame'></a>
+`passedInGame` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The amount of time that has passed, in game time
+  
+<a name='TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's current speed setting
+  
+  
+<a name='TinyLife_Actions_Action_Validate(TinyLife_Objects_Person)'></a>
+## Action.Validate(Person) Method
+Validates this action's data.  
+This is called when a map is loaded from disk.  
+When returning false on this method, the action is removed from the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person').  
+```csharp
+public virtual bool Validate(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_Validate(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that this action belongs to
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not the action is still valid (or if it has invalid data)
+  

@@ -1,33 +1,34 @@
 #### [Tiny Life](Home 'Home')
-### [TinyLife.Objects](TinyLife-Objects 'TinyLife.Objects')
+### [TinyLife.Objects](TinyLife_Objects 'TinyLife.Objects')
 ## ClothesLayer Enum
 A flag enumeration that defines a set of layers that a [Person](Person 'TinyLife.Objects.Person')'s [Clothes](Clothes 'TinyLife.Objects.Clothes') are rendered with.  
 The ordering is based on the order that these should be drawn in.  
 ```csharp
 public enum ClothesLayer
+
 ```
-### Fields
-<a name='ClothesLayer-Body'></a>
+#### Fields
+<a name='TinyLife_Objects_ClothesLayer_Body'></a>
 `Body` 1  
 A clothes layer for the body (the person's skin) itself  
   
-<a name='ClothesLayer-Eyes'></a>
+<a name='TinyLife_Objects_ClothesLayer_Eyes'></a>
 `Eyes` 2  
 A clothes layer for eyes  
   
-<a name='ClothesLayer-Shirt'></a>
-`Shirt` 4  
-A clothes layer for t-shirts, shirts etc.  
-  
-<a name='ClothesLayer-Hair'></a>
+<a name='TinyLife_Objects_ClothesLayer_Hair'></a>
 `Hair` 8  
 A clothes layer for hair  
   
-<a name='ClothesLayer-Pants'></a>
+<a name='TinyLife_Objects_ClothesLayer_Pants'></a>
 `Pants` 16  
 A clothes layer for legwear like pants and skirts  
   
-<a name='ClothesLayer-Shoes'></a>
+<a name='TinyLife_Objects_ClothesLayer_Shirt'></a>
+`Shirt` 4  
+A clothes layer for t-shirts, shirts etc.  
+  
+<a name='TinyLife_Objects_ClothesLayer_Shoes'></a>
 `Shoes` 32  
 A clothes layer for footwear like shoes  
   
