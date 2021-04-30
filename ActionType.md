@@ -14,10 +14,10 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 A list of all available action types.  
 To register your own action types, use the [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)') method.  
 ```csharp
-public static readonly IDictionary<ObjectCategory,List<ActionType>> Types;
+public static readonly IDictionary<string,ActionType> Types;
 ```
 #### Field Value
-[System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
+[System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
   
 ### Properties
 <a name='TinyLife_Actions_ActionType_Settings'></a>
@@ -30,6 +30,26 @@ public TinyLife.Actions.ActionType.TypeSettings Settings { get; }
 [TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')
   
 ### Methods
+<a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanDoImportantAction(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether an important action can be executed.  
+An important action can be executed if [automatic](ActionType#TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)_automatic 'TinyLife.Actions.ActionType.CanDoImportantAction(TinyLife.Actions.ActionInfo, bool).automatic') is false, or the per-save option [AiImportantActions](PerSaveOptions#TinyLife_PerSaveOptions_AiImportantActions 'TinyLife.PerSaveOptions.AiImportantActions') is true.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult CanDoImportantAction(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action is automatic
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if an important action can be executed, [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden') otherwise
+  
 <a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)'></a>
 ## ActionType.CanExecuteAll(ActionInfo, bool, CanExecuteDelegate[]) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if all of the passed [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') checks pass.  
@@ -130,22 +150,6 @@ public string GetDisplayName(TinyLife.Actions.ActionInfo info);
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 This action type's display name
-  
-<a name='TinyLife_Actions_ActionType_GetMatchingActions(TinyLife_Objects_ObjectCategory)'></a>
-## ActionType.GetMatchingActions(ObjectCategory) Method
-Returns a set of actions that match any the given [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag values.  
-No check occurs that determines whether or not the action is valid in any given circumstance, other than the category.  
-```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionType> GetMatchingActions(TinyLife.Objects.ObjectCategory contextFlags);
-```
-#### Parameters
-<a name='TinyLife_Actions_ActionType_GetMatchingActions(TinyLife_Objects_ObjectCategory)_contextFlags'></a>
-`contextFlags` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
-The categories that should be checked, can be a combined flag
-  
-#### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
-A set of action types that match the given flag
   
 <a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.HasChair(ActionInfo, bool) Method
@@ -284,6 +288,25 @@ Whether this action is automatic (unused)
 #### Returns
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the person is not embarrassed, [TooEmbarrassed](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_TooEmbarrassed 'TinyLife.Actions.ActionType.CanExecuteResult.TooEmbarrassed') otherwise
+  
+<a name='TinyLife_Actions_ActionType_IsNotExpired(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsNotExpired(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether the action object is expired, and returns [Expired](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Expired 'TinyLife.Actions.ActionType.CanExecuteResult.Expired') if it is  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsNotExpired(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsNotExpired(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsNotExpired(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the action object is not expired, [Expired](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Expired 'TinyLife.Actions.ActionType.CanExecuteResult.Expired') otherwise
   
 <a name='TinyLife_Actions_ActionType_IsReadyForRomance(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.IsReadyForRomance(ActionInfo, bool) Method

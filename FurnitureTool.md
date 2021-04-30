@@ -17,6 +17,14 @@ public FurnitureTool();
 ```
   
 ### Methods
+<a name='TinyLife_Tools_FurnitureTool_Closed()'></a>
+## FurnitureTool.Closed() Method
+Called when this build tool is closed.  
+By default, this method removes its elements from the ui.  
+```csharp
+public override void Closed();
+```
+  
 <a name='TinyLife_Tools_FurnitureTool_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch)'></a>
 ## FurnitureTool.Draw(GameTime, SpriteBatch) Method
 This method is called every draw frame for the [CurrentTool](GameImpl#TinyLife_GameImpl_CurrentTool 'TinyLife.GameImpl.CurrentTool').  

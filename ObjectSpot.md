@@ -98,15 +98,15 @@ Whether the object is a stove (or a counter)
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of object spots for the stove or counter
   
-<a name='TinyLife_Objects_ObjectSpot_DoubleShelf(float)'></a>
-## ObjectSpot.DoubleShelf(float) Method
+<a name='TinyLife_Objects_ObjectSpot_DoubleShelfSpots(float)'></a>
+## ObjectSpot.DoubleShelfSpots(float) Method
 A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for things that can store two objects side by side (or one big object in the center).  
 This method is used by furniture like the [TinyLife.Objects.FurnitureType.SimpleDrawer](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.SimpleDrawer 'TinyLife.Objects.FurnitureType.SimpleDrawer').  
 ```csharp
-public static TinyLife.Objects.ObjectSpot[] DoubleShelf(float height=1f);
+public static TinyLife.Objects.ObjectSpot[] DoubleShelfSpots(float height=1f);
 ```
 #### Parameters
-<a name='TinyLife_Objects_ObjectSpot_DoubleShelf(float)_height'></a>
+<a name='TinyLife_Objects_ObjectSpot_DoubleShelfSpots(float)_height'></a>
 `height` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The height of the object's spots. Defaults to 1.
   

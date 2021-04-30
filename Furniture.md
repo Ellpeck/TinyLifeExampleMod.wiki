@@ -460,6 +460,26 @@ The position that the object spot should be closest too. If null, no position wi
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 A free object spot, or null if there is none
   
+<a name='TinyLife_Objects_Furniture_GetParticleDepth(float_System_Nullable_float_)'></a>
+## Furniture.GetParticleDepth(float, Nullable&lt;float&gt;) Method
+Returns the depth that particles and other simple objects would render with on this furniture item.  
+This method returns a depth that represents the object being slotted into an object or action spot, which can be used by [DepthOverride](Particle#TinyLife_Objects_Particle_DepthOverride 'TinyLife.Objects.Particle.DepthOverride').  
+```csharp
+public float GetParticleDepth(float offset=0f, System.Nullable<float> visualWidth=null);
+```
+#### Parameters
+<a name='TinyLife_Objects_Furniture_GetParticleDepth(float_System_Nullable_float_)_offset'></a>
+`offset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The offset that the object should render with, in world space
+  
+<a name='TinyLife_Objects_Furniture_GetParticleDepth(float_System_Nullable_float_)_visualWidth'></a>
+`visualWidth` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The width of this object, in pixels. Defaults to [Width](Tile#TinyLife_World_Tile_Width 'TinyLife.World.Tile.Width') divided by 2.
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The depth that the particle should render with, for use with [DepthOverride](Particle#TinyLife_Objects_Particle_DepthOverride 'TinyLife.Objects.Particle.DepthOverride')
+  
 <a name='TinyLife_Objects_Furniture_GetPrice()'></a>
 ## Furniture.GetPrice() Method
 Returns the price that this object can be bought or sold for.  
@@ -470,6 +490,18 @@ public virtual float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+  
+<a name='TinyLife_Objects_Furniture_GetVisibility()'></a>
+## Furniture.GetVisibility() Method
+Returns the visibility settings of this object.  
+By default, [WhenVisible](Visibility#TinyLife_Objects_Visibility_WhenVisible 'TinyLife.Objects.Visibility.WhenVisible') is returned.  
+For [Furniture](Furniture 'TinyLife.Objects.Furniture'), its [Visibility](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_Visibility 'TinyLife.Objects.FurnitureType.TypeSettings.Visibility') is returned instead.  
+```csharp
+public override TinyLife.Objects.Visibility GetVisibility();
+```
+#### Returns
+[Visibility](Visibility 'TinyLife.Objects.Visibility')  
+This object's visibility settings
   
 <a name='TinyLife_Objects_Furniture_Intersects(MLEM_Misc_RectangleF)'></a>
 ## Furniture.Intersects(RectangleF) Method

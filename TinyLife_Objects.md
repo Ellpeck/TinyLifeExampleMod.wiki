@@ -165,3 +165,8 @@ An enum that represents a set of possible reasons for a [Person](Person 'TinyLif
 [Person.Pose](Person_Pose 'TinyLife.Objects.Person.Pose')
 
 An enumeration that represents a set of poses that a [Person](Person 'TinyLife.Objects.Person') can display  
+
+***
+[Visibility](Visibility 'TinyLife.Objects.Visibility')
+
+An enumeration that represents visibility settings for [MapObject](MapObject 'TinyLife.Objects.MapObject') objects  

@@ -30,15 +30,6 @@ The area
   
   
 ### Fields
-<a name='TinyLife_World_Lot_Area'></a>
-## Lot.Area Field
-The area in the world that this lot occupies  
-```csharp
-public readonly Rectangle Area;
-```
-#### Field Value
-[Microsoft.Xna.Framework.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Rectangle 'Microsoft.Xna.Framework.Rectangle')
-  
 <a name='TinyLife_World_Lot_Id'></a>
 ## Lot.Id Field
 The unique id of this lot.  
@@ -69,6 +60,15 @@ public LotType Type;
 [LotType](LotType 'TinyLife.World.LotType')
   
 ### Properties
+<a name='TinyLife_World_Lot_Area'></a>
+## Lot.Area Property
+The area in the world that this lot occupies  
+```csharp
+public Microsoft.Xna.Framework.Rectangle Area { get; set; }
+```
+#### Property Value
+[Microsoft.Xna.Framework.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Rectangle 'Microsoft.Xna.Framework.Rectangle')
+  
 <a name='TinyLife_World_Lot_Household'></a>
 ## Lot.Household Property
 The household that is currently occupying this [Lot](Lot 'TinyLife.World.Lot').  

@@ -129,3 +129,15 @@ An enumeration that represents the various types that a [Roof](Roof 'TinyLife.Wo
 
 This enumeration defines the possible rendering types for [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper').  
 By default, [Full](WallMode#TinyLife_World_WallMode_Full 'TinyLife.World.WallMode.Full') is rendered, but an [Opening](Opening 'TinyLife.World.Opening') can change the type to allow for windows, doors etc.  
+### Delegates
+
+***
+[DrawDelegate(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](DrawDelegate(GameTime_SpriteBatch_Vector2_Nullable_Color_) 'TinyLife.World.DrawDelegate(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)')
+
+A delegate used by events that are invoked when something is drawn.  
+This event has no [EventPhase](EventPhase 'TinyLife.Mods.EventPhase') attached to it, since drawing is done in a sorted fashion anyway.  
+
+***
+[UpdateDelegate(GameTime, TimeSpan, GameSpeed, EventPhase)](UpdateDelegate(GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.World.UpdateDelegate(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)')
+
+A delegate used by events that are invoked when something is updated  

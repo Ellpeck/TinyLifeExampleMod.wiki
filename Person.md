@@ -50,15 +50,6 @@ public bool AnimateHeldObject;
 #### Field Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
-<a name='TinyLife_Objects_Person_Colors'></a>
-## Person.Colors Field
-Obsolete, use [WornClothes](Person#TinyLife_Objects_Person_WornClothes 'TinyLife.Objects.Person.WornClothes') instead  
-```csharp
-public readonly Dictionary<ClothesLayer,int> Colors;
-```
-#### Field Value
-[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
-  
 <a name='TinyLife_Objects_Person_CurrentActions'></a>
 ## Person.CurrentActions Field
 The actions that are currently being executed by this person.  
@@ -115,15 +106,6 @@ public string LastName;
 ```
 #### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-  
-<a name='TinyLife_Objects_Person_Layers'></a>
-## Person.Layers Field
-Obsolete, use [WornClothes](Person#TinyLife_Objects_Person_WornClothes 'TinyLife.Objects.Person.WornClothes') instead  
-```csharp
-public readonly Dictionary<ClothesLayer,Clothes> Layers;
-```
-#### Field Value
-[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[Clothes](Clothes 'TinyLife.Objects.Clothes')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
   
 <a name='TinyLife_Objects_Person_LotEmployment'></a>
 ## Person.LotEmployment Field
@@ -506,14 +488,6 @@ The person to change romance with
 `amount` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The amount to change romance by, can be negative
   
-  
-<a name='TinyLife_Objects_Person_CleanUpForDeletion()'></a>
-## Person.CleanUpForDeletion() Method
-Cleans this person's data up to ready this person for deletion.  
-This removes the person from its [Household](Person#TinyLife_Objects_Person_Household 'TinyLife.Objects.Person.Household') and removes all [Relationships](Person#TinyLife_Objects_Person_Relationships 'TinyLife.Objects.Person.Relationships') from other people that are associated with this person.  
-```csharp
-public void CleanUpForDeletion();
-```
   
 <a name='TinyLife_Objects_Person_DepleteNeed(TinyLife_NeedType_float_TinyLife_GameSpeed)'></a>
 ## Person.DepleteNeed(NeedType, float, GameSpeed) Method

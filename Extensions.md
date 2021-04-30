@@ -84,6 +84,21 @@ public static int GetDecorativeRating(this TinyLife.Skills.Quality quality);
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
+<a name='TinyLife_Utilities_Extensions_GetDefaultTab(TinyLife_Objects_ObjectCategory)'></a>
+## Extensions.GetDefaultTab(ObjectCategory) Method
+Returns the default [Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab') flags that the given [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag combination should be sorted into  
+```csharp
+public static TinyLife.Tools.FurnitureTool.Tab GetDefaultTab(this TinyLife.Objects.ObjectCategory categories);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_GetDefaultTab(TinyLife_Objects_ObjectCategory)_categories'></a>
+`categories` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The categories that an object has
+  
+#### Returns
+[Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab')  
+The tabs most fitting for the object
+  
 <a name='TinyLife_Utilities_Extensions_GetOpposite(TinyLife_GenealogyType)'></a>
 ## Extensions.GetOpposite(GenealogyType) Method
 Returns the opposite of the given [GenealogyType](GenealogyType 'TinyLife.GenealogyType').  
@@ -243,6 +258,22 @@ The price
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The price as a string
+  
+<a name='TinyLife_Utilities_Extensions_ToSimpleLocalizedString(System_TimeSpan)'></a>
+## Extensions.ToSimpleLocalizedString(TimeSpan) Method
+Returns a string, localized using [Localization](Localization 'TinyLife.Localization'), that represents the largest value of the time span.  
+If the time span includes multiple days, a string representing just days is returned. Otherwise, the full hours are returned, and otherwise, the full minutes are returned.  
+```csharp
+public static string ToSimpleLocalizedString(this System.TimeSpan time);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_ToSimpleLocalizedString(System_TimeSpan)_time'></a>
+`time` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The time to localize
+  
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+A simple localized string for the time span
   
 <a name='TinyLife_Utilities_Extensions_ToWallSide(MLEM_Misc_Direction2)'></a>
 ## Extensions.ToWallSide(Direction2) Method

@@ -42,12 +42,12 @@ public readonly string Name;
 <a name='TinyLife_World_LotType_RequiredFurniture'></a>
 ## LotType.RequiredFurniture Field
 A set of furniture that is required on the lot.  
-Each entry determines the [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') required, as well as the amount of that item that is required on the lot.  
+Each entry determines the [Furniture](Furniture 'TinyLife.Objects.Furniture') required, as well as the amount of that item that is required on the lot and an unlocalized display name for the requirement.  
 ```csharp
-public readonly (FurnitureType,int)[] RequiredFurniture;
+public readonly (Predicate<Furniture>,int,string)[] RequiredFurniture;
 ```
 #### Field Value
-[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
 <a name='TinyLife_World_LotType_Types'></a>
 ## LotType.Types Field

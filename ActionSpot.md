@@ -108,6 +108,17 @@ Whether the bed in question is a single bed (or a double bed)
 [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of action spots for the bed
   
+<a name='TinyLife_Objects_ActionSpot_BenchSpots()'></a>
+## ActionSpot.BenchSpots() Method
+A helper method that returns an array of [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') instances at locations relevant for benches and sofas.  
+This is used by objects like [TinyLife.Objects.FurnitureType.SimpleBench](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.SimpleBench 'TinyLife.Objects.FurnitureType.SimpleBench') and [TinyLife.Objects.FurnitureType.SimpleSofa](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.SimpleSofa 'TinyLife.Objects.FurnitureType.SimpleSofa').  
+```csharp
+public static TinyLife.Objects.ActionSpot[] BenchSpots();
+```
+#### Returns
+[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+An array of action spots for benches and sofas
+  
 <a name='TinyLife_Objects_ActionSpot_GetFreeDirections(TinyLife_Objects_Furniture_TinyLife_Objects_Person)'></a>
 ## ActionSpot.GetFreeDirections(Furniture, Person) Method
 Returns a set of [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') values that this spot can be accessed from.  

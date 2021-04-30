@@ -10,6 +10,7 @@ public interface IUpdatingObject
 Derived  
 &#8627; [BreakableFurniture](BreakableFurniture 'TinyLife.Objects.BreakableFurniture')
 &#8627; [Car](Car 'TinyLife.Objects.Car')
+&#8627; [FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')
 &#8627; [Person](Person 'TinyLife.Objects.Person')  
 ### Methods
 <a name='TinyLife_Objects_IUpdatingObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>

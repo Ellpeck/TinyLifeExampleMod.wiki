@@ -900,3 +900,31 @@ When called on a map, each [MapSection](MapSection 'TinyLife.World.MapSection') 
 public void Validate();
 ```
   
+### Events
+<a name='TinyLife_World_Map_OnObjectAdded'></a>
+## Map.OnObjectAdded Event
+An event that is invoked when a [MapObject](MapObject 'TinyLife.Objects.MapObject') is added to this map using [AddObject(MapObject)](Map#TinyLife_World_Map_AddObject(TinyLife_Objects_MapObject) 'TinyLife.World.Map.AddObject(TinyLife.Objects.MapObject)')
+```csharp
+public event OnObjectAdded;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MapObject](MapObject 'TinyLife.Objects.MapObject')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
+<a name='TinyLife_World_Map_OnObjectRemoved'></a>
+## Map.OnObjectRemoved Event
+An event that is invoked when a [MapObject](MapObject 'TinyLife.Objects.MapObject') is removed from this map using [RemoveObject(MapObject)](Map#TinyLife_World_Map_RemoveObject(TinyLife_Objects_MapObject) 'TinyLife.World.Map.RemoveObject(TinyLife.Objects.MapObject)')
+```csharp
+public event OnObjectRemoved;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MapObject](MapObject 'TinyLife.Objects.MapObject')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
+<a name='TinyLife_World_Map_OnUpdate'></a>
+## Map.OnUpdate Event
+An event that is invoked when this map is updated in [Update(GameTime, TimeSpan, GameSpeed)](Map#TinyLife_World_Map_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.World.Map.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')
+```csharp
+public event OnUpdate;
+```
+#### Event Type
+[UpdateDelegate(GameTime, TimeSpan, GameSpeed, EventPhase)](UpdateDelegate(GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.World.UpdateDelegate(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)')
+  

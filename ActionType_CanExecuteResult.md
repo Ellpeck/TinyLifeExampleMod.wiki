@@ -7,6 +7,10 @@ public enum ActionType.CanExecuteResult
 
 ```
 #### Fields
+<a name='TinyLife_Actions_ActionType_CanExecuteResult_Expired'></a>
+`Expired` 16  
+A result that should be returned if the action obejct is considered expired  
+  
 <a name='TinyLife_Actions_ActionType_CanExecuteResult_Hidden'></a>
 `Hidden` 0  
 A result that causes the action to be hidden from the actions menu (and thus be unstartable)  

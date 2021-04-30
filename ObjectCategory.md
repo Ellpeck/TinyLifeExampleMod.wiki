@@ -10,7 +10,7 @@ public enum ObjectCategory
 ```
 #### Fields
 <a name='TinyLife_Objects_ObjectCategory_BartendingObject'></a>
-`BartendingObject` 34359738368  
+`BartendingObject` 17179869184  
 An object category that represents objects a bartender can use
   
 <a name='TinyLife_Objects_ObjectCategory_Bed'></a>
@@ -60,10 +60,6 @@ An object category that represents objects which cannot be placed off the grid u
 <a name='TinyLife_Objects_ObjectCategory_Fridge'></a>
 `Fridge` 16  
 An object category that represents objects where one can get food ingredients
-  
-<a name='TinyLife_Objects_ObjectCategory_GentleCulling'></a>
-`GentleCulling` 8589934592  
-An object category that represents objects that should be culled more gently (in a bigger radius). This property should be assigned to objects that are fairly large in display size.
   
 <a name='TinyLife_Objects_ObjectCategory_Gravestone'></a>
 `Gravestone` 536870912  
@@ -138,7 +134,7 @@ An object category that represents objects where one can cook food
 An object category that represents objects where one can place [SmallObject](ObjectCategory#TinyLife_Objects_ObjectCategory_SmallObject 'TinyLife.Objects.ObjectCategory.SmallObject') objects
   
 <a name='TinyLife_Objects_ObjectCategory_Television'></a>
-`Television` 17179869184  
+`Television` 8589934592  
 An object category that represents televisions
   
 <a name='TinyLife_Objects_ObjectCategory_Toilet'></a>

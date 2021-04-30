@@ -5,7 +5,7 @@
 ***
 [FoodType](FoodType 'TinyLife.Skills.FoodType')
 
-A food type is a type of dish that can be cooked using [TinyLife.Actions.ActionType.GetIngredients](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GetIngredients 'TinyLife.Actions.ActionType.GetIngredients').  
+A food type is a type of dish that can be cooked using [TinyLife.Actions.ActionType.GetIngredientsSingle](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GetIngredientsSingle 'TinyLife.Actions.ActionType.GetIngredientsSingle').  
 Food types store information such as their name and texture, but also the cooking level that is required to make them.  
 Food types are registered using [Register(FoodType)](FoodType#TinyLife_Skills_FoodType_Register(TinyLife_Skills_FoodType) 'TinyLife.Skills.FoodType.Register(TinyLife.Skills.FoodType)').  
 

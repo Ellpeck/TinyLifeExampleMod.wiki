@@ -79,3 +79,9 @@ Tools are split up into the [PlayModeTool](Tool#TinyLife_Tools_Tool_PlayModeTool
 
 A tool is a type of game mode that is currently active.  
 Tools are split up into the [PlayModeTool](Tool#TinyLife_Tools_Tool_PlayModeTool 'TinyLife.Tools.Tool.PlayModeTool') and [BuildTools](Tool#TinyLife_Tools_Tool_BuildTools 'TinyLife.Tools.Tool.BuildTools'), the latter of which holds all tools that can be found in the build menu.  
+### Enums
+
+***
+[FurnitureTool.Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab')
+
+A flags enumeration that represents the tabs of the [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool') that objects can display in  

@@ -35,15 +35,6 @@ The position that the object should have
   
   
 ### Fields
-<a name='TinyLife_Objects_MapObject_Categories'></a>
-## MapObject.Categories Field
-A list of all of the [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flags that exist  
-```csharp
-public static readonly ObjectCategory[] Categories;
-```
-#### Field Value
-[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
-  
 <a name='TinyLife_Objects_MapObject_Id'></a>
 ## MapObject.Id Field
 The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of this object instance  
@@ -96,7 +87,7 @@ public TinyLife.World.Map Map { get; set; }
 The position on the [Map](MapObject#TinyLife_Objects_MapObject_Map 'TinyLife.Objects.MapObject.Map') of this object.  
 If this is set to -1, -1, that is usually an indicator that the object is currently not in the world.  
 ```csharp
-public Microsoft.Xna.Framework.Vector2 Position { get; set; }
+public virtual Microsoft.Xna.Framework.Vector2 Position { get; set; }
 ```
 #### Property Value
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
@@ -220,6 +211,18 @@ The name that the category should have
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 A new object category
   
+<a name='TinyLife_Objects_MapObject_GetVisibility()'></a>
+## MapObject.GetVisibility() Method
+Returns the visibility settings of this object.  
+By default, [WhenVisible](Visibility#TinyLife_Objects_Visibility_WhenVisible 'TinyLife.Objects.Visibility.WhenVisible') is returned.  
+For [Furniture](Furniture 'TinyLife.Objects.Furniture'), its [Visibility](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_Visibility 'TinyLife.Objects.FurnitureType.TypeSettings.Visibility') is returned instead.  
+```csharp
+public virtual TinyLife.Objects.Visibility GetVisibility();
+```
+#### Returns
+[Visibility](Visibility 'TinyLife.Objects.Visibility')  
+This object's visibility settings
+  
 <a name='TinyLife_Objects_MapObject_HasCategory(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)'></a>
 ## MapObject.HasCategory(Person, ObjectCategory) Method
 A shorthand that checks whether [GetCategories(Person)](MapObject#TinyLife_Objects_MapObject_GetCategories(TinyLife_Objects_Person) 'TinyLife.Objects.MapObject.GetCategories(TinyLife.Objects.Person)') overlaps with the given [category](MapObject#TinyLife_Objects_MapObject_HasCategory(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_category 'TinyLife.Objects.MapObject.HasCategory(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory).category') flags  
@@ -318,4 +321,24 @@ public virtual bool Validate();
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 false if the object is not valid, true otherwise
+  
+### Events
+<a name='TinyLife_Objects_MapObject_OnDraw'></a>
+## MapObject.OnDraw Event
+An event that is invoked when this object is drawn, right after [Draw(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](MapObject#TinyLife_Objects_MapObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_) 'TinyLife.Objects.MapObject.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)') is called  
+```csharp
+public event OnDraw;
+```
+#### Event Type
+[DrawDelegate(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](DrawDelegate(GameTime_SpriteBatch_Vector2_Nullable_Color_) 'TinyLife.World.DrawDelegate(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)')
+  
+<a name='TinyLife_Objects_MapObject_OnUpdate'></a>
+## MapObject.OnUpdate Event
+An event that is invoked when this object is updated, right after [Microsoft.Xna.Framework.IUpdateable.Update(Microsoft.Xna.Framework.GameTime)](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.IUpdateable.Update#Microsoft_Xna_Framework_IUpdateable_Update_Microsoft_Xna_Framework_GameTime_ 'Microsoft.Xna.Framework.IUpdateable.Update(Microsoft.Xna.Framework.GameTime)') is called.  
+Note that, if this object does not extend [Microsoft.Xna.Framework.IUpdateable](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.IUpdateable 'Microsoft.Xna.Framework.IUpdateable'), this event is not invoked.  
+```csharp
+public event OnUpdate;
+```
+#### Event Type
+[UpdateDelegate(GameTime, TimeSpan, GameSpeed, EventPhase)](UpdateDelegate(GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.World.UpdateDelegate(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)')
   

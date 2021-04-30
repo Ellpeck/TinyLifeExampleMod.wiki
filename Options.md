@@ -112,14 +112,6 @@ Applies the currently selected options of this instance to the game
 public void Apply();
 ```
   
-<a name='TinyLife_Options_Load()'></a>
-## Options.Load() Method
-Loads the options from the default options file path and stores them in [Instance](Options#TinyLife_Options_Instance 'TinyLife.Options.Instance').  
-If there are no options in the default options file, a new instance is created.  
-```csharp
-public static void Load();
-```
-  
 <a name='TinyLife_Options_Save()'></a>
 ## Options.Save() Method
 Saves the options to the default options file path  

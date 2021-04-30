@@ -36,15 +36,6 @@ The color that this roof's wallpaper should have
   
   
 ### Fields
-<a name='TinyLife_World_Roof_Area'></a>
-## Roof.Area Field
-The area that this roof covers  
-```csharp
-public Rectangle Area;
-```
-#### Field Value
-[Microsoft.Xna.Framework.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Rectangle 'Microsoft.Xna.Framework.Rectangle')
-  
 <a name='TinyLife_World_Roof_Color'></a>
 ## Roof.Color Field
 The color index in in [TinyLife.Utilities.ColorScheme.WarmDark](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Utilities.ColorScheme.WarmDark 'TinyLife.Utilities.ColorScheme.WarmDark') that this roof uses for its top  
@@ -74,6 +65,15 @@ public Wallpaper Wallpaper;
 [Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')
   
 ### Properties
+<a name='TinyLife_World_Roof_Area'></a>
+## Roof.Area Property
+The area that this roof covers  
+```csharp
+public Microsoft.Xna.Framework.Rectangle Area { get; set; }
+```
+#### Property Value
+[Microsoft.Xna.Framework.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Rectangle 'Microsoft.Xna.Framework.Rectangle')
+  
 <a name='TinyLife_World_Roof_Rotation'></a>
 ## Roof.Rotation Property
 The rotation that this roof has.  

@@ -1,7 +1,7 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Mods](TinyLife_Mods 'TinyLife.Mods')
 ## EventPhase Enum
-An enumeration that represents the phases that an [Events](Events 'TinyLife.Mods.Events') event can be invoked in  
+An enumeration that represents the phases that a time-sensitive event can be invoked in  
 ```csharp
 public enum EventPhase
 

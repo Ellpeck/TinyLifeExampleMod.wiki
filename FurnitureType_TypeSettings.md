@@ -227,6 +227,27 @@ public Point Size;
 #### Field Value
 [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')
   
+<a name='TinyLife_Objects_FurnitureType_TypeSettings_Tab'></a>
+## FurnitureType.TypeSettings.Tab Field
+The [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool') tab that this object should display in.  
+This value defaults to the tab returned by [GetDefaultTab(ObjectCategory)](Extensions#TinyLife_Utilities_Extensions_GetDefaultTab(TinyLife_Objects_ObjectCategory) 'TinyLife.Utilities.Extensions.GetDefaultTab(TinyLife.Objects.ObjectCategory)').  
+```csharp
+public Tab Tab;
+```
+#### Field Value
+[Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab')
+  
+<a name='TinyLife_Objects_FurnitureType_TypeSettings_Visibility'></a>
+## FurnitureType.TypeSettings.Visibility Field
+The visibility settings for this furniture type.  
+The visibility determines whether this object gets culled if the camera is far away, etc.  
+This value defaults to [WhenVisible](Visibility#TinyLife_Objects_Visibility_WhenVisible 'TinyLife.Objects.Visibility.WhenVisible').  
+```csharp
+public Visibility Visibility;
+```
+#### Field Value
+[Visibility](Visibility 'TinyLife.Objects.Visibility')
+  
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_WaterRating'></a>
 ## FurnitureType.TypeSettings.WaterRating Field
 This object's water consumption rating. A higher water consumption rating means the bills for the lot this object is on will be higher.  
