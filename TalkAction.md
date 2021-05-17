@@ -107,3 +107,34 @@ The amount of time passed in game time
 The current game speed
   
   
+### Events
+<a name='TinyLife_Actions_TalkAction_OnEvaluate'></a>
+## TalkAction.OnEvaluate Event
+An event that is invoked when [Evaluate(SocialAction)](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_Evaluate(TinyLife_Actions_SocialAction) 'TinyLife.Actions.TalkAction.TalkSettings.Evaluate(TinyLife.Actions.SocialAction)') is called.  
+A mod can subscribe to this event to change the outcome of any basic conversation.  
+```csharp
+public static event OnEvaluate;
+```
+#### Event Type
+[EvaluationResult(SocialAction, float, float, float)](TalkAction_TalkSettings_EvaluationResult(SocialAction_float_float_float) 'TinyLife.Actions.TalkAction.TalkSettings.EvaluationResult(TinyLife.Actions.SocialAction, float, float, float)')
+  
+<a name='TinyLife_Actions_TalkAction_OnTalkFailure'></a>
+## TalkAction.OnTalkFailure Event
+An event that is invoked together with [OnFailure](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_OnFailure 'TinyLife.Actions.TalkAction.TalkSettings.OnFailure').  
+A mod can subscribe to this event to change the outcome of any basic conversation.  
+```csharp
+public static event OnTalkFailure;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[SocialAction](SocialAction 'TinyLife.Actions.SocialAction')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
+<a name='TinyLife_Actions_TalkAction_OnTalkSuccess'></a>
+## TalkAction.OnTalkSuccess Event
+An event that is invoked together with [OnSuccess](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_OnSuccess 'TinyLife.Actions.TalkAction.TalkSettings.OnSuccess').  
+A mod can subscribe to this event to change the outcome of any basic conversation.  
+```csharp
+public static event OnTalkSuccess;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[SocialAction](SocialAction 'TinyLife.Actions.SocialAction')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  

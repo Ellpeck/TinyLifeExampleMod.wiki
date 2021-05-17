@@ -95,12 +95,14 @@ The amount of time that has passed since the last call
 `speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed
   
+
+Implements [Update(GameTime, TimeSpan, GameSpeed)](IUpdatingObject#TinyLife_Objects_IUpdatingObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.IUpdatingObject.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')  
   
 <a name='TinyLife_Objects_Car_Validate()'></a>
 ## Car.Validate() Method
 This method is called when this object is loaded from disk.  
 Returning false on this method causes the object to be removed from the map.  
-By default, this method does nothing.  
+By default, this method invokes [OnValidated](MapObject#TinyLife_Objects_MapObject_OnValidated 'TinyLife.Objects.MapObject.OnValidated') and [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public override bool Validate();
 ```

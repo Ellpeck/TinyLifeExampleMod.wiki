@@ -10,11 +10,11 @@ public abstract class MultiAction : TinyLife.Actions.Action
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; MultiAction  
 
 Derived  
-&#8627; [GetAndSitDownAction](GetAndSitDownAction 'TinyLife.Actions.GetAndSitDownAction')
-&#8627; [GoHereAction](GoHereAction 'TinyLife.Actions.GoHereAction')
-&#8627; [OutOfTownAction](OutOfTownAction 'TinyLife.Actions.OutOfTownAction')
-&#8627; [SellAction](SellAction 'TinyLife.Actions.SellAction')
-&#8627; [SitAction](SitAction 'TinyLife.Actions.SitAction')
+&#8627; [GetAndSitDownAction](GetAndSitDownAction 'TinyLife.Actions.GetAndSitDownAction')  
+&#8627; [GoHereAction](GoHereAction 'TinyLife.Actions.GoHereAction')  
+&#8627; [OutOfTownAction](OutOfTownAction 'TinyLife.Actions.OutOfTownAction')  
+&#8627; [SellAction](SellAction 'TinyLife.Actions.SellAction')  
+&#8627; [SitAction](SitAction 'TinyLife.Actions.SitAction')  
 &#8627; [SitAtDeskObjectAction](SitAtDeskObjectAction 'TinyLife.Actions.SitAtDeskObjectAction')  
 ### Constructors
 <a name='TinyLife_Actions_MultiAction_MultiAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>

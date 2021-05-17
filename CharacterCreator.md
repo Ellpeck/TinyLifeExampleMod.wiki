@@ -7,6 +7,17 @@ public class CharacterCreator
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; CharacterCreator  
+### Fields
+<a name='TinyLife_Uis_CharacterCreator_MaxHouseholdSize'></a>
+## CharacterCreator.MaxHouseholdSize Field
+The maximum amount of people allowed in one household at a time.  
+This is a constant that is set to 8.  
+```csharp
+public const int MaxHouseholdSize = 8;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 ### Properties
 <a name='TinyLife_Uis_CharacterCreator_Active'></a>
 ## CharacterCreator.Active Property

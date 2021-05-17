@@ -323,13 +323,13 @@ The dead person instance, or null if there is none
   
 <a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)'></a>
 ## Map.GetDepth(Vector2, float, bool) Method
-Gets the depth that should be used for drawing an object at the given tile position  
+Gets the depth that should be used for drawing a [Wall](Wall 'TinyLife.World.Wall') or [Tile](Tile 'TinyLife.World.Tile') at the given position  
 ```csharp
-public float GetDepth(Microsoft.Xna.Framework.Vector2 tilePos, float offset=0f, bool center=true);
+public float GetDepth(Microsoft.Xna.Framework.Vector2 worldPos, float offset=0f, bool center=true);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_tilePos'></a>
-`tilePos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_worldPos'></a>
+`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position to get depth for, in tile coordinates
   
 <a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_offset'></a>
@@ -636,6 +636,22 @@ The second position
 #### Returns
 [Wall](Wall 'TinyLife.World.Wall')  
 The wall between the two positions, or null if there is none
+  
+<a name='TinyLife_World_Map_GetWalls(MLEM_Misc_RectangleF)'></a>
+## Map.GetWalls(RectangleF) Method
+Returns a set of walls in the given area.  
+All [Wall](Wall 'TinyLife.World.Wall') objects for which at least one [Positions](Wall#TinyLife_World_Wall_Positions 'TinyLife.World.Wall.Positions') entry is contained in the area are returned.  
+```csharp
+public System.Collections.Generic.IEnumerable<TinyLife.World.Wall> GetWalls(MLEM.Misc.RectangleF area);
+```
+#### Parameters
+<a name='TinyLife_World_Map_GetWalls(MLEM_Misc_RectangleF)_area'></a>
+`area` [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF')  
+The area to query for walls
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Wall](Wall 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of walls in the area
   
 <a name='TinyLife_World_Map_IsFreeSpot(Microsoft_Xna_Framework_Point)'></a>
 ## Map.IsFreeSpot(Point) Method

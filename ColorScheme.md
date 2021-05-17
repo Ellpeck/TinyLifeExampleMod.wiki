@@ -22,6 +22,8 @@ public int Count { get; }
 ```
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+
+Implements [Count](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1.Count 'System.Collections.Generic.IReadOnlyCollection`1.Count')  
   
 <a name='TinyLife_Utilities_ColorScheme_this_int_'></a>
 ## ColorScheme.this[int] Property
@@ -63,6 +65,8 @@ public System.Collections.Generic.IEnumerator<Microsoft.Xna.Framework.Color> Get
 #### Returns
 [System.Collections.Generic.IEnumerator&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')  
 An enumerator that can be used to iterate through the collection.
+
+Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1.GetEnumerator 'System.Collections.Generic.IEnumerable`1.GetEnumerator'), [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')  
   
 <a name='TinyLife_Utilities_ColorScheme_Load(MLEM_Textures_TextureRegion)'></a>
 ## ColorScheme.Load(TextureRegion) Method

@@ -56,7 +56,7 @@ public const float Max = 100000;
 ## Relationship.PassiveFriendReduction Field
 The amount of points (out of [Max](Relationship#TinyLife_Relationship_Max 'TinyLife.Relationship.Max')) that are removed from each relationship's [FriendLevel](Relationship#TinyLife_Relationship_FriendLevel 'TinyLife.Relationship.FriendLevel') each update frame  
 ```csharp
-public const float PassiveFriendReduction = 0,01;
+public const float PassiveFriendReduction = 0.01;
 ```
 #### Field Value
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
@@ -65,7 +65,7 @@ public const float PassiveFriendReduction = 0,01;
 ## Relationship.PassiveRomanceReduction Field
 The amount of points (out of [Max](Relationship#TinyLife_Relationship_Max 'TinyLife.Relationship.Max')) that are removed from each relationship's [RomanceLevel](Relationship#TinyLife_Relationship_RomanceLevel 'TinyLife.Relationship.RomanceLevel') each update frame  
 ```csharp
-public const float PassiveRomanceReduction = 0,015;
+public const float PassiveRomanceReduction = 0.015;
 ```
 #### Field Value
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')

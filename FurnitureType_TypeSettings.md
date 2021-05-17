@@ -278,6 +278,8 @@ The key that the data is stored by
 #### Returns
 [T](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_GetData_T_(string)_T 'TinyLife.Objects.FurnitureType.TypeSettings.GetData&lt;T&gt;(string).T')  
 The data, or default if it doesn't exist
+
+Implements [GetData<T>(string)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.GetData--1#MLEM_Misc_IGenericDataHolder_GetData__1_System_String_ 'MLEM.Misc.IGenericDataHolder.GetData``1(System.String)')  
   
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_GetDataKeys()'></a>
 ## FurnitureType.TypeSettings.GetDataKeys() Method
@@ -288,6 +290,8 @@ public System.Collections.Generic.IReadOnlyCollection<string> GetDataKeys();
 #### Returns
 [System.Collections.Generic.IReadOnlyCollection&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')  
 The generic data on this object
+
+Implements [GetDataKeys()](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.GetDataKeys 'MLEM.Misc.IGenericDataHolder.GetDataKeys')  
   
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_SetData(string_object)'></a>
 ## FurnitureType.TypeSettings.SetData(string, object) Method
@@ -304,4 +308,6 @@ The key to store the data by
 `data` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 The data to store in the object
   
+
+Implements [SetData(string, object)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.SetData#MLEM_Misc_IGenericDataHolder_SetData_System_String,System_Object_ 'MLEM.Misc.IGenericDataHolder.SetData(System.String,System.Object)')  
   

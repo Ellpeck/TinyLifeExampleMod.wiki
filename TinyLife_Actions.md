@@ -163,3 +163,8 @@ A flag enumeration that represents the types of [Emote](Emote 'TinyLife.Actions.
 [ActionType.CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
 
 A delegate method used for [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute')
+
+***
+[TalkAction.TalkSettings.EvaluationResult(SocialAction, float, float, float)](TalkAction_TalkSettings_EvaluationResult(SocialAction_float_float_float) 'TinyLife.Actions.TalkAction.TalkSettings.EvaluationResult(TinyLife.Actions.SocialAction, float, float, float)')
+
+A delegate that is used for [Evaluate(SocialAction)](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_Evaluate(TinyLife_Actions_SocialAction) 'TinyLife.Actions.TalkAction.TalkSettings.Evaluate(TinyLife.Actions.SocialAction)')

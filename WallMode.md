@@ -16,6 +16,10 @@ A wall mode that represents a wall with a door-shaped hole in it
 `Full` 0  
 A wall mode that represents a wall that is rendered in full, without any holes in it  
   
+<a name='TinyLife_World_WallMode_LongWindow'></a>
+`LongWindow` 6  
+A long window with a similar width to [SmallWindow](WallMode#TinyLife_World_WallMode_SmallWindow 'TinyLife.World.WallMode.SmallWindow')
+  
 <a name='TinyLife_World_WallMode_Roof'></a>
 `Roof` 3  
 A wall mode that represents a wall used on the faces of a [Roof](Roof 'TinyLife.World.Roof') that are straight  

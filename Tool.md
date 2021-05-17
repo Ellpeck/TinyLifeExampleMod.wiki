@@ -10,16 +10,16 @@ public class Tool
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Tool  
 
 Derived  
-&#8627; [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool')
-&#8627; [LotTool](LotTool 'TinyLife.Tools.LotTool')
-&#8627; [MoveLotTool](MoveLotTool 'TinyLife.Tools.MoveLotTool')
-&#8627; [MoveTool](MoveTool 'TinyLife.Tools.MoveTool')
-&#8627; [OpeningTool](OpeningTool 'TinyLife.Tools.OpeningTool')
-&#8627; [PlayModeTool](PlayModeTool 'TinyLife.Tools.PlayModeTool')
-&#8627; [RemoveTool](RemoveTool 'TinyLife.Tools.RemoveTool')
-&#8627; [RoofTool](RoofTool 'TinyLife.Tools.RoofTool')
-&#8627; [TileTool](TileTool 'TinyLife.Tools.TileTool')
-&#8627; [WallpaperTool](WallpaperTool 'TinyLife.Tools.WallpaperTool')
+&#8627; [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool')  
+&#8627; [LotTool](LotTool 'TinyLife.Tools.LotTool')  
+&#8627; [MoveLotTool](MoveLotTool 'TinyLife.Tools.MoveLotTool')  
+&#8627; [MoveTool](MoveTool 'TinyLife.Tools.MoveTool')  
+&#8627; [OpeningTool](OpeningTool 'TinyLife.Tools.OpeningTool')  
+&#8627; [PlayModeTool](PlayModeTool 'TinyLife.Tools.PlayModeTool')  
+&#8627; [RemoveTool](RemoveTool 'TinyLife.Tools.RemoveTool')  
+&#8627; [RoofTool](RoofTool 'TinyLife.Tools.RoofTool')  
+&#8627; [TileTool](TileTool 'TinyLife.Tools.TileTool')  
+&#8627; [WallpaperTool](WallpaperTool 'TinyLife.Tools.WallpaperTool')  
 &#8627; [WallTool](WallTool 'TinyLife.Tools.WallTool')  
 ### Constructors
 <a name='TinyLife_Tools_Tool_Tool(MLEM_Textures_TextureRegion_bool)'></a>
@@ -139,10 +139,20 @@ protected static float Money { get; set; }
 The [MapObject](MapObject 'TinyLife.Objects.MapObject') that is currently below the mouse, or null if there is none.  
 This object selection mechanic uses pixel-perfect collision based on the object's rendered texture.  
 ```csharp
-protected static TinyLife.Objects.MapObject SelectedObject { get; }
+public static TinyLife.Objects.MapObject SelectedObject { get; }
 ```
 #### Property Value
 [MapObject](MapObject 'TinyLife.Objects.MapObject')
+  
+<a name='TinyLife_Tools_Tool_SelectedWall'></a>
+## Tool.SelectedWall Property
+The [Wall](Wall 'TinyLife.World.Wall') that is currently below the mouse, or null if there is none.  
+This object selection mechanic uses pixel-perfect collision based on the wall's rendered texture.  
+```csharp
+public static TinyLife.World.Wall SelectedWall { get; }
+```
+#### Property Value
+[Wall](Wall 'TinyLife.World.Wall')
   
 ### Methods
 <a name='TinyLife_Tools_Tool_BuildModeButton(string_MLEM_Ui_Elements_Element_GenericCallback_MLEM_Ui_Elements_Element_DrawCallback_float_MLEM_Textures_TextureRegion_TinyLife_LnCategory_System_Collections_Generic_IEnumerable_string_)'></a>

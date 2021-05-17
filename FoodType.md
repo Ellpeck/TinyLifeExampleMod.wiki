@@ -118,6 +118,21 @@ public string DisplayName { get; }
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
 ### Methods
+<a name='TinyLife_Skills_FoodType_GetPrice(int)'></a>
+## FoodType.GetPrice(int) Method
+Returns the price of this food type, based on the amount of servings provided  
+```csharp
+public float GetPrice(int servingSize);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_GetPrice(int)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The amount of servings to get the price for
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The price for this food type
+  
 <a name='TinyLife_Skills_FoodType_Register(TinyLife_Skills_FoodType)'></a>
 ## FoodType.Register(FoodType) Method
 Registers a new [FoodType](FoodType 'TinyLife.Skills.FoodType') with the given settings  

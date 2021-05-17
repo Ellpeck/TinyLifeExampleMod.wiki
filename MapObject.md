@@ -10,8 +10,8 @@ public class MapObject : MLEM.Misc.GenericDataHolder
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; MapObject  
 
 Derived  
-&#8627; [Car](Car 'TinyLife.Objects.Car')
-&#8627; [Furniture](Furniture 'TinyLife.Objects.Furniture')
+&#8627; [Car](Car 'TinyLife.Objects.Car')  
+&#8627; [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 &#8627; [Person](Person 'TinyLife.Objects.Person')  
 ### Constructors
 <a name='TinyLife_Objects_MapObject_MapObject(System_Guid_TinyLife_World_Map_Microsoft_Xna_Framework_Vector2)'></a>
@@ -144,6 +144,79 @@ The position, in draw space, to draw this furniture at
 <a name='TinyLife_Objects_MapObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_overrideColor'></a>
 `overrideColor` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The color that should be used instead of this object's actual color. If null, the object's regular color should be used.
+  
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)'></a>
+## MapObject.DrawColumns(Map, Vector2, Direction2, SpriteBatch, Vector2, TextureRegion, Color, float, Point, bool, Furniture, AbstractSpot, float, bool, bool, bool) Method
+Draws the given texture region in columns, which allows for depth calculation in isometric view to be possible.  
+Bigger objects, including all furniture, are drawn in this matter.  
+```csharp
+public static void DrawColumns(TinyLife.World.Map map, Microsoft.Xna.Framework.Vector2 position, MLEM.Misc.Direction2 rotation, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, MLEM.Textures.TextureRegion texture, Microsoft.Xna.Framework.Color color, float scale, Microsoft.Xna.Framework.Point size, bool pivot, TinyLife.Objects.Furniture parent=null, TinyLife.Objects.AbstractSpot parentSpot=null, float depthOffset=0f, bool mirror=false, bool wallHanging=false, bool groundItem=false);
+```
+#### Parameters
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_map'></a>
+`map` [Map](Map 'TinyLife.World.Map')  
+The map that the object is on
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_position'></a>
+`position` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position that the object is on, in world space
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_rotation'></a>
+`rotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The rotation that this object has, used for some calculations
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_batch'></a>
+`batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
+The sprite batch to draw with
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_drawPos'></a>
+`drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position to draw at, in draw space
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_texture'></a>
+`texture` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
+The texture region to draw
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_color'></a>
+`color` [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')  
+The color to draw with
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_scale'></a>
+`scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The scale to draw at
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_size'></a>
+`size` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The size, in tiles, that this object has
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_pivot'></a>
+`pivot` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+The texture's pivot point, in texture-space pixels
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_parent'></a>
+`parent` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The object's parent object
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_parentSpot'></a>
+`parentSpot` [AbstractSpot](AbstractSpot 'TinyLife.Objects.AbstractSpot')  
+The object's parent spot
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_depthOffset'></a>
+`depthOffset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+A value that is added to the calculated object's depth
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_mirror'></a>
+`mirror` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not to mirror the texture
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_wallHanging'></a>
+`wallHanging` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not this object is hanging on a wall
+  
+<a name='TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_MLEM_Misc_Direction2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool_bool_bool)_groundItem'></a>
+`groundItem` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not this item is considered a ground item (that doesn't have any collisions)
   
   
 <a name='TinyLife_Objects_MapObject_GetAiPriority(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)'></a>
@@ -314,7 +387,7 @@ false if the object is not valid, true otherwise
 ## MapObject.Validate() Method
 This method is called when this object is loaded from disk.  
 Returning false on this method causes the object to be removed from the map.  
-By default, this method does nothing.  
+By default, this method invokes [OnValidated](MapObject#TinyLife_Objects_MapObject_OnValidated 'TinyLife.Objects.MapObject.OnValidated') and [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public virtual bool Validate();
 ```
@@ -323,22 +396,54 @@ public virtual bool Validate();
 false if the object is not valid, true otherwise
   
 ### Events
+<a name='TinyLife_Objects_MapObject_OnCreated'></a>
+## MapObject.OnCreated Event
+An event that is invoked when a map object is created.  
+This event is invoked in the [MapObject](MapObject 'TinyLife.Objects.MapObject') constructor.  
+```csharp
+public static event OnCreated;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MapObject](MapObject 'TinyLife.Objects.MapObject')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
 <a name='TinyLife_Objects_MapObject_OnDraw'></a>
 ## MapObject.OnDraw Event
-An event that is invoked when this object is drawn, right after [Draw(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](MapObject#TinyLife_Objects_MapObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_) 'TinyLife.Objects.MapObject.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)') is called  
+An event that is invoked when this object is drawn, right after [Draw(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](MapObject#TinyLife_Objects_MapObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_) 'TinyLife.Objects.MapObject.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)') is called.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnDraw;
 ```
 #### Event Type
 [DrawDelegate(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](DrawDelegate(GameTime_SpriteBatch_Vector2_Nullable_Color_) 'TinyLife.World.DrawDelegate(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)')
   
+<a name='TinyLife_Objects_MapObject_OnEventsAttachable'></a>
+## MapObject.OnEventsAttachable Event
+An event that is invoked when non-static events for an object are ready to be attached to.  
+This event is invoked in the [MapObject](MapObject 'TinyLife.Objects.MapObject') constructor, and in the [Validate()](MapObject#TinyLife_Objects_MapObject_Validate() 'TinyLife.Objects.MapObject.Validate()') method.  
+```csharp
+public static event OnEventsAttachable;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MapObject](MapObject 'TinyLife.Objects.MapObject')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
 <a name='TinyLife_Objects_MapObject_OnUpdate'></a>
 ## MapObject.OnUpdate Event
 An event that is invoked when this object is updated, right after [Microsoft.Xna.Framework.IUpdateable.Update(Microsoft.Xna.Framework.GameTime)](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.IUpdateable.Update#Microsoft_Xna_Framework_IUpdateable_Update_Microsoft_Xna_Framework_GameTime_ 'Microsoft.Xna.Framework.IUpdateable.Update(Microsoft.Xna.Framework.GameTime)') is called.  
 Note that, if this object does not extend [Microsoft.Xna.Framework.IUpdateable](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.IUpdateable 'Microsoft.Xna.Framework.IUpdateable'), this event is not invoked.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnUpdate;
 ```
 #### Event Type
 [UpdateDelegate(GameTime, TimeSpan, GameSpeed, EventPhase)](UpdateDelegate(GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.World.UpdateDelegate(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)')
+  
+<a name='TinyLife_Objects_MapObject_OnValidated'></a>
+## MapObject.OnValidated Event
+An event that is invoked when a map object is validated.  
+This event si invoked in [Validate()](MapObject#TinyLife_Objects_MapObject_Validate() 'TinyLife.Objects.MapObject.Validate()'), which is usually called after subclass validation.  
+```csharp
+public static event OnValidated;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MapObject](MapObject 'TinyLife.Objects.MapObject')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   

@@ -977,7 +977,7 @@ true if this object intersects with the given rectangle
 <a name='TinyLife_Objects_Person_IsCloseForTalking(Microsoft_Xna_Framework_Vector2)'></a>
 ## Person.IsCloseForTalking(Vector2) Method
 Returns true if [pos](Person#TinyLife_Objects_Person_IsCloseForTalking(Microsoft_Xna_Framework_Vector2)_pos 'TinyLife.Objects.Person.IsCloseForTalking(Microsoft.Xna.Framework.Vector2).pos') is considered close enough for talking.  
-For a person to be close enough for talking, they have to be at least 0.25 and at most 2.5 tiles away.  
+For a person to be close enough for talking, they have to be at least 0.25 and at most 2.5 tiles away and in the same [Room](Room 'TinyLife.World.Room').  
 ```csharp
 public bool IsCloseForTalking(Microsoft.Xna.Framework.Vector2 pos);
 ```
@@ -1196,12 +1196,14 @@ The amount of time that has passed since the last call
 `speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed
   
+
+Implements [Update(GameTime, TimeSpan, GameSpeed)](IUpdatingObject#TinyLife_Objects_IUpdatingObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.IUpdatingObject.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')  
   
 <a name='TinyLife_Objects_Person_Validate()'></a>
 ## Person.Validate() Method
 This method is called when this object is loaded from disk.  
 Returning false on this method causes the object to be removed from the map.  
-By default, this method does nothing.  
+By default, this method invokes [OnValidated](MapObject#TinyLife_Objects_MapObject_OnValidated 'TinyLife.Objects.MapObject.OnValidated') and [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public override bool Validate();
 ```
@@ -1226,24 +1228,59 @@ The lot to mark as visited
 <a name='TinyLife_Objects_Person_OnActionsChanged'></a>
 ## Person.OnActionsChanged Event
 An event that is invoked when the [CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions') or [ActionQueue](Person#TinyLife_Objects_Person_ActionQueue 'TinyLife.Objects.Person.ActionQueue') of this person changed  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnActionsChanged;
 ```
 #### Event Type
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
+<a name='TinyLife_Objects_Person_OnEmotionChanged'></a>
+## Person.OnEmotionChanged Event
+An event that is invoked when the [Emotion](Person#TinyLife_Objects_Person_Emotion 'TinyLife.Objects.Person.Emotion') changes.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnEmotionChanged;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
 <a name='TinyLife_Objects_Person_OnEmotionModifiersChanged'></a>
 ## Person.OnEmotionModifiersChanged Event
-An event that is invoked when the [EmotionModifiers](Person#TinyLife_Objects_Person_EmotionModifiers 'TinyLife.Objects.Person.EmotionModifiers') change  
+An event that is invoked when the [EmotionModifiers](Person#TinyLife_Objects_Person_EmotionModifiers 'TinyLife.Objects.Person.EmotionModifiers') change.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnEmotionModifiersChanged;
 ```
 #### Event Type
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
+<a name='TinyLife_Objects_Person_OnGetEfficiencyModifier'></a>
+## Person.OnGetEfficiencyModifier Event
+An event that is invoked at the end of [GetEfficiencyModifier(SkillType, float)](Person#TinyLife_Objects_Person_GetEfficiencyModifier(TinyLife_Skills_SkillType_float) 'TinyLife.Objects.Person.GetEfficiencyModifier(TinyLife.Skills.SkillType, float)'), after the default efficiency modifier is evaulated.  
+This event can be used to change this person's efficiency based on additional mod factors.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnGetEfficiencyModifier;
+```
+#### Event Type
+[EfficiencyModifierDelegate(SkillType, float, float)](Person_EfficiencyModifierDelegate(SkillType_float_float) 'TinyLife.Objects.Person.EfficiencyModifierDelegate(TinyLife.Skills.SkillType, float, float)')
+  
+<a name='TinyLife_Objects_Person_OnGetWalkSpeed'></a>
+## Person.OnGetWalkSpeed Event
+An event that is invoked at the end of [GetWalkSpeed()](Person#TinyLife_Objects_Person_GetWalkSpeed() 'TinyLife.Objects.Person.GetWalkSpeed()'), after the default walk speed is evaluated.  
+This event can be used to change this person's walk speed based on additional mod factors.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnGetWalkSpeed;
+```
+#### Event Type
+[WalkSpeedDelegate(float)](Person_WalkSpeedDelegate(float) 'TinyLife.Objects.Person.WalkSpeedDelegate(float)')
+  
 <a name='TinyLife_Objects_Person_OnJobChanged'></a>
 ## Person.OnJobChanged Event
-An event that is invoked when the [Job](Person#TinyLife_Objects_Person_Job 'TinyLife.Objects.Person.Job') changes  
+An event that is invoked when the [Job](Person#TinyLife_Objects_Person_Job 'TinyLife.Objects.Person.Job') changes.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnJobChanged;
 ```
@@ -1253,6 +1290,7 @@ public event OnJobChanged;
 <a name='TinyLife_Objects_Person_OnNewSkillLearned'></a>
 ## Person.OnNewSkillLearned Event
 An event that is invoked when the [Skills](Person#TinyLife_Objects_Person_Skills 'TinyLife.Objects.Person.Skills') list gains a new entry, meaning the person learned a new skill  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnNewSkillLearned;
 ```

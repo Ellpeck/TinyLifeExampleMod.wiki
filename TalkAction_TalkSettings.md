@@ -3,10 +3,10 @@
 ## TalkAction.TalkSettings Class
 Additional settings for [TalkAction](TalkAction 'TinyLife.Actions.TalkAction'), used by [Create(string, Func&lt;Person,int&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,int&gt;, TinyLife.Actions.TalkAction.TalkSettings)')
 ```csharp
-public class TalkAction.TalkSettings
+public class TalkAction.TalkSettings : MLEM.Misc.GenericDataHolder
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; TalkSettings  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; TalkSettings  
 ### Fields
 <a name='TinyLife_Actions_TalkAction_TalkSettings_CanExecute'></a>
 ## TalkAction.TalkSettings.CanExecute Field
@@ -117,7 +117,7 @@ public float LoweredEmotionAmount;
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_OnFailure'></a>
 ## TalkAction.TalkSettings.OnFailure Field
-An action that is invoked when this talk action fails  
+An action that is invoked when this talk action fails. Note that this is only invoked for the main partner ([IsMain](SocialAction#TinyLife_Actions_SocialAction_IsMain 'TinyLife.Actions.SocialAction.IsMain')).  
 ```csharp
 public Action<SocialAction> OnFailure;
 ```
@@ -126,7 +126,7 @@ public Action<SocialAction> OnFailure;
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_OnSuccess'></a>
 ## TalkAction.TalkSettings.OnSuccess Field
-An action that is invoked when this talk action succeeds  
+An action that is invoked when this talk action succeeds. Note that this is only invoked for the main partner ([IsMain](SocialAction#TinyLife_Actions_SocialAction_IsMain 'TinyLife.Actions.SocialAction.IsMain')).  
 ```csharp
 public Action<SocialAction> OnSuccess;
 ```
@@ -212,9 +212,9 @@ The execution validity result
 ## TalkAction.TalkSettings.Evaluate(SocialAction) Method
 Evaluates these [TalkSettings](TalkAction_TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings') after a [TalkAction](TalkAction 'TinyLife.Actions.TalkAction') has completed.  
 This method causes friendship and romance to be added to the involved people's [Relationship](Relationship 'TinyLife.Relationship'), adds the [GainedSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_GainedSkill 'TinyLife.Actions.TalkAction.TalkSettings.GainedSkill') etc.  
-This method is automatically called in [TalkAction](TalkAction 'TinyLife.Actions.TalkAction').  
+This method is automatically called by the main conversation partner ([IsMain](SocialAction#TinyLife_Actions_SocialAction_IsMain 'TinyLife.Actions.SocialAction.IsMain')) in [TalkAction](TalkAction 'TinyLife.Actions.TalkAction').  
 ```csharp
-public void Evaluate(TinyLife.Actions.SocialAction action);
+public virtual void Evaluate(TinyLife.Actions.SocialAction action);
 ```
 #### Parameters
 <a name='TinyLife_Actions_TalkAction_TalkSettings_Evaluate(TinyLife_Actions_SocialAction)_action'></a>

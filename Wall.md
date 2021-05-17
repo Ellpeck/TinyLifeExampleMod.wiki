@@ -82,28 +82,32 @@ public bool Vertical { get; }
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 ### Methods
-<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)'></a>
-## Wall.Draw(Map, GameTime, SpriteBatch, Vector2) Method
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
+## Wall.Draw(Map, GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;) Method
 Draws this wall in the world, along with its [Wallpapers](Wall#TinyLife_World_Wall_Wallpapers 'TinyLife.World.Wall.Wallpapers') and [Opening](Wall#TinyLife_World_Wall_Opening 'TinyLife.World.Wall.Opening')
 ```csharp
-public void Draw(TinyLife.World.Map map, Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos);
+public void Draw(TinyLife.World.Map map, Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor);
 ```
 #### Parameters
-<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_map'></a>
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_map'></a>
 `map` [Map](Map 'TinyLife.World.Map')  
 The map to draw this wall on
   
-<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_time'></a>
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_time'></a>
 `time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
 The game time
   
-<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_batch'></a>
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_batch'></a>
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch to draw with
   
-<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_drawPos'></a>
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_drawPos'></a>
 `drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position to draw the wall at, in draw space
+  
+<a name='TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)_overrideColor'></a>
+`overrideColor` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+A color that this object should be rendered with, instead of its default color
   
   
 <a name='TinyLife_World_Wall_GetDepth(TinyLife_World_Map_float)'></a>
@@ -148,6 +152,17 @@ public int GetIndexForCamera();
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The side of the wall that should be rendered
   
+<a name='TinyLife_World_Wall_GetPositionForCamera()'></a>
+## Wall.GetPositionForCamera() Method
+Returns the position from the [Positions](Wall#TinyLife_World_Wall_Positions 'TinyLife.World.Wall.Positions') array that [GetIndexForCamera()](Wall#TinyLife_World_Wall_GetIndexForCamera() 'TinyLife.World.Wall.GetIndexForCamera()') suggests.  
+This is the side of the wall that currently faces the game camera.  
+```csharp
+public Microsoft.Xna.Framework.Point GetPositionForCamera();
+```
+#### Returns
+[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The wall position that is facing the camera
+  
 <a name='TinyLife_World_Wall_GetPrice()'></a>
 ## Wall.GetPrice() Method
 Returns the price that this object can be bought or sold for.  
@@ -158,11 +173,13 @@ public float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+
+Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
 <a name='TinyLife_World_Wall_IsDown()'></a>
 ## Wall.IsDown() Method
 Returns whether this wall should be rendered with a lower height than its actual height.  
-If this value returns true, [Draw(Map, GameTime, SpriteBatch, Vector2)](Wall#TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2) 'TinyLife.World.Wall.Draw(TinyLife.World.Map, Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2)') only draws the first 5 or so pixels of the wall to allow for a simple view of what is behind the wall.  
+If this value returns true, [Draw(Map, GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](Wall#TinyLife_World_Wall_Draw(TinyLife_World_Map_Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_) 'TinyLife.World.Wall.Draw(TinyLife.World.Map, Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)') only draws the first 5 or so pixels of the wall to allow for a simple view of what is behind the wall.  
 This value is based on the lot visibility, the [WallMode](Options#TinyLife_Options_WallMode 'TinyLife.Options.WallMode') and more.  
 ```csharp
 public bool IsDown();

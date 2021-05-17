@@ -170,3 +170,14 @@ An enumeration that represents a set of poses that a [Person](Person 'TinyLife.O
 [Visibility](Visibility 'TinyLife.Objects.Visibility')
 
 An enumeration that represents visibility settings for [MapObject](MapObject 'TinyLife.Objects.MapObject') objects  
+### Delegates
+
+***
+[Person.EfficiencyModifierDelegate(SkillType, float, float)](Person_EfficiencyModifierDelegate(SkillType_float_float) 'TinyLife.Objects.Person.EfficiencyModifierDelegate(TinyLife.Skills.SkillType, float, float)')
+
+A delegate used for [OnGetEfficiencyModifier](Person#TinyLife_Objects_Person_OnGetEfficiencyModifier 'TinyLife.Objects.Person.OnGetEfficiencyModifier')
+
+***
+[Person.WalkSpeedDelegate(float)](Person_WalkSpeedDelegate(float) 'TinyLife.Objects.Person.WalkSpeedDelegate(float)')
+
+A delegate used for [OnGetWalkSpeed](Person#TinyLife_Objects_Person_OnGetWalkSpeed 'TinyLife.Objects.Person.OnGetWalkSpeed')

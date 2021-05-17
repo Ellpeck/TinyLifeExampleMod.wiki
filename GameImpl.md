@@ -202,6 +202,19 @@ protected override void DoUpdate(Microsoft.Xna.Framework.GameTime gameTime);
 The game's time
   
   
+<a name='TinyLife_GameImpl_FadeKeyboardLighting(Microsoft_Xna_Framework_Color)'></a>
+## GameImpl.FadeKeyboardLighting(Color) Method
+Fades the keyboard lighting at a constant speed to make it result in the passed color.  
+This method only has an effect if [KeyboardLighting](Options#TinyLife_Options_KeyboardLighting 'TinyLife.Options.KeyboardLighting') is enabled, and if the user has a lighting-capable keyboard.  
+```csharp
+public void FadeKeyboardLighting(Microsoft.Xna.Framework.Color newColor);
+```
+#### Parameters
+<a name='TinyLife_GameImpl_FadeKeyboardLighting(Microsoft_Xna_Framework_Color)_newColor'></a>
+`newColor` [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')  
+The color to fade to; transparency is ignored
+  
+  
 <a name='TinyLife_GameImpl_IsMouseOnUi()'></a>
 ## GameImpl.IsMouseOnUi() Method
 Returns true if the mouse is currently on top of any ui element in the [MLEM.Ui.UiSystem](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem 'MLEM.Ui.UiSystem')
@@ -218,6 +231,22 @@ Override this to load graphical resources required by the game.
 ```csharp
 protected override void LoadContent();
 ```
+  
+<a name='TinyLife_GameImpl_OnExiting(object_System_EventArgs)'></a>
+## GameImpl.OnExiting(object, EventArgs) Method
+Called when the game is exiting. Raises the [Microsoft.Xna.Framework.Game.Exiting](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game.Exiting 'Microsoft.Xna.Framework.Game.Exiting') event.  
+```csharp
+protected override void OnExiting(object sender, System.EventArgs args);
+```
+#### Parameters
+<a name='TinyLife_GameImpl_OnExiting(object_System_EventArgs)_sender'></a>
+`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+This [Microsoft.Xna.Framework.Game](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game 'Microsoft.Xna.Framework.Game').
+  
+<a name='TinyLife_GameImpl_OnExiting(object_System_EventArgs)_args'></a>
+`args` [System.EventArgs](https://docs.microsoft.com/en-us/dotnet/api/System.EventArgs 'System.EventArgs')  
+The arguments to the [Microsoft.Xna.Framework.Game.Exiting](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game.Exiting 'Microsoft.Xna.Framework.Game.Exiting') event.
+  
   
 <a name='TinyLife_GameImpl_SwitchGameMode(TinyLife_GameImpl_GameMode)'></a>
 ## GameImpl.SwitchGameMode(GameMode) Method

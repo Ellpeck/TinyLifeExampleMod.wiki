@@ -80,48 +80,52 @@ public static readonly IDictionary<string,Wallpaper[]> Wallpapers;
 [System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[Wallpaper](Wallpaper 'TinyLife.World.Wallpaper')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
   
 ### Methods
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)'></a>
-## Wallpaper.Draw(GameTime, SpriteBatch, Vector2, WallMode, bool, bool, float, float, bool) Method
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
+## Wallpaper.Draw(GameTime, SpriteBatch, Vector2, WallMode, bool, bool, float, float, bool, Nullable&lt;Color&gt;) Method
 Draws this wallpaper on the given wall with the given data.  
 ```csharp
-public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, TinyLife.World.WallMode mode, bool isDown, bool vertical, float scale, float depth, bool shadow);
+public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, TinyLife.World.WallMode mode, bool isDown, bool vertical, float scale, float depth, bool shadow, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor=null);
 ```
 #### Parameters
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_time'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_time'></a>
 `time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
 The current game time
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_batch'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_batch'></a>
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch used for rendering
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_drawPos'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_drawPos'></a>
 `drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position, in screen coordinates, that the wall should be drawn at
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_mode'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_mode'></a>
 `mode` [WallMode](WallMode 'TinyLife.World.WallMode')  
 The [WallMode](WallMode 'TinyLife.World.WallMode') that the wall should be drawn with
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_isDown'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_isDown'></a>
 `isDown` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the wall is rendering with a reduced height
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_vertical'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_vertical'></a>
 `vertical` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the wall is vertical (or horizontal) in the world
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_scale'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The scale that the wall should be rendered with
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_depth'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_depth'></a>
 `depth` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The depth that the wall should be rendered with
   
-<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool)_shadow'></a>
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_shadow'></a>
 `shadow` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the shadow texture should be applied on top of the texture
+  
+<a name='TinyLife_World_Wallpaper_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_TinyLife_World_WallMode_bool_bool_float_float_bool_System_Nullable_Microsoft_Xna_Framework_Color_)_overrideColor'></a>
+`overrideColor` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+A color that this object should be rendered with, instead of its default color
   
   
 <a name='TinyLife_World_Wallpaper_DrawUi(MLEM_Ui_Elements_Element_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_GameTime_float)'></a>
@@ -158,6 +162,8 @@ public float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+
+Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
 <a name='TinyLife_World_Wallpaper_Register(string_int_MLEM_Textures_UniformTextureAtlas_Microsoft_Xna_Framework_Point_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme__)'></a>
 ## Wallpaper.Register(string, int, UniformTextureAtlas, Point, TextureRegion, ColorScheme[]) Method

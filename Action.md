@@ -12,9 +12,9 @@ public abstract class Action : MLEM.Misc.GenericDataHolder
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; Action  
 
 Derived  
-&#8627; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction')
-&#8627; [PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')
-&#8627; [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')
+&#8627; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction')  
+&#8627; [PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')  
+&#8627; [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')  
 &#8627; [TellPeopleToLeaveRoomAction](TellPeopleToLeaveRoomAction 'TinyLife.Actions.TellPeopleToLeaveRoomAction')  
 ### Constructors
 <a name='TinyLife_Actions_Action_Action(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>

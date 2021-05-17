@@ -9,7 +9,7 @@ public abstract class AbstractSpot
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; AbstractSpot  
 
 Derived  
-&#8627; [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')
+&#8627; [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')  
 &#8627; [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 ### Constructors
 <a name='TinyLife_Objects_AbstractSpot_AbstractSpot(Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_float_MLEM_Misc_Direction2__)'></a>
@@ -38,6 +38,16 @@ The directions that this spot can be accessed from
   
   
 ### Fields
+<a name='TinyLife_Objects_AbstractSpot_DrawLayer'></a>
+## AbstractSpot.DrawLayer Field
+The layer that a person slotted into this action spot using [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)') is drawn on.  
+By default, this is set to 0, meaning it will be drawn on top of the first layer of this furniture.  
+```csharp
+public int DrawLayer;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='TinyLife_Objects_AbstractSpot_Group'></a>
 ## AbstractSpot.Group Field
 The groups that this spot has, which is interpreted as a bit flag.  

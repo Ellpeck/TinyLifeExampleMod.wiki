@@ -105,6 +105,8 @@ public override float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+
+Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
 <a name='TinyLife_Objects_BreakableFurniture_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## BreakableFurniture.Update(GameTime, TimeSpan, GameSpeed) Method
@@ -125,6 +127,8 @@ The amount of time that has passed since the last call
 `speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The game's speed
   
+
+Implements [Update(GameTime, TimeSpan, GameSpeed)](IUpdatingObject#TinyLife_Objects_IUpdatingObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.IUpdatingObject.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')  
   
 <a name='TinyLife_Objects_BreakableFurniture_WearDown(System_TimeSpan)'></a>
 ## BreakableFurniture.WearDown(TimeSpan) Method

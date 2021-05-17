@@ -80,16 +80,6 @@ public Nullable<ObjectCategory> CategoryRestriction;
 #### Field Value
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
   
-<a name='TinyLife_Objects_ActionSpot_DrawLayer'></a>
-## ActionSpot.DrawLayer Field
-The layer that a person slotted into this action spot using [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)') is drawn on.  
-By default, this is set to 0, meaning it will be drawn on top of the first layer of this furniture.  
-```csharp
-public int DrawLayer;
-```
-#### Field Value
-[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
-  
 ### Methods
 <a name='TinyLife_Objects_ActionSpot_BedSpots(bool)'></a>
 ## ActionSpot.BedSpots(bool) Method

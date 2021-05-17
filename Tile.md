@@ -179,6 +179,8 @@ public float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+
+Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
 <a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion)'></a>
 ## Tile.Register(string, int, TextureRegion, ColorScheme, float, bool, bool, TextureRegion) Method

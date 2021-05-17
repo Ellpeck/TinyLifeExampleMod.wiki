@@ -36,6 +36,16 @@ public static readonly GameSpeed[] GameSpeeds;
 #### Field Value
 [GameSpeed](GameSpeed 'TinyLife.GameSpeed')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
+<a name='TinyLife_Options_KeyboardLighting'></a>
+## Options.KeyboardLighting Field
+Whether keyboard lighting should be enabled.  
+This setting defaults to false, but can be enabled regardless of whether keyboard lighting is supported by the user's devices.  
+```csharp
+public bool KeyboardLighting;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='TinyLife_Options_Language'></a>
 ## Options.Language Field
 The currently selected language's language code.  

@@ -196,6 +196,8 @@ public float GetPrice();
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The object's price
+
+Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
 <a name='TinyLife_World_Lot_GetRoofs()'></a>
 ## Lot.GetRoofs() Method
@@ -240,17 +242,17 @@ public void Import(TinyLife.World.ExportedLot lot);
 `lot` [ExportedLot](ExportedLot 'TinyLife.World.ExportedLot')  
   
   
-<a name='TinyLife_World_Lot_Move(MLEM_Misc_Direction2)'></a>
-## Lot.Move(Direction2) Method
-Move the entire lot in the given direction (by one tile).  
+<a name='TinyLife_World_Lot_Move(Microsoft_Xna_Framework_Point)'></a>
+## Lot.Move(Point) Method
+Move the entire lot by the given offset.  
 Note that [CanMove(Direction2)](Lot#TinyLife_World_Lot_CanMove(MLEM_Misc_Direction2) 'TinyLife.World.Lot.CanMove(MLEM.Misc.Direction2)') is not called internally.  
 ```csharp
-public void Move(MLEM.Misc.Direction2 direction);
+public void Move(Microsoft.Xna.Framework.Point offset);
 ```
 #### Parameters
-<a name='TinyLife_World_Lot_Move(MLEM_Misc_Direction2)_direction'></a>
-`direction` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to move the lot in
+<a name='TinyLife_World_Lot_Move(Microsoft_Xna_Framework_Point)_offset'></a>
+`offset` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The offset to move the lot by
   
   
 <a name='TinyLife_World_Lot_Validate(TinyLife_World_Map)'></a>
