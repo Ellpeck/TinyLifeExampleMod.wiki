@@ -19,6 +19,16 @@ public bool AiImportantActions;
 #### Field Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='TinyLife_PerSaveOptions_AiSkillBuilding'></a>
+## PerSaveOptions.AiSkillBuilding Field
+Whether the AI should be able to execute skill building actions like painting and programming.  
+This option is intended to be used through [GetSkillPriorityMod(Person, SkillType)](ActionType#TinyLife_Actions_ActionType_GetSkillPriorityMod(TinyLife_Objects_Person_TinyLife_Skills_SkillType) 'TinyLife.Actions.ActionType.GetSkillPriorityMod(TinyLife.Objects.Person, TinyLife.Skills.SkillType)').  
+```csharp
+public bool AiSkillBuilding;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='TinyLife_PerSaveOptions_DisableAiHousehold'></a>
 ## PerSaveOptions.DisableAiHousehold Field
 Whether the AI of everyone in the [CurrentHousehold](GameImpl#TinyLife_GameImpl_CurrentHousehold 'TinyLife.GameImpl.CurrentHousehold') should be disabled or not  

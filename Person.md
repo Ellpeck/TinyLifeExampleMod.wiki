@@ -147,6 +147,16 @@ public readonly RenderTarget2D Portrait;
 #### Field Value
 [Microsoft.Xna.Framework.Graphics.RenderTarget2D](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.RenderTarget2D 'Microsoft.Xna.Framework.Graphics.RenderTarget2D')
   
+<a name='TinyLife_Objects_Person_Projects'></a>
+## Person.Projects Field
+The [Project](Project 'TinyLife.Goals.Project') instances that this person currently has.  
+Use [StartProject(Project)](Person#TinyLife_Objects_Person_StartProject(TinyLife_Goals_Project) 'TinyLife.Objects.Person.StartProject(TinyLife.Goals.Project)'), [GetProject(string, string)](Person#TinyLife_Objects_Person_GetProject(string_string) 'TinyLife.Objects.Person.GetProject(string, string)'), [GetProjects(string)](Person#TinyLife_Objects_Person_GetProjects(string) 'TinyLife.Objects.Person.GetProjects(string)') and [Remove()](Project#TinyLife_Goals_Project_Remove() 'TinyLife.Goals.Project.Remove()') to modify this collection effectively.  
+```csharp
+public readonly List<Project> Projects;
+```
+#### Field Value
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Project](Project 'TinyLife.Goals.Project')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+  
 <a name='TinyLife_Objects_Person_Relationships'></a>
 ## Person.Relationships Field
 This person's [Relationship](Relationship 'TinyLife.Relationship') data.  
@@ -818,6 +828,41 @@ The type of need that should be returned
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 This person's need percentage
   
+<a name='TinyLife_Objects_Person_GetProject(string_string)'></a>
+## Person.GetProject(string, string) Method
+Returns a project of the given [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') with the given [Name](Project#TinyLife_Goals_Project_Name 'TinyLife.Goals.Project.Name').  
+```csharp
+public TinyLife.Goals.Project GetProject(string type, string name);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetProject(string_string)_type'></a>
+`type` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') of the project to return
+  
+<a name='TinyLife_Objects_Person_GetProject(string_string)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The [Name](Project#TinyLife_Goals_Project_Name 'TinyLife.Goals.Project.Name') of the project to return
+  
+#### Returns
+[Project](Project 'TinyLife.Goals.Project')  
+The matching project, or null if there is none
+  
+<a name='TinyLife_Objects_Person_GetProjects(string)'></a>
+## Person.GetProjects(string) Method
+Returns all of the projects of the given [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') that this person has.  
+To access all projects regardless of type, iterate the [Projects](Person#TinyLife_Objects_Person_Projects 'TinyLife.Objects.Person.Projects') list instead.  
+```csharp
+public System.Collections.Generic.IEnumerable<TinyLife.Goals.Project> GetProjects(string type);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetProjects(string)_type'></a>
+`type` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') of project to return
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Project](Project 'TinyLife.Goals.Project')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of projects that match the given type
+  
 <a name='TinyLife_Objects_Person_GetRelationship(TinyLife_Objects_Person_bool)'></a>
 ## Person.GetRelationship(Person, bool) Method
 Returns the current relationship level for the given [Person](Person 'TinyLife.Objects.Person').  
@@ -1030,6 +1075,30 @@ The game's current speed, or [Regular](GameSpeed#TinyLife_GameSpeed_Regular 'Tin
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the emotion could be lowered, or this person had no emotion modifiers of the given type
   
+<a name='TinyLife_Objects_Person_LowerEmotionModifier(TinyLife_Emotions_EmotionModifier_float_TinyLife_GameSpeed)'></a>
+## Person.LowerEmotionModifier(EmotionModifier, float, GameSpeed) Method
+Lowers the specified emotion modifier by the specified percentage.  
+This differs from [LowerEmotion(EmotionType, float, GameSpeed)](Person#TinyLife_Objects_Person_LowerEmotion(TinyLife_Emotions_EmotionType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.LowerEmotion(TinyLife.Emotions.EmotionType, float, TinyLife.GameSpeed)') in that only the specific modifier is lowered.  
+```csharp
+public bool LowerEmotionModifier(TinyLife.Emotions.EmotionModifier modifier, float percentage, TinyLife.GameSpeed speed=TinyLife.GameSpeed.Regular);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_LowerEmotionModifier(TinyLife_Emotions_EmotionModifier_float_TinyLife_GameSpeed)_modifier'></a>
+`modifier` [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')  
+The emotion modifier to lower
+  
+<a name='TinyLife_Objects_Person_LowerEmotionModifier(TinyLife_Emotions_EmotionModifier_float_TinyLife_GameSpeed)_percentage'></a>
+`percentage` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The percentage to lower the emotion by
+  
+<a name='TinyLife_Objects_Person_LowerEmotionModifier(TinyLife_Emotions_EmotionModifier_float_TinyLife_GameSpeed)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's current speed, or [Regular](GameSpeed#TinyLife_GameSpeed_Regular 'TinyLife.GameSpeed.Regular') by default
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the emotion could be lowered, or this person had no emotion modifiers of the given type
+  
 <a name='TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_)'></a>
 ## Person.OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;) Method
 Causes the given action spot of the given furniture to be marked as occupied.  
@@ -1159,6 +1228,21 @@ public void SetJob(TinyLife.Goals.JobType type);
 `type` [JobType](JobType 'TinyLife.Goals.JobType')  
 The job to start
   
+  
+<a name='TinyLife_Objects_Person_StartProject(TinyLife_Goals_Project)'></a>
+## Person.StartProject(Project) Method
+Starts a new project, adding it to the [Projects](Person#TinyLife_Objects_Person_Projects 'TinyLife.Objects.Person.Projects') list of this person  
+```csharp
+public TinyLife.Goals.Project StartProject(TinyLife.Goals.Project project);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_StartProject(TinyLife_Goals_Project)_project'></a>
+`project` [Project](Project 'TinyLife.Goals.Project')  
+The project to start
+  
+#### Returns
+[Project](Project 'TinyLife.Goals.Project')  
+The project that was passed, for chaining
   
 <a name='TinyLife_Objects_Person_StopEmoting()'></a>
 ## Person.StopEmoting() Method

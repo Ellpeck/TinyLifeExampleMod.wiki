@@ -47,10 +47,10 @@ A function that returns the passive priority of this action type.
 By default, the passive priority is 0, meaning this action will never be executed randomly.  
 The higher the passive priority, the more likely it is that this action will be invoked randomly by a person.  
 ```csharp
-public Func<Person,int> PassivePriority;
+public Func<Person,float> PassivePriority;
 ```
 #### Field Value
-[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
 <a name='TinyLife_Actions_ActionType_AiSettings_SolvedNeeds'></a>
 ## ActionType.AiSettings.SolvedNeeds Field

@@ -64,6 +64,42 @@ The second result
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 The validity of both results
   
+<a name='TinyLife_Utilities_Extensions_CloseLater(MLEM_Ui_Elements_Element)'></a>
+## Extensions.CloseLater(Element) Method
+Closes the given [MLEM.Ui.Elements.Element](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Element 'MLEM.Ui.Elements.Element'), removing it from its root, in the next frame.  
+This is useful if the element is closed early in the update loop, and the user's click has not been fully processed yet.  
+```csharp
+public static void CloseLater(this MLEM.Ui.Elements.Element element);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_CloseLater(MLEM_Ui_Elements_Element)_element'></a>
+`element` [MLEM.Ui.Elements.Element](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Element 'MLEM.Ui.Elements.Element')  
+The element to close
+  
+  
+<a name='TinyLife_Utilities_Extensions_GetChanceModifier(TinyLife_Skills_Quality)'></a>
+## Extensions.GetChanceModifier(Quality) Method
+Returns a chance modifier for the given [Quality](Quality 'TinyLife.Skills.Quality'), which is always greater than 0 and less than or equal to 1.  
+This is useful for calculating the chance of something happening based on the quality of an object.  
+The returned values are as follows:  
+[Terrible](Quality#TinyLife_Skills_Quality_Terrible 'TinyLife.Skills.Quality.Terrible'): 0.05,  
+[Good](Quality#TinyLife_Skills_Quality_Good 'TinyLife.Skills.Quality.Good'): 0.55,  
+[Great](Quality#TinyLife_Skills_Quality_Great 'TinyLife.Skills.Quality.Great'): 0.75,  
+[Perfect](Quality#TinyLife_Skills_Quality_Perfect 'TinyLife.Skills.Quality.Perfect'): 0.9,  
+[Masterpiece](Quality#TinyLife_Skills_Quality_Masterpiece 'TinyLife.Skills.Quality.Masterpiece'): 1,  
+Else: 0.4.  
+```csharp
+public static float GetChanceModifier(this TinyLife.Skills.Quality quality);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_GetChanceModifier(TinyLife_Skills_Quality)_quality'></a>
+`quality` [Quality](Quality 'TinyLife.Skills.Quality')  
+The quality to query
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The chance modifier for this quality
+  
 <a name='TinyLife_Utilities_Extensions_GetDecorativeRating(TinyLife_Skills_Quality)'></a>
 ## Extensions.GetDecorativeRating(Quality) Method
 Returns the decorative rating of an object with the given [Quality](Quality 'TinyLife.Skills.Quality').  
@@ -80,9 +116,11 @@ public static int GetDecorativeRating(this TinyLife.Skills.Quality quality);
 #### Parameters
 <a name='TinyLife_Utilities_Extensions_GetDecorativeRating(TinyLife_Skills_Quality)_quality'></a>
 `quality` [Quality](Quality 'TinyLife.Skills.Quality')  
+The quality to query
   
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The decorative rating for this quality
   
 <a name='TinyLife_Utilities_Extensions_GetDefaultTab(TinyLife_Objects_ObjectCategory)'></a>
 ## Extensions.GetDefaultTab(ObjectCategory) Method
@@ -119,17 +157,46 @@ The genealogy type's opposite
 <a name='TinyLife_Utilities_Extensions_GetPriceModifier(TinyLife_Skills_Quality)'></a>
 ## Extensions.GetPriceModifier(Quality) Method
 Returns a multiplier that an object's price should be multiplied with based on the given [Quality](Quality 'TinyLife.Skills.Quality').  
+The returned values are as follows:  
+[Terrible](Quality#TinyLife_Skills_Quality_Terrible 'TinyLife.Skills.Quality.Terrible'): 0.5,  
+[Good](Quality#TinyLife_Skills_Quality_Good 'TinyLife.Skills.Quality.Good'): 1.5,  
+[Great](Quality#TinyLife_Skills_Quality_Great 'TinyLife.Skills.Quality.Great'): 2,  
+[Perfect](Quality#TinyLife_Skills_Quality_Perfect 'TinyLife.Skills.Quality.Perfect'): 3,  
+[Masterpiece](Quality#TinyLife_Skills_Quality_Masterpiece 'TinyLife.Skills.Quality.Masterpiece'): 5,  
+Else: 1.  
 ```csharp
 public static float GetPriceModifier(this TinyLife.Skills.Quality quality);
 ```
 #### Parameters
 <a name='TinyLife_Utilities_Extensions_GetPriceModifier(TinyLife_Skills_Quality)_quality'></a>
 `quality` [Quality](Quality 'TinyLife.Skills.Quality')  
-The object's quality
+The quality to query
   
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The price modifier for the object
+  
+<a name='TinyLife_Utilities_Extensions_GetTimeSpan(MLEM_Misc_IGenericDataHolder_string)'></a>
+## Extensions.GetTimeSpan(IGenericDataHolder, string) Method
+Gets a time span from the object's generic data.  
+The time span is stored as a [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double'), which represents the amount of milliseconds that it contains.  
+```csharp
+public static System.TimeSpan GetTimeSpan(this MLEM.Misc.IGenericDataHolder holder, string name);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_GetTimeSpan(MLEM_Misc_IGenericDataHolder_string)_holder'></a>
+`holder` [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder 'MLEM.Misc.IGenericDataHolder')  
+The object holder
+  
+<a name='TinyLife_Utilities_Extensions_GetTimeSpan(MLEM_Misc_IGenericDataHolder_string)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The name of the time span to get
+  
+#### Returns
+[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The time span
+#### See Also
+- [MLEM.Misc.GenericDataHolder.GetData&lt;&gt;.String)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder.GetData--1#MLEM_Misc_GenericDataHolder_GetData__1_System_String_ 'MLEM.Misc.GenericDataHolder.GetData``1(System.String)')
   
 <a name='TinyLife_Utilities_Extensions_IsVertical(MLEM_Misc_Direction2)'></a>
 ## Extensions.IsVertical(Direction2) Method
@@ -209,6 +276,29 @@ The direction to use as the default direction, Up by default
 #### Returns
 [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
 The direction, rotated by the reference direction
+  
+<a name='TinyLife_Utilities_Extensions_SetTimeSpan(MLEM_Misc_IGenericDataHolder_string_System_TimeSpan)'></a>
+## Extensions.SetTimeSpan(IGenericDataHolder, string, TimeSpan) Method
+Sets a time span to the object's generic data.  
+The time span is stored as a [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double'), which represents the amount of milliseconds that it contains.  
+```csharp
+public static void SetTimeSpan(this MLEM.Misc.IGenericDataHolder holder, string name, System.TimeSpan value);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_SetTimeSpan(MLEM_Misc_IGenericDataHolder_string_System_TimeSpan)_holder'></a>
+`holder` [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder 'MLEM.Misc.IGenericDataHolder')  
+The object holder
+  
+<a name='TinyLife_Utilities_Extensions_SetTimeSpan(MLEM_Misc_IGenericDataHolder_string_System_TimeSpan)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The name of the time span to get
+  
+<a name='TinyLife_Utilities_Extensions_SetTimeSpan(MLEM_Misc_IGenericDataHolder_string_System_TimeSpan)_value'></a>
+`value` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The time span to set
+  
+#### See Also
+- [MLEM.Misc.GenericDataHolder.SetData(System.String,System.Object)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder.SetData#MLEM_Misc_GenericDataHolder_SetData_System_String,System_Object_ 'MLEM.Misc.GenericDataHolder.SetData(System.String,System.Object)')
   
 <a name='TinyLife_Utilities_Extensions_ToLocalizedString(TinyLife_Skills_Quality)'></a>
 ## Extensions.ToLocalizedString(Quality) Method

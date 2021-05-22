@@ -77,6 +77,27 @@ public static readonly IDictionary<string,PersonalityType> Types;
 #### Field Value
 [System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[PersonalityType](PersonalityType 'TinyLife.PersonalityType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
   
+### Properties
+<a name='TinyLife_PersonalityType_BoostedSkills'></a>
+## PersonalityType.BoostedSkills Property
+A flag of [SkillCategory](SkillCategory 'TinyLife.Skills.SkillCategory') values that represent the skills that are boosted by this personality type.  
+This value only has an effect if [BoostedSkillsModifier](PersonalityType#TinyLife_PersonalityType_BoostedSkillsModifier 'TinyLife.PersonalityType.BoostedSkillsModifier') is set as well.  
+```csharp
+public TinyLife.Skills.SkillCategory BoostedSkills { get; set; }
+```
+#### Property Value
+[SkillCategory](SkillCategory 'TinyLife.Skills.SkillCategory')
+  
+<a name='TinyLife_PersonalityType_BoostedSkillsModifier'></a>
+## PersonalityType.BoostedSkillsModifier Property
+The amount that the [BoostedSkills](PersonalityType#TinyLife_PersonalityType_BoostedSkills 'TinyLife.PersonalityType.BoostedSkills') are boosted by.  
+If this value is set to 0.1, for example, any skill gain will be multiplied by 1 + 0.1 (= 1.1).  
+```csharp
+public float BoostedSkillsModifier { get; set; }
+```
+#### Property Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
 ### Methods
 <a name='TinyLife_PersonalityType_Register(TinyLife_PersonalityType)'></a>
 ## PersonalityType.Register(PersonalityType) Method

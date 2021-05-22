@@ -98,12 +98,12 @@ For this to happen, the person that initiates the action follows the [Partner](S
 
 TalkAction is a generic social action with a set of pre-defined parameters.  
 Things like [PersonalityType](PersonalityType 'TinyLife.PersonalityType') and [TinyLife.Skills.SkillType.Charisma](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Skills.SkillType.Charisma 'TinyLife.Skills.SkillType.Charisma') automatically influence this interaction's [FriendshipGain](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_FriendshipGain 'TinyLife.Actions.TalkAction.TalkSettings.FriendshipGain') and [GoBadlyChance](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_GoBadlyChance 'TinyLife.Actions.TalkAction.TalkSettings.GoBadlyChance').  
-[Create(string, Func&lt;Person,int&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,int&gt;, TinyLife.Actions.TalkAction.TalkSettings)') should be used to create a talk action.  
+[Create(string, Func&lt;Person,float&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,float&gt;, TinyLife.Actions.TalkAction.TalkSettings)') should be used to create a talk action.  
 
 ***
 [TalkAction.TalkSettings](TalkAction_TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings')
 
-Additional settings for [TalkAction](TalkAction 'TinyLife.Actions.TalkAction'), used by [Create(string, Func&lt;Person,int&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,int&gt;, TinyLife.Actions.TalkAction.TalkSettings)')
+Additional settings for [TalkAction](TalkAction 'TinyLife.Actions.TalkAction'), used by [Create(string, Func&lt;Person,float&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,float&gt;, TinyLife.Actions.TalkAction.TalkSettings)')
 
 ***
 [TellPeopleToLeaveRoomAction](TellPeopleToLeaveRoomAction 'TinyLife.Actions.TellPeopleToLeaveRoomAction')

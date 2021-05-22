@@ -4,8 +4,11 @@
 An action variety is a modification to a [ActionType](ActionType 'TinyLife.Actions.ActionType') that represents a slightly changed version of the generic action type.  
 Action varieties are used, for example, by [TinyLife.Actions.ActionType.PrepareFood](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.PrepareFood 'TinyLife.Actions.ActionType.PrepareFood') to determine the kind of food that should be prepared.  
 ```csharp
-public struct ActionVariety
+public struct ActionVariety :
+MLEM.Misc.IGenericDataHolder
 ```
+
+Implements [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder 'MLEM.Misc.IGenericDataHolder')  
 ### Constructors
 <a name='TinyLife_Actions_ActionVariety_ActionVariety(string)'></a>
 ## ActionVariety.ActionVariety(string) Constructor
@@ -68,4 +71,102 @@ public Func<Person,int> PassivePriority;
 ```
 #### Field Value
 [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+  
+### Methods
+<a name='TinyLife_Actions_ActionVariety_CanBeExecuted(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionVariety.CanBeExecuted(ActionInfo, bool) Method
+Returns whether this action variety can be executed using the provided [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
+This returns the result of [CanExecute](ActionVariety#TinyLife_Actions_ActionVariety_CanExecute 'TinyLife.Actions.ActionVariety.CanExecute'), or [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if it is null.  
+```csharp
+public TinyLife.Actions.ActionType.CanExecuteResult CanBeExecuted(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionVariety_CanBeExecuted(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionVariety_CanBeExecuted(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action is automatic
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+Whether this variety can currently be executed
+  
+<a name='TinyLife_Actions_ActionVariety_GetData_T_(string)'></a>
+## ActionVariety.GetData&lt;T&gt;(string) Method
+Returns a piece of generic data of the given type on this object.  
+```csharp
+public T GetData<T>(string key);
+```
+#### Type parameters
+<a name='TinyLife_Actions_ActionVariety_GetData_T_(string)_T'></a>
+`T`  
+The type of the data stored
+  
+#### Parameters
+<a name='TinyLife_Actions_ActionVariety_GetData_T_(string)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The key that the data is stored by
+  
+#### Returns
+[T](ActionVariety#TinyLife_Actions_ActionVariety_GetData_T_(string)_T 'TinyLife.Actions.ActionVariety.GetData&lt;T&gt;(string).T')  
+The data, or default if it doesn't exist
+
+Implements [GetData<T>(string)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.GetData--1#MLEM_Misc_IGenericDataHolder_GetData__1_System_String_ 'MLEM.Misc.IGenericDataHolder.GetData``1(System.String)')  
+  
+<a name='TinyLife_Actions_ActionVariety_GetDataKeys()'></a>
+## ActionVariety.GetDataKeys() Method
+Returns all of the generic data that this object stores.  
+```csharp
+public System.Collections.Generic.IReadOnlyCollection<string> GetDataKeys();
+```
+#### Returns
+[System.Collections.Generic.IReadOnlyCollection&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IReadOnlyCollection-1 'System.Collections.Generic.IReadOnlyCollection`1')  
+The generic data on this object
+
+Implements [GetDataKeys()](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.GetDataKeys 'MLEM.Misc.IGenericDataHolder.GetDataKeys')  
+  
+<a name='TinyLife_Actions_ActionVariety_GetDisplayName()'></a>
+## ActionVariety.GetDisplayName() Method
+Returns the display name of this action varietiy, which is either the value returned by [DisplayName](ActionVariety#TinyLife_Actions_ActionVariety_DisplayName 'TinyLife.Actions.ActionVariety.DisplayName') or a default localized display name  
+```csharp
+public string GetDisplayName();
+```
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+This action variety's display name
+  
+<a name='TinyLife_Actions_ActionVariety_GetPassivePriority(TinyLife_Objects_Person)'></a>
+## ActionVariety.GetPassivePriority(Person) Method
+Returns the passive priority of this action variety, which is based on [PassivePriority](ActionVariety#TinyLife_Actions_ActionVariety_PassivePriority 'TinyLife.Actions.ActionVariety.PassivePriority')
+```csharp
+public int GetPassivePriority(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionVariety_GetPassivePriority(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person for whom to return the passive priority
+  
+#### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The passive priority of this action variety
+  
+<a name='TinyLife_Actions_ActionVariety_SetData(string_object)'></a>
+## ActionVariety.SetData(string, object) Method
+Store a piece of generic data on this object.  
+```csharp
+public void SetData(string key, object data);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionVariety_SetData(string_object)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The key to store the data by
+  
+<a name='TinyLife_Actions_ActionVariety_SetData(string_object)_data'></a>
+`data` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+The data to store in the object
+  
+
+Implements [SetData(string, object)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder.SetData#MLEM_Misc_IGenericDataHolder_SetData_System_String,System_Object_ 'MLEM.Misc.IGenericDataHolder.SetData(System.String,System.Object)')  
   

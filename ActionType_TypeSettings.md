@@ -122,13 +122,13 @@ public TextureRegion Texture;
 <a name='TinyLife_Actions_ActionType_TypeSettings_Varieties'></a>
 ## ActionType.TypeSettings.Varieties Field
 A set of [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety') instances that represent different versions of this action.  
-If this is set, a menu pops up (like when cooking food) that displays all of the varieties as options to the user.  
+If this is set, and a non-null collection is returned, a menu pops up (like when cooking food) that displays all of the varieties as options to the user. If the returned collection is empty, the action is treated the same as if its [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute') function returned [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden').  
 When the [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') invokes an action with a variety, it chooses a variety randomly based on its [PassivePriority](ActionVariety#TinyLife_Actions_ActionVariety_PassivePriority 'TinyLife.Actions.ActionVariety.PassivePriority')
 ```csharp
-public ActionVariety[] Varieties;
+public Func<ActionInfo,IEnumerable<ActionVariety>> Varieties;
 ```
 #### Field Value
-[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
 ### Properties
 <a name='TinyLife_Actions_ActionType_TypeSettings_Categories'></a>

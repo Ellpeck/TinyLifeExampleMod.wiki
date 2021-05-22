@@ -128,17 +128,21 @@ public bool StartedAutomatically { get; set; }
 #### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
-<a name='TinyLife_Actions_Action_Variety'></a>
-## Action.Variety Property
-The [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety') that this action was initialized with.  
-If this is null, then the underlying [ActionType](ActionType 'TinyLife.Actions.ActionType') has no varieties.  
-```csharp
-public System.Nullable<TinyLife.Actions.ActionVariety> Variety { get; set; }
-```
-#### Property Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
-  
 ### Methods
+<a name='TinyLife_Actions_Action_ApplyVariety(TinyLife_Actions_ActionVariety)'></a>
+## Action.ApplyVariety(ActionVariety) Method
+Applies the [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety') given ot this action.  
+Based on the action and the variety, a number of things can be done.  
+Note that only varieties supplied in [Varieties](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Varieties 'TinyLife.Actions.ActionType.TypeSettings.Varieties') will be passed into this method.  
+```csharp
+public virtual void ApplyVariety(TinyLife.Actions.ActionVariety variety);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_ApplyVariety(TinyLife_Actions_ActionVariety)_variety'></a>
+`variety` [ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')  
+The variety to apply
+  
+  
 <a name='TinyLife_Actions_Action_CanCancel(TinyLife_Actions_Action)'></a>
 ## Action.CanCancel(Action) Method
 Returns whether or not this action can be canceled by the given outside source.  
@@ -245,28 +249,37 @@ The action type that is returned if the need is not completed. [Active](Action_C
 [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 The appropriate completion type
   
-<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)'></a>
-## Action.CompleteInTime(TimeSpan, SkillType, float) Method
-A helper method that returns [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the given [time](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_time 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float).time') has passed.  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)'></a>
+## Action.CompleteInTime(TimeSpan, bool, SkillType, float, bool) Method
+A helper method that returns [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the given [time](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_time 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, bool, TinyLife.Skills.SkillType, float, bool).time') has passed.  
 This method makes use of [GetEfficiencyModifier(SkillType, float)](Person#TinyLife_Objects_Person_GetEfficiencyModifier(TinyLife_Skills_SkillType_float) 'TinyLife.Objects.Person.GetEfficiencyModifier(TinyLife.Skills.SkillType, float)') to return true faster or slower based on the person's current mood and skill levels.  
 ```csharp
-protected TinyLife.Actions.Action.CompletionType CompleteInTime(System.TimeSpan time, TinyLife.Skills.SkillType skill=null, float levelModifier=0.1f);
+protected TinyLife.Actions.Action.CompletionType CompleteInTime(System.TimeSpan time, bool efficiencyMatters=false, TinyLife.Skills.SkillType skill=null, float levelModifier=0.1f, bool autoOnly=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_time'></a>
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_time'></a>
 `time` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
 The (total!) amount of time after which this action should be completed
   
-<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_skill'></a>
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_efficiencyMatters'></a>
+`efficiencyMatters` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the person's efficiency modifier ([GetEfficiencyModifier(SkillType, float)](Person#TinyLife_Objects_Person_GetEfficiencyModifier(TinyLife_Skills_SkillType_float) 'TinyLife.Objects.Person.GetEfficiencyModifier(TinyLife.Skills.SkillType, float)')) should be taken into account for the total time required
+  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_skill'></a>
 `skill` [SkillType](SkillType 'TinyLife.Skills.SkillType')  
 A skill that optionally influences the completion time
   
-<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_levelModifier'></a>
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_levelModifier'></a>
 `levelModifier` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-The amount that each [skill](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_TinyLife_Skills_SkillType_float)_skill 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, TinyLife.Skills.SkillType, float).skill') level should influence the returned time by. Defaults to 0.1.
+The amount that each [skill](Action#TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_skill 'TinyLife.Actions.Action.CompleteInTime(System.TimeSpan, bool, TinyLife.Skills.SkillType, float, bool).skill') level should influence the returned time by. Defaults to 0.1.
+  
+<a name='TinyLife_Actions_Action_CompleteInTime(System_TimeSpan_bool_TinyLife_Skills_SkillType_float_bool)_autoOnly'></a>
+`autoOnly` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action should only be completed in the given amount of time if it has been [StartedAutomatically](Action#TinyLife_Actions_Action_StartedAutomatically 'TinyLife.Actions.Action.StartedAutomatically'). If both this value and [StartedAutomatically](Action#TinyLife_Actions_Action_StartedAutomatically 'TinyLife.Actions.Action.StartedAutomatically') are true, this method always returns [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active').
   
 #### Returns
 [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+[Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the time has passed, [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') otherwise
   
 <a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__int_bool)'></a>
 ## Action.FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, int, bool) Method
@@ -509,6 +522,87 @@ public virtual void OnCompleted(TinyLife.Actions.Action.CompletionType type);
 <a name='TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType)_type'></a>
 `type` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 The type that this action completed with
+  
+  
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)'></a>
+## Action.OpenPlayerPrompt(string, Predicate&lt;Panel&gt;, Action&lt;Panel&gt;, bool, Element[]) Method
+Opens a prompt for the player with the given elements, also pausing the game.  
+This behavior is used for things like the [TinyLife.Actions.ActionType.QuitJob](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.QuitJob 'TinyLife.Actions.ActionType.QuitJob') action, where a confirmation panel pops up.  
+```csharp
+protected MLEM.Ui.Elements.Group OpenPlayerPrompt(string title, System.Predicate<MLEM.Ui.Elements.Panel> canFinish, System.Action<MLEM.Ui.Elements.Panel> onFinished, bool canExit, params MLEM.Ui.Elements.Element[] children);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_title'></a>
+`title` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The title that should be displayed in the box, has to be localized if required
+  
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_canFinish'></a>
+`canFinish` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[MLEM.Ui.Elements.Panel](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Panel 'MLEM.Ui.Elements.Panel')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+A function that determines whether the Okay button can be pressed. If the function is null, no button is displayed.
+  
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_onFinished'></a>
+`onFinished` [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MLEM.Ui.Elements.Panel](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Panel 'MLEM.Ui.Elements.Panel')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')  
+A function that is called once the Okay button is pressed. Can be null.
+  
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_canExit'></a>
+`canExit` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the user can exit the window without making a decision by clicking the background
+  
+<a name='TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_children'></a>
+`children` [MLEM.Ui.Elements.Element](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Element 'MLEM.Ui.Elements.Element')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The elements that should be displayed in this prompt, along with the title and possibly the Okay button if [canFinish](Action#TinyLife_Actions_Action_OpenPlayerPrompt(string_System_Predicate_MLEM_Ui_Elements_Panel__System_Action_MLEM_Ui_Elements_Panel__bool_MLEM_Ui_Elements_Element__)_canFinish 'TinyLife.Actions.Action.OpenPlayerPrompt(string, System.Predicate&lt;MLEM.Ui.Elements.Panel&gt;, System.Action&lt;MLEM.Ui.Elements.Panel&gt;, bool, MLEM.Ui.Elements.Element[]).canFinish') is used
+  
+#### Returns
+[MLEM.Ui.Elements.Group](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Group 'MLEM.Ui.Elements.Group')  
+#### Exceptions
+[System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
+Thrown if this action was [StartedAutomatically](Action#TinyLife_Actions_Action_StartedAutomatically 'TinyLife.Actions.Action.StartedAutomatically')
+  
+<a name='TinyLife_Actions_Action_OpenTextPrompt(string_System_Action_string__System_Predicate_string__MLEM_Ui_Elements_TextField_Rule)'></a>
+## Action.OpenTextPrompt(string, Action&lt;string&gt;, Predicate&lt;string&gt;, Rule) Method
+Opens a prompt with a text box that allows the player to input a string.  
+While the prompt is open, the game will be paused.  
+```csharp
+protected void OpenTextPrompt(string title, System.Action<string> onFinished, System.Predicate<string> isNameValid=null, MLEM.Ui.Elements.TextField.Rule rule=null);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_OpenTextPrompt(string_System_Action_string__System_Predicate_string__MLEM_Ui_Elements_TextField_Rule)_title'></a>
+`title` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The text to display in the prompt
+  
+<a name='TinyLife_Actions_Action_OpenTextPrompt(string_System_Action_string__System_Predicate_string__MLEM_Ui_Elements_TextField_Rule)_onFinished'></a>
+`onFinished` [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')  
+An action that is executed when the okay button is pressed, which contains the string that was input into the text box
+  
+<a name='TinyLife_Actions_Action_OpenTextPrompt(string_System_Action_string__System_Predicate_string__MLEM_Ui_Elements_TextField_Rule)_isNameValid'></a>
+`isNameValid` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+A function that determines whether the name is valid. If this is null, all text inputs (except an empty string) will be valid.
+  
+<a name='TinyLife_Actions_Action_OpenTextPrompt(string_System_Action_string__System_Predicate_string__MLEM_Ui_Elements_TextField_Rule)_rule'></a>
+`rule` [MLEM.Ui.Elements.TextField.Rule](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.TextField.Rule 'MLEM.Ui.Elements.TextField.Rule')  
+A rule to use for the [MLEM.Ui.Elements.TextField](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.TextField 'MLEM.Ui.Elements.TextField')
+  
+  
+<a name='TinyLife_Actions_Action_OpenYesNoPrompt(string_System_Action_System_Action)'></a>
+## Action.OpenYesNoPrompt(string, Action, Action) Method
+Opens a prompt for the player that contains a yes and a no button along with some text.  
+This prompt can be used to ensure that a player selected the right option in an important decision.  
+While the prompt is open, the game will be paused.  
+```csharp
+protected void OpenYesNoPrompt(string title, System.Action onYes, System.Action onNo=null);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_OpenYesNoPrompt(string_System_Action_System_Action)_title'></a>
+`title` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The text to display in the prompt
+  
+<a name='TinyLife_Actions_Action_OpenYesNoPrompt(string_System_Action_System_Action)_onYes'></a>
+`onYes` [System.Action](https://docs.microsoft.com/en-us/dotnet/api/System.Action 'System.Action')  
+The action that should be executed when the yes button is pressed
+  
+<a name='TinyLife_Actions_Action_OpenYesNoPrompt(string_System_Action_System_Action)_onNo'></a>
+`onNo` [System.Action](https://docs.microsoft.com/en-us/dotnet/api/System.Action 'System.Action')  
+The action that should be executed when the no button is pressed
   
   
 <a name='TinyLife_Actions_Action_PutDownOrGoTo(TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType__)'></a>

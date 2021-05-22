@@ -3,7 +3,7 @@
 ## TalkAction Class
 TalkAction is a generic social action with a set of pre-defined parameters.  
 Things like [PersonalityType](PersonalityType 'TinyLife.PersonalityType') and [TinyLife.Skills.SkillType.Charisma](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Skills.SkillType.Charisma 'TinyLife.Skills.SkillType.Charisma') automatically influence this interaction's [FriendshipGain](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_FriendshipGain 'TinyLife.Actions.TalkAction.TalkSettings.FriendshipGain') and [GoBadlyChance](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_GoBadlyChance 'TinyLife.Actions.TalkAction.TalkSettings.GoBadlyChance').  
-[Create(string, Func&lt;Person,int&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,int&gt;, TinyLife.Actions.TalkAction.TalkSettings)') should be used to create a talk action.  
+[Create(string, Func&lt;Person,float&gt;, TalkSettings)](TalkAction#TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings) 'TinyLife.Actions.TalkAction.Create(string, System.Func&lt;TinyLife.Objects.Person,float&gt;, TinyLife.Actions.TalkAction.TalkSettings)') should be used to create a talk action.  
 ```csharp
 public class TalkAction : TinyLife.Actions.SocialAction
 ```
@@ -37,22 +37,22 @@ protected TinyLife.Actions.TalkAction.TalkSettings Settings { get; }
 [TalkSettings](TalkAction_TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings')
   
 ### Methods
-<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings)'></a>
-## TalkAction.Create(string, Func&lt;Person,int&gt;, TalkSettings) Method
+<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings)'></a>
+## TalkAction.Create(string, Func&lt;Person,float&gt;, TalkSettings) Method
 A helper method to create a [TalkAction](TalkAction 'TinyLife.Actions.TalkAction'), which is a very simple implementation of a [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')
 ```csharp
-public static TinyLife.Actions.ActionType.TypeSettings Create(string name, System.Func<TinyLife.Objects.Person,int> priority, TinyLife.Actions.TalkAction.TalkSettings settings);
+public static TinyLife.Actions.ActionType.TypeSettings Create(string name, System.Func<TinyLife.Objects.Person,float> priority, TinyLife.Actions.TalkAction.TalkSettings settings);
 ```
 #### Parameters
-<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings)_name'></a>
+<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name of the action
   
-<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings)_priority'></a>
-`priority` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
+<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings)_priority'></a>
+`priority` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
 The passive priority of this action
   
-<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_int__TinyLife_Actions_TalkAction_TalkSettings)_settings'></a>
+<a name='TinyLife_Actions_TalkAction_Create(string_System_Func_TinyLife_Objects_Person_float__TinyLife_Actions_TalkAction_TalkSettings)_settings'></a>
 `settings` [TalkSettings](TalkAction_TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings')  
 The additional settings for this action
   

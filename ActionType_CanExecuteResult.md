@@ -7,6 +7,10 @@ public enum ActionType.CanExecuteResult
 
 ```
 #### Fields
+<a name='TinyLife_Actions_ActionType_CanExecuteResult_BlockedByEmotionModifier'></a>
+`BlockedByEmotionModifier` 17  
+A result that should be returned if a specific [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') blocks an action  
+  
 <a name='TinyLife_Actions_ActionType_CanExecuteResult_Expired'></a>
 `Expired` 16  
 A result that should be returned if the action obejct is considered expired  
@@ -70,6 +74,10 @@ A result that should be returned if the [Household](Household 'TinyLife.World.Ho
 <a name='TinyLife_Actions_ActionType_CanExecuteResult_Valid'></a>
 `Valid` 1  
 A result that causes the action to be executable both by [PersonAi](PersonAi 'TinyLife.Objects.PersonAi') and by a player  
+  
+<a name='TinyLife_Actions_ActionType_CanExecuteResult_WaitingRequired'></a>
+`WaitingRequired` 18  
+A result that should be returned if an action has to be waited for due to a cooldown  
   
 <a name='TinyLife_Actions_ActionType_CanExecuteResult_WrongRelationshipType'></a>
 `WrongRelationshipType` 12  

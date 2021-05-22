@@ -29,7 +29,7 @@ The size, in sections, of this map
 <a name='TinyLife_World_Map_MailToSend'></a>
 ## Map.MailToSend Field
 A list of all [Mail](Mail 'TinyLife.World.Mail') that needs to be sent by a mail carrier the next morning.  
-To send mail, simply add to this list.  
+To send mail, use [SendMail(Mail)](Map#TinyLife_World_Map_SendMail(TinyLife_World_Mail) 'TinyLife.World.Map.SendMail(TinyLife.World.Mail)').  
 ```csharp
 public readonly List<Mail> MailToSend;
 ```
@@ -871,6 +871,19 @@ The wall to remove
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the wall was present on the map and could be removed
+  
+<a name='TinyLife_World_Map_SendMail(TinyLife_World_Mail)'></a>
+## Map.SendMail(Mail) Method
+Sends the specified [Mail](Mail 'TinyLife.World.Mail'), which enqueues it for delivery for the next morning.  
+This effectively adds the mail safely to the [MailToSend](Map#TinyLife_World_Map_MailToSend 'TinyLife.World.Map.MailToSend') list.  
+```csharp
+public void SendMail(TinyLife.World.Mail mail);
+```
+#### Parameters
+<a name='TinyLife_World_Map_SendMail(TinyLife_World_Mail)_mail'></a>
+`mail` [Mail](Mail 'TinyLife.World.Mail')  
+The mail to send the next morning
+  
   
 <a name='TinyLife_World_Map_SetTile(Microsoft_Xna_Framework_Point_TinyLife_World_Tile)'></a>
 ## Map.SetTile(Point, Tile) Method

@@ -151,6 +151,27 @@ public string GetDisplayName(TinyLife.Actions.ActionInfo info);
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 This action type's display name
   
+<a name='TinyLife_Actions_ActionType_GetSkillPriorityMod(TinyLife_Objects_Person_TinyLife_Skills_SkillType)'></a>
+## ActionType.GetSkillPriorityMod(Person, SkillType) Method
+Returns a modifier that can be used for [PassivePriority](ActionType_AiSettings#TinyLife_Actions_ActionType_AiSettings_PassivePriority 'TinyLife.Actions.ActionType.AiSettings.PassivePriority') if an action involves a skill building activity.  
+Actions like [TinyLife.Actions.ActionType.PracticeWriting](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.PracticeWriting 'TinyLife.Actions.ActionType.PracticeWriting') and [TinyLife.Actions.ActionType.PracticeProgramming](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.PracticeProgramming 'TinyLife.Actions.ActionType.PracticeProgramming') use this to make sure that they are only executed if [AiSkillBuilding](PerSaveOptions#TinyLife_PerSaveOptions_AiSkillBuilding 'TinyLife.PerSaveOptions.AiSkillBuilding') is enabled.  
+The modifier returned can be multiplied with a constant, default passive priority.  
+```csharp
+public static float GetSkillPriorityMod(TinyLife.Objects.Person person, TinyLife.Skills.SkillType skill);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_GetSkillPriorityMod(TinyLife_Objects_Person_TinyLife_Skills_SkillType)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to execute an action
+  
+<a name='TinyLife_Actions_ActionType_GetSkillPriorityMod(TinyLife_Objects_Person_TinyLife_Skills_SkillType)_skill'></a>
+`skill` [SkillType](SkillType 'TinyLife.Skills.SkillType')  
+The skill whose building is involved in the action
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+A modifier that is between 0 and 1, based on whether the person's personality or existing skills boost the passed skill
+  
 <a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.HasChair(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the given object is sat on a table or desk that has a chair.  
@@ -174,6 +195,7 @@ Whether or not this action is started automatically. This property is unused, bu
 ## ActionType.IsComfortable(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the person is comfortable enough to execute an action.  
 A comfortable person is one that doesn't have the [TinyLife.Emotions.EmotionType.Uncomfortable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Uncomfortable 'TinyLife.Emotions.EmotionType.Uncomfortable') or [TinyLife.Emotions.EmotionType.Sad](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Sad 'TinyLife.Emotions.EmotionType.Sad') emotions.  
+To check only for the [TinyLife.Emotions.EmotionType.Uncomfortable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Uncomfortable 'TinyLife.Emotions.EmotionType.Uncomfortable') emotion, use [IsNotUncomfortable(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_IsNotUncomfortable(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.IsNotUncomfortable(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public static TinyLife.Actions.ActionType.CanExecuteResult IsComfortable(TinyLife.Actions.ActionInfo info, bool automatic);
 ```
@@ -308,6 +330,26 @@ Whether the action is automatic (unused)
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the action object is not expired, [Expired](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Expired 'TinyLife.Actions.ActionType.CanExecuteResult.Expired') otherwise
   
+<a name='TinyLife_Actions_ActionType_IsNotUncomfortable(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.IsNotUncomfortable(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether a person is uncomfortable.  
+This method differs from [IsComfortable(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_IsComfortable(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.IsComfortable(TinyLife.Actions.ActionInfo, bool)') in that only the [TinyLife.Emotions.EmotionType.Uncomfortable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Uncomfortable 'TinyLife.Emotions.EmotionType.Uncomfortable') emotion is queried.  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult IsNotUncomfortable(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsNotUncomfortable(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_IsNotUncomfortable(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the person is not uncomfortable, else [TooUncomfortable](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_TooUncomfortable 'TinyLife.Actions.ActionType.CanExecuteResult.TooUncomfortable')
+  
 <a name='TinyLife_Actions_ActionType_IsReadyForRomance(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.IsReadyForRomance(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person') and their interaction partner are [Unrelated](GenealogyType#TinyLife_GenealogyType_Unrelated 'TinyLife.GenealogyType.Unrelated') and whether the action is executed manually or their [RomanceLevel](Relationship#TinyLife_Relationship_RomanceLevel 'TinyLife.Relationship.RomanceLevel') is higher than 0.  
@@ -343,4 +385,19 @@ The settings that the action type should have
 #### Returns
 [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 The resulting action type instance
+  
+<a name='TinyLife_Actions_ActionType_RegisterAll(System_Collections_Generic_IEnumerable_TinyLife_Actions_ActionType_TypeSettings_)'></a>
+## ActionType.RegisterAll(IEnumerable&lt;TypeSettings&gt;) Method
+A helper method that is a mass registering version of [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)')
+```csharp
+public static TinyLife.Actions.ActionType[] RegisterAll(System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionType.TypeSettings> settings);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_RegisterAll(System_Collections_Generic_IEnumerable_TinyLife_Actions_ActionType_TypeSettings_)_settings'></a>
+`settings` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+The settings that the action types should have
+  
+#### Returns
+[ActionType](ActionType 'TinyLife.Actions.ActionType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The registered action type instances
   

@@ -2,7 +2,7 @@
 ### [TinyLife.World](TinyLife_World 'TinyLife.World')
 ## Mail Class
 A class used for sending and receiving mail.  
-To add new mail to be sent to a [Household](Household 'TinyLife.World.Household'), add it to [MailToSend](Map#TinyLife_World_Map_MailToSend 'TinyLife.World.Map.MailToSend').  
+To add new mail to be sent to a [Household](Household 'TinyLife.World.Household'), use [SendMail(Mail)](Map#TinyLife_World_Map_SendMail(TinyLife_World_Mail) 'TinyLife.World.Map.SendMail(TinyLife.World.Mail)').  
 ```csharp
 public abstract class Mail : MLEM.Misc.GenericDataHolder
 ```
