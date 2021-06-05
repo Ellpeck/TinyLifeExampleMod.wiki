@@ -9,24 +9,24 @@ MLEM.Misc.IGenericDataHolder
 
 Implements [MLEM.Misc.IGenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.IGenericDataHolder 'MLEM.Misc.IGenericDataHolder')  
 ### Constructors
-<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)'></a>
-## ActionType.TypeSettings.TypeSettings(string, ObjectCategory, Func&lt;ActionType,ActionInfo,Action&gt;) Constructor
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)'></a>
+## ActionType.TypeSettings.TypeSettings(string, ObjectCategory, Type) Constructor
 Creates a new type settings instance with the given values  
 ```csharp
-public TypeSettings(string name, TinyLife.Objects.ObjectCategory context, System.Func<TinyLife.Actions.ActionType,TinyLife.Actions.ActionInfo,TinyLife.Actions.Action> construct);
+public TypeSettings(string name, TinyLife.Objects.ObjectCategory context, System.Type constructedType);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_name'></a>
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name of this action type
   
-<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_context'></a>
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)_context'></a>
 `context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on
   
-<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_construct'></a>
-`construct` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
-A function that is called in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance.
+<a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)_constructedType'></a>
+`constructedType` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+The type that is constructed in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance. If additional arguments are required, use [ConstructorArguments](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructorArguments 'TinyLife.Actions.ActionType.TypeSettings.ConstructorArguments')
   
   
 ### Fields
@@ -50,15 +50,25 @@ public CanExecuteDelegate CanExecute;
 #### Field Value
 [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
   
-<a name='TinyLife_Actions_ActionType_TypeSettings_Construct'></a>
-## ActionType.TypeSettings.Construct Field
-A function that is called in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance.  
-This should return a new instance of your custom type that extends [Action](Action 'TinyLife.Actions.Action').  
+<a name='TinyLife_Actions_ActionType_TypeSettings_ConstructedType'></a>
+## ActionType.TypeSettings.ConstructedType Field
+The type that is constructed in [Construct(ActionInfo, Nullable&lt;ActionVariety&gt;)](ActionType#TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_) 'TinyLife.Actions.ActionType.Construct(TinyLife.Actions.ActionInfo, System.Nullable&lt;TinyLife.Actions.ActionVariety&gt;)') to create a new action instance.  
+If additional arguments are required, use [ConstructorArguments](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructorArguments 'TinyLife.Actions.ActionType.TypeSettings.ConstructorArguments').  
 ```csharp
-public Func<ActionType,ActionInfo,Action> Construct;
+public Type ConstructedType;
 ```
 #### Field Value
-[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
+[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_ConstructorArguments'></a>
+## ActionType.TypeSettings.ConstructorArguments Field
+A function that can, optionally, return a set of [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') instances that should be passed to this action type's [ConstructedType](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructedType 'TinyLife.Actions.ActionType.TypeSettings.ConstructedType')'s constructor.  
+If this function is null, which is its default value, the two arguments it receives (the [ActionType](ActionType 'TinyLife.Actions.ActionType') and an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')) are passed directly to the constructor.  
+```csharp
+public Func<ActionType,ActionInfo,IEnumerable<object>> ConstructorArguments;
+```
+#### Field Value
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_Context'></a>
 ## ActionType.TypeSettings.Context Field

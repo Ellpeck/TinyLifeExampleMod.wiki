@@ -83,6 +83,14 @@ The main content panel. Add custom [BuildModeButton(string, GenericCallback, Dra
 The zoom panel that contains [ColorSelection(ColorScheme, Action&lt;int&gt;)](Tool#TinyLife_Tools_Tool_ColorSelection(TinyLife_Utilities_ColorScheme_System_Action_int_) 'TinyLife.Tools.Tool.ColorSelection(TinyLife.Utilities.ColorScheme, System.Action&lt;int&gt;)') and object previews
   
   
+<a name='TinyLife_Tools_MoveTool_Opened()'></a>
+## MoveTool.Opened() Method
+Called when this build tool is opened.  
+By default, this method initializes several settings and calls [InitBuildModeUi(Panel, Panel)](Tool#TinyLife_Tools_Tool_InitBuildModeUi(MLEM_Ui_Elements_Panel_MLEM_Ui_Elements_Panel) 'TinyLife.Tools.Tool.InitBuildModeUi(MLEM.Ui.Elements.Panel, MLEM.Ui.Elements.Panel)').  
+```csharp
+public override void Opened();
+```
+  
 <a name='TinyLife_Tools_MoveTool_ShouldHighlightSelectedObject()'></a>
 ## MoveTool.ShouldHighlightSelectedObject() Method
 Whether or not the [SelectedObject](Tool#TinyLife_Tools_Tool_SelectedObject 'TinyLife.Tools.Tool.SelectedObject') should currently have a white highlight around it.  

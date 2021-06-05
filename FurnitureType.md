@@ -322,7 +322,7 @@ Whether the category is present
   
 <a name='TinyLife_Objects_FurnitureType_Register(TinyLife_Objects_FurnitureType_TypeSettings)'></a>
 ## FurnitureType.Register(TypeSettings) Method
-Register a custom furniture type.  
+Registers a custom furniture type  
 ```csharp
 public static TinyLife.Objects.FurnitureType Register(TinyLife.Objects.FurnitureType.TypeSettings settings);
 ```
@@ -334,4 +334,19 @@ The settings to apply to the custom furniture type
 #### Returns
 [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The registered furniture type
+  
+<a name='TinyLife_Objects_FurnitureType_RegisterAll(System_Collections_Generic_IEnumerable_TinyLife_Objects_FurnitureType_TypeSettings_)'></a>
+## FurnitureType.RegisterAll(IEnumerable&lt;TypeSettings&gt;) Method
+Registers a set of custom furniture type and returns them  
+```csharp
+public static TinyLife.Objects.FurnitureType[] RegisterAll(System.Collections.Generic.IEnumerable<TinyLife.Objects.FurnitureType.TypeSettings> settings);
+```
+#### Parameters
+<a name='TinyLife_Objects_FurnitureType_RegisterAll(System_Collections_Generic_IEnumerable_TinyLife_Objects_FurnitureType_TypeSettings_)_settings'></a>
+`settings` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[TypeSettings](FurnitureType_TypeSettings 'TinyLife.Objects.FurnitureType.TypeSettings')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+The settings to apply to the custom furniture type
+  
+#### Returns
+[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+The registered furniture types
   

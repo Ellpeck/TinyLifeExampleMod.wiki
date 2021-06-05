@@ -39,7 +39,7 @@ The info to pass to the action
 <a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## UnderlyingAction.Update(GameTime, TimeSpan, GameSpeed) Method
 Updates the [Action](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Action 'TinyLife.Actions.UnderlyingAction.Action'), if it exists.  
-This action should be called in [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+This action should be called at the end of [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') or any derived methods.  
 ```csharp
 public void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
 ```

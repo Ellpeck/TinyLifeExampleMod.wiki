@@ -38,16 +38,26 @@ The map to create the furniture on
 The position that the furniture should have
   
   
-### Fields
-<a name='TinyLife_Objects_ScreenObject_ScreenContent'></a>
-## ScreenObject.ScreenContent Field
-A string representing the image that is displayed on this object's screen.  
-This field's value will have "Screen" prepended to it and all furniture [MLEM.Data.DataTextureAtlas](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Data.DataTextureAtlas 'MLEM.Data.DataTextureAtlas') instances that are registered will be searched for the image.  
-This value resets every [Draw(GameTime, SpriteBatch, Vector2, Vector2, Nullable&lt;Color&gt;, Direction2, int[], float, bool, Furniture, AbstractSpot, float, bool)](ScreenObject#TinyLife_Objects_ScreenObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color__MLEM_Misc_Direction2_int___float_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_float_bool) 'TinyLife.Objects.ScreenObject.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;, MLEM.Misc.Direction2, int[], float, bool, TinyLife.Objects.Furniture, TinyLife.Objects.AbstractSpot, float, bool)') call, so you have to set it perpetually.  
+### Properties
+<a name='TinyLife_Objects_ScreenObject_IsOn'></a>
+## ScreenObject.IsOn Property
+A property that determines whether this screen object is currently on.  
+A screen object is on if it has a current [ScreenContent](ScreenObject#TinyLife_Objects_ScreenObject_ScreenContent 'TinyLife.Objects.ScreenObject.ScreenContent').  
 ```csharp
-public string ScreenContent;
+public bool IsOn { get; }
 ```
-#### Field Value
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Objects_ScreenObject_ScreenContent'></a>
+## ScreenObject.ScreenContent Property
+The current content of this screen object's screen.  
+The screen content set here determines the texture to display on this screen object's screen.  
+To set this value, use [TurnOn(string)](ScreenObject#TinyLife_Objects_ScreenObject_TurnOn(string) 'TinyLife.Objects.ScreenObject.TurnOn(string)') and [TurnOff()](ScreenObject#TinyLife_Objects_ScreenObject_TurnOff() 'TinyLife.Objects.ScreenObject.TurnOff()').  
+```csharp
+public string ScreenContent { get; set; }
+```
+#### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
 ### Methods
@@ -112,25 +122,22 @@ A value that is added onto the calculated depth of the object
 Whether or not this item is currently being held by a [Person](Person 'TinyLife.Objects.Person')
   
   
-<a name='TinyLife_Objects_ScreenObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
-## ScreenObject.Update(GameTime, TimeSpan, GameSpeed) Method
-The update method, which is called every update frame by the underlying [Map](Map 'TinyLife.World.Map')
+<a name='TinyLife_Objects_ScreenObject_TurnOff()'></a>
+## ScreenObject.TurnOff() Method
+Turns this screen object off  
 ```csharp
-public override void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);
+public void TurnOff();
+```
+  
+<a name='TinyLife_Objects_ScreenObject_TurnOn(string)'></a>
+## ScreenObject.TurnOn(string) Method
+Turns this screen object on, setting its [ScreenContent](ScreenObject#TinyLife_Objects_ScreenObject_ScreenContent 'TinyLife.Objects.ScreenObject.ScreenContent') to the given content.  
+The screen content set here determines the texture to display on this screen object's screen.  
+```csharp
+public void TurnOn(string screenContent);
 ```
 #### Parameters
-<a name='TinyLife_Objects_ScreenObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_time'></a>
-`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
-The game's time
+<a name='TinyLife_Objects_ScreenObject_TurnOn(string)_screenContent'></a>
+`screenContent` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
-<a name='TinyLife_Objects_ScreenObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_passedInGame'></a>
-`passedInGame` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
-The amount of time that has passed since the last call
-  
-<a name='TinyLife_Objects_ScreenObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)_speed'></a>
-`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
-The game's speed
-  
-
-Implements [Update(GameTime, TimeSpan, GameSpeed)](IUpdatingObject#TinyLife_Objects_IUpdatingObject_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.IUpdatingObject.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)')  
   

@@ -46,13 +46,17 @@ public readonly HashSet<Point> Tiles;
 [System.Collections.Generic.HashSet&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')
   
 ### Methods
-<a name='TinyLife_World_Room_GetConnectedRooms()'></a>
-## Room.GetConnectedRooms() Method
+<a name='TinyLife_World_Room_GetConnectedRooms(TinyLife_Objects_Person)'></a>
+## Room.GetConnectedRooms(Person) Method
 Returns a set of [Room](Room 'TinyLife.World.Room') objects which are connected to this room.  
 A connected room is a room that is directly adjacent, and that a [Person](Person 'TinyLife.Objects.Person') can walk into through an [Opening](Opening 'TinyLife.World.Opening').  
 ```csharp
-public System.Collections.Generic.IEnumerable<TinyLife.World.Room> GetConnectedRooms();
+public System.Collections.Generic.IEnumerable<TinyLife.World.Room> GetConnectedRooms(TinyLife.Objects.Person person);
 ```
+#### Parameters
+<a name='TinyLife_World_Room_GetConnectedRooms(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+  
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Room](Room 'TinyLife.World.Room')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of connected rooms

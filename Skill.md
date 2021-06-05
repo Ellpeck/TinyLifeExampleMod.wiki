@@ -42,10 +42,20 @@ public int Level { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
+<a name='TinyLife_Skills_Skill_LevelPercentage'></a>
+## Skill.LevelPercentage Property
+The percentage of [Level](Skill#TinyLife_Skills_Skill_Level 'TinyLife.Skills.Skill.Level') out of the total [MaxLevel](SkillType#TinyLife_Skills_SkillType_MaxLevel 'TinyLife.Skills.SkillType.MaxLevel') that this skill can get to.  
+This value is always between 0 and 1.  
+```csharp
+public float LevelPercentage { get; }
+```
+#### Property Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
 <a name='TinyLife_Skills_Skill_PointPercentage'></a>
 ## Skill.PointPercentage Property
 The percentage of [PointsToNextLevel](Skill#TinyLife_Skills_Skill_PointsToNextLevel 'TinyLife.Skills.Skill.PointsToNextLevel') out of the required [GetRequiredPointsToNextLevel()](Skill#TinyLife_Skills_Skill_GetRequiredPointsToNextLevel() 'TinyLife.Skills.Skill.GetRequiredPointsToNextLevel()').  
-Obviously, this value goes between 0 and 1.  
+This value is always between 0 and 1.  
 ```csharp
 public float PointPercentage { get; }
 ```

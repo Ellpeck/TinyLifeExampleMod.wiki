@@ -122,44 +122,48 @@ The wall that this opening will be slotted into
 [Opening](Opening 'TinyLife.World.Opening')  
 A new opening instance based on this type
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
-## OpeningType.Draw(GameTime, SpriteBatch, Vector2, bool, float, float, int, Nullable&lt;Color&gt;) Method
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)'></a>
+## OpeningType.Draw(GameTime, SpriteBatch, Vector2, bool, float, float, int, Nullable&lt;Color&gt;, Point) Method
 Draws this opening in a wall  
 ```csharp
-public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, bool vertical, float scale, float depth, int color, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor);
+public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos, bool vertical, float scale, float depth, int color, System.Nullable<Microsoft.Xna.Framework.Color> overrideColor, Microsoft.Xna.Framework.Point textureOffset=default(Microsoft.Xna.Framework.Point));
 ```
 #### Parameters
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_time'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_time'></a>
 `time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
 The game's time
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_batch'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_batch'></a>
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch to render with
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_drawPos'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_drawPos'></a>
 `drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position, in screen space, to draw at
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_vertical'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_vertical'></a>
 `vertical` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the underlying wall is vertical
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_scale'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The scale to render with
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_depth'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_depth'></a>
 `depth` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The depth to use for rendering
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_color'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_color'></a>
 `color` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The color index that should be used for rendering
   
-<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color_)_overrideColor'></a>
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_overrideColor'></a>
 `overrideColor` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 A color that this object should be rendered with, instead of its default color
+  
+<a name='TinyLife_World_OpeningType_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_bool_float_float_int_System_Nullable_Microsoft_Xna_Framework_Color__Microsoft_Xna_Framework_Point)_textureOffset'></a>
+`textureOffset` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+An offset that should be applied to the texture region. This value is multiplied with the texture region's size.
   
   
 <a name='TinyLife_World_OpeningType_DrawUi(MLEM_Ui_Elements_Element_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_GameTime_int_float)'></a>

@@ -198,6 +198,29 @@ The time span
 #### See Also
 - [MLEM.Misc.GenericDataHolder.GetData&lt;&gt;.String)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder.GetData--1#MLEM_Misc_GenericDataHolder_GetData__1_System_String_ 'MLEM.Misc.GenericDataHolder.GetData``1(System.String)')
   
+<a name='TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)'></a>
+## Extensions.IsLockedFor(LockType, Person, Lot) Method
+Returns whether the given [LockType](LockType 'TinyLife.World.LockType') is considered "locked" for the given [Person](Person 'TinyLife.Objects.Person') on the given [Lot](Lot 'TinyLife.World.Lot')
+```csharp
+public static bool IsLockedFor(this TinyLife.World.LockType type, TinyLife.Objects.Person person, TinyLife.World.Lot lot);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)_type'></a>
+`type` [LockType](LockType 'TinyLife.World.LockType')  
+The lock type to query
+  
+<a name='TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to query
+  
+<a name='TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)_lot'></a>
+`lot` [Lot](Lot 'TinyLife.World.Lot')  
+The lot that the object locked with the given [type](Extensions#TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)_type 'TinyLife.Utilities.Extensions.IsLockedFor(TinyLife.World.LockType, TinyLife.Objects.Person, TinyLife.World.Lot).type') is on
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the lock type is considered locked for the person
+  
 <a name='TinyLife_Utilities_Extensions_IsVertical(MLEM_Misc_Direction2)'></a>
 ## Extensions.IsVertical(Direction2) Method
 Returns whether the passed direction is considered vertical.  

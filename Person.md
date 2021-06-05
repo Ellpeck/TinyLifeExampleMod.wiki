@@ -89,6 +89,17 @@ public string FirstName;
 #### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
+<a name='TinyLife_Objects_Person_HeldObjectRotation'></a>
+## Person.HeldObjectRotation Field
+The rotation that the [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') should assume in this person's hand.  
+If this value is set to null, the held object's rotation will be set to the person's [Rotation](Person#TinyLife_Objects_Person_Rotation 'TinyLife.Objects.Person.Rotation').  
+Note that this value is not saved to disk, and is reset to null every [Update(GameTime, TimeSpan, GameSpeed)](Person#TinyLife_Objects_Person_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.Person.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame.  
+```csharp
+public Nullable<Direction2> HeldObjectRotation;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
 <a name='TinyLife_Objects_Person_LastBedSleptIn'></a>
 ## Person.LastBedSleptIn Field
 The id of the last bed [Furniture](Furniture 'TinyLife.Objects.Furniture') that this person has slept in, or [System.Guid.Empty](https://docs.microsoft.com/en-us/dotnet/api/System.Guid.Empty 'System.Guid.Empty') if no such bed exists  
@@ -116,6 +127,15 @@ public Instance LotEmployment;
 ```
 #### Field Value
 [Instance](LotEmployment_Instance 'TinyLife.World.LotEmployment.Instance')
+  
+<a name='TinyLife_Objects_Person_MaxRecentActionsAmount'></a>
+## Person.MaxRecentActionsAmount Field
+The maximum amount of recent actions that is stored in [RecentActions](Person#TinyLife_Objects_Person_RecentActions 'TinyLife.Objects.Person.RecentActions')
+```csharp
+public const int MaxRecentActionsAmount = 30;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
 <a name='TinyLife_Objects_Person_Needs'></a>
 ## Person.Needs Field
@@ -157,6 +177,17 @@ public readonly List<Project> Projects;
 #### Field Value
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Project](Project 'TinyLife.Goals.Project')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
   
+<a name='TinyLife_Objects_Person_RecentActions'></a>
+## Person.RecentActions Field
+The [ActionType](ActionType 'TinyLife.Actions.ActionType') of actions that this person has done recently, in order that they have been done in.  
+Note that the size of this list never exceeds [MaxRecentActionsAmount](Person#TinyLife_Objects_Person_MaxRecentActionsAmount 'TinyLife.Objects.Person.MaxRecentActionsAmount').  
+Completed actions are added to this queue automatically.  
+```csharp
+public readonly List<ActionType> RecentActions;
+```
+#### Field Value
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+  
 <a name='TinyLife_Objects_Person_Relationships'></a>
 ## Person.Relationships Field
 This person's [Relationship](Relationship 'TinyLife.Relationship') data.  
@@ -166,15 +197,6 @@ public readonly List<Relationship> Relationships;
 ```
 #### Field Value
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Relationship](Relationship 'TinyLife.Relationship')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
-  
-<a name='TinyLife_Objects_Person_Rotation'></a>
-## Person.Rotation Field
-The [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') that this person is currently facing in  
-```csharp
-public Direction2 Rotation;
-```
-#### Field Value
-[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')
   
 <a name='TinyLife_Objects_Person_Skills'></a>
 ## Person.Skills Field
@@ -219,7 +241,7 @@ public System.Collections.Generic.IEnumerable<TinyLife.Actions.Action> AllAction
 <a name='TinyLife_Objects_Person_CurrentEmote'></a>
 ## Person.CurrentEmote Property
 The [Emote](Emote 'TinyLife.Actions.Emote') that this person is currently displaying.  
-Use [DisplayEmote(EmoteCategory)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory)') to modify this property.  
+Use [DisplayEmote(EmoteCategory, float, float)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory, float, float)') to modify this property.  
 ```csharp
 public TinyLife.Actions.Emote CurrentEmote { get; set; }
 ```
@@ -257,7 +279,7 @@ public Microsoft.Xna.Framework.Point DrawSize { get; }
 <a name='TinyLife_Objects_Person_EmoteTime'></a>
 ## Person.EmoteTime Property
 The amount of time left for displaying [CurrentEmote](Person#TinyLife_Objects_Person_CurrentEmote 'TinyLife.Objects.Person.CurrentEmote').  
-Use [DisplayEmote(EmoteCategory)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory)') to modify this property.  
+Use [DisplayEmote(EmoteCategory, float, float)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory, float, float)') to modify this property.  
 ```csharp
 public System.TimeSpan EmoteTime { get; set; }
 ```
@@ -382,6 +404,15 @@ public TinyLife.Objects.Furniture OccupiedFurniture { get; set; }
 #### Property Value
 [Furniture](Furniture 'TinyLife.Objects.Furniture')
   
+<a name='TinyLife_Objects_Person_Rotation'></a>
+## Person.Rotation Property
+The [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') that this person is currently facing in  
+```csharp
+public MLEM.Misc.Direction2 Rotation { get; set; }
+```
+#### Property Value
+[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')
+  
 <a name='TinyLife_Objects_Person_VisualPosition'></a>
 ## Person.VisualPosition Property
 The visual position of this person, which is influenced by their [Position](MapObject#TinyLife_Objects_MapObject_Position 'TinyLife.Objects.MapObject.Position') and a visual override that can be set using [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)').  
@@ -440,30 +471,6 @@ Whether to cancel the action even if [CanCancel(Action)](Action#TinyLife_Actions
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the action could be canceled successfully
-  
-<a name='TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)'></a>
-## Person.CanWalkHere(Map, Point, Point) Method
-Returns whether a [Person](Person 'TinyLife.Objects.Person') can walk between the [currPos](Person#TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos 'TinyLife.Objects.Person.CanWalkHere(TinyLife.World.Map, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).currPos') and the [nextPos](Person#TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos 'TinyLife.Objects.Person.CanWalkHere(TinyLife.World.Map, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).nextPos').  
-Note that, since method does not do any pathfinding, the two positions passed have to be adjacent or directly diagonal to each other.  
-```csharp
-public static bool CanWalkHere(TinyLife.World.Map map, Microsoft.Xna.Framework.Point currPos, Microsoft.Xna.Framework.Point nextPos);
-```
-#### Parameters
-<a name='TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_map'></a>
-`map` [Map](Map 'TinyLife.World.Map')  
-The map
-  
-<a name='TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos'></a>
-`currPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
-The current position
-  
-<a name='TinyLife_Objects_Person_CanWalkHere(TinyLife_World_Map_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos'></a>
-`nextPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
-The position that should be walked to
-  
-#### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether there is an obstruction (false) or the person can walk there (true)
   
 <a name='TinyLife_Objects_Person_ChangeFriendship(TinyLife_Objects_Person_float)'></a>
 ## Person.ChangeFriendship(Person, float) Method
@@ -537,16 +544,24 @@ The reason for this person's death
 Whether or not to create a gravestone
   
   
-<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory)'></a>
-## Person.DisplayEmote(EmoteCategory) Method
+<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float)'></a>
+## Person.DisplayEmote(EmoteCategory, float, float) Method
 Causes this person to display a [Emote](Emote 'TinyLife.Actions.Emote') over its head for 1 to 3 seconds  
 ```csharp
-public void DisplayEmote(TinyLife.Actions.EmoteCategory possibleCategories);
+public void DisplayEmote(TinyLife.Actions.EmoteCategory possibleCategories, float minimumSeconds=1f, float maximumSeconds=3f);
 ```
 #### Parameters
-<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory)_possibleCategories'></a>
+<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float)_possibleCategories'></a>
 `possibleCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
 A combined flag that represents the categories to pick emotes from
+  
+<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float)_minimumSeconds'></a>
+`minimumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The minimum amount of real-time seconds that the emote should be displayed for, or 1 by default
+  
+<a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float)_maximumSeconds'></a>
+`maximumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The maximum amount of real-time seconds that the emote should be displayed for, or 3 by default
   
   
 <a name='TinyLife_Objects_Person_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
@@ -724,28 +739,35 @@ The amount that each [skill](Person#TinyLife_Objects_Person_GetEfficiencyModifie
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The person's efficiency, which is a value close to or equal to 1
   
-<a name='TinyLife_Objects_Person_GetFreeTalkingSpot(TinyLife_Objects_Person)'></a>
-## Person.GetFreeTalkingSpot(Person) Method
-Returns an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for a location that this person can be talked to from.  
-This method returns the best possible location from [GetFreeTalkingSpots()](Person#TinyLife_Objects_Person_GetFreeTalkingSpots() 'TinyLife.Objects.Person.GetFreeTalkingSpots()') as an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
+<a name='TinyLife_Objects_Person_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)'></a>
+## Person.GetFreeActionSpotInfo(Person, ObjectCategory) Method
+Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
 ```csharp
-public TinyLife.Actions.ActionInfo GetFreeTalkingSpot(TinyLife.Objects.Person personComingToMe);
+public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
 ```
 #### Parameters
-<a name='TinyLife_Objects_Person_GetFreeTalkingSpot(TinyLife_Objects_Person)_personComingToMe'></a>
-`personComingToMe` [Person](Person 'TinyLife.Objects.Person')  
-The person that wants to talk to this person
+<a name='TinyLife_Objects_Person_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to query free action spots for
+  
+<a name='TinyLife_Objects_Person_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_context'></a>
+`context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The object category that this action spot needs to have
   
 #### Returns
 [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
-An action info representing a free talking spot, or null if there is none
+The first free action spot as an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')
   
-<a name='TinyLife_Objects_Person_GetFreeTalkingSpots()'></a>
-## Person.GetFreeTalkingSpots() Method
+<a name='TinyLife_Objects_Person_GetFreeTalkingSpots(TinyLife_Objects_Person)'></a>
+## Person.GetFreeTalkingSpots(Person) Method
 Returns a set of locations, in world space, that this person can be talked to from while standing in its current location  
 ```csharp
-public System.Collections.Generic.IEnumerable<Microsoft.Xna.Framework.Vector2> GetFreeTalkingSpots();
+public System.Collections.Generic.IEnumerable<Microsoft.Xna.Framework.Vector2> GetFreeTalkingSpots(TinyLife.Objects.Person person);
 ```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetFreeTalkingSpots(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+  
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of free talking spots
@@ -827,6 +849,23 @@ The type of need that should be returned
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 This person's need percentage
+  
+<a name='TinyLife_Objects_Person_GetPassiveActionPriority(TinyLife_Actions_ActionType)'></a>
+## Person.GetPassiveActionPriority(ActionType) Method
+Returns the passive priority for the given [ActionType](ActionType 'TinyLife.Actions.ActionType').  
+This method evaluates the action's own [PassivePriority](ActionType_AiSettings#TinyLife_Actions_ActionType_AiSettings_PassivePriority 'TinyLife.Actions.ActionType.AiSettings.PassivePriority') and adds additional factors like [TinyLife.PersonalityType.Extroverted](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.PersonalityType.Extroverted 'TinyLife.PersonalityType.Extroverted') and [TinyLife.PersonalityType.Introverted](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.PersonalityType.Introverted 'TinyLife.PersonalityType.Introverted') modifiers for social actions.  
+You can use [OnGetPassiveActionPriority](Person#TinyLife_Objects_Person_OnGetPassiveActionPriority 'TinyLife.Objects.Person.OnGetPassiveActionPriority') to change the return value of this method.  
+```csharp
+public float GetPassiveActionPriority(TinyLife.Actions.ActionType type);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetPassiveActionPriority(TinyLife_Actions_ActionType)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type of action to get the passive priority for
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The action's passive priority
   
 <a name='TinyLife_Objects_Person_GetProject(string_string)'></a>
 ## Person.GetProject(string, string) Method
@@ -1349,6 +1388,17 @@ public event OnGetEfficiencyModifier;
 ```
 #### Event Type
 [EfficiencyModifierDelegate(SkillType, float, float)](Person_EfficiencyModifierDelegate(SkillType_float_float) 'TinyLife.Objects.Person.EfficiencyModifierDelegate(TinyLife.Skills.SkillType, float, float)')
+  
+<a name='TinyLife_Objects_Person_OnGetPassiveActionPriority'></a>
+## Person.OnGetPassiveActionPriority Event
+An event that is invoked at the end of [GetPassiveActionPriority(ActionType)](Person#TinyLife_Objects_Person_GetPassiveActionPriority(TinyLife_Actions_ActionType) 'TinyLife.Objects.Person.GetPassiveActionPriority(TinyLife.Actions.ActionType)'), after the default action priority is evaulated.  
+This event can be used to change the action priority based on additional mod factors.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnGetPassiveActionPriority;
+```
+#### Event Type
+[PassiveActionPriorityDelegate(ActionType, float)](Person_PassiveActionPriorityDelegate(ActionType_float) 'TinyLife.Objects.Person.PassiveActionPriorityDelegate(TinyLife.Actions.ActionType, float)')
   
 <a name='TinyLife_Objects_Person_OnGetWalkSpeed'></a>
 ## Person.OnGetWalkSpeed Event

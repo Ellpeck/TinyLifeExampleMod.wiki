@@ -33,6 +33,15 @@ public static readonly WallMode[] DisplayModes;
 #### Field Value
 [WallMode](WallMode 'TinyLife.World.WallMode')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
+<a name='TinyLife_World_Wall_IsStatic'></a>
+## Wall.IsStatic Field
+A field that is true for objects that are part of the exported base map that the current map is created from  
+```csharp
+public bool IsStatic;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='TinyLife_World_Wall_Positions'></a>
 ## Wall.Positions Field
 The two positions that this wall is placed in.  
@@ -139,6 +148,22 @@ public TinyLife.World.WallMode GetDisplayMode();
 #### Returns
 [WallMode](WallMode 'TinyLife.World.WallMode')  
 The wall mode
+  
+<a name='TinyLife_World_Wall_GetFreeActionSpotInfo(TinyLife_Objects_Person)'></a>
+## Wall.GetFreeActionSpotInfo(Person) Method
+Returns an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') that contains this wall and the first free position on either of its sides  
+If an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') is already present in a situation, [ToFreeActionSpot(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.ToFreeActionSpot(TinyLife.Objects.ObjectCategory)') should be used instead of this method.  
+```csharp
+public TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_World_Wall_GetFreeActionSpotInfo(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to return the action spot info for
+  
+#### Returns
+[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+A free action spot info, or null if there is no free spot
   
 <a name='TinyLife_World_Wall_GetIndexForCamera()'></a>
 ## Wall.GetIndexForCamera() Method

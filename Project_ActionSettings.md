@@ -6,28 +6,28 @@ A struct that represents a set of settings for [CreateActions(ActionSettings)](P
 public struct Project.ActionSettings
 ```
 ### Constructors
-<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)'></a>
-## Project.ActionSettings.ActionSettings(string, ObjectCategory, string, Func&lt;ActionType,ActionInfo,Action&gt;) Constructor
+<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Type)'></a>
+## Project.ActionSettings.ActionSettings(string, ObjectCategory, string, Type) Constructor
 Constructs new action settings with the given default values  
 ```csharp
-public ActionSettings(string name, TinyLife.Objects.ObjectCategory context, string type, System.Func<TinyLife.Actions.ActionType,TinyLife.Actions.ActionInfo,TinyLife.Actions.Action> construct);
+public ActionSettings(string name, TinyLife.Objects.ObjectCategory context, string type, System.Type constructedType);
 ```
 #### Parameters
-<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_name'></a>
+<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Type)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The basic name for the actions
   
-<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_context'></a>
+<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Type)_context'></a>
 `context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The context for the actions
   
-<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_type'></a>
+<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Type)_type'></a>
 `type` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The type of project that these actions should relate to
   
-<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Func_TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_TinyLife_Actions_Action_)_construct'></a>
-`construct` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
-A function used to construct the start and continue actions
+<a name='TinyLife_Goals_Project_ActionSettings_ActionSettings(string_TinyLife_Objects_ObjectCategory_string_System_Type)_constructedType'></a>
+`constructedType` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+The type that should be constructed for the start and continue actions
   
   
 ### Fields
@@ -49,24 +49,24 @@ public CanExecuteDelegate CanExecute;
 #### Field Value
 [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
   
-<a name='TinyLife_Goals_Project_ActionSettings_Construct'></a>
-## Project.ActionSettings.Construct Field
+<a name='TinyLife_Goals_Project_ActionSettings_ConstructedType'></a>
+## Project.ActionSettings.ConstructedType Field
 The function that is executed to construct the start and continue actions  
 ```csharp
-public Func<ActionType,ActionInfo,Action> Construct;
+public Type ConstructedType;
 ```
 #### Field Value
-[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
+[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
   
-<a name='TinyLife_Goals_Project_ActionSettings_ConstructScrap'></a>
-## Project.ActionSettings.ConstructScrap Field
+<a name='TinyLife_Goals_Project_ActionSettings_ConstructedTypeScrap'></a>
+## Project.ActionSettings.ConstructedTypeScrap Field
 The function that is used to construct the scrap action.  
 If this is null, projects will not be scrappable using these actions.  
 ```csharp
-public Func<ActionType,ActionInfo,Action> ConstructScrap;
+public Type ConstructedTypeScrap;
 ```
 #### Field Value
-[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionType](ActionType 'TinyLife.Actions.ActionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')
+[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
   
 <a name='TinyLife_Goals_Project_ActionSettings_Context'></a>
 ## Project.ActionSettings.Context Field

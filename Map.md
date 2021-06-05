@@ -198,6 +198,31 @@ Whether rooms should be re-calculated. Defaults to true.
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the wall could be added successfully
   
+<a name='TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)'></a>
+## Map.CanWalkBetween(Person, Point, Point) Method
+Returns whether the given person can walk between the two given positions.  
+Internally, this method only queries whether [GetPathCost(Person, Point, Point)](Map#TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point) 'TinyLife.World.Map.GetPathCost(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)') is lower than [MLEM.Pathfinding.AStar&lt;&gt;.InfiniteCost](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Pathfinding.AStar-1.InfiniteCost 'MLEM.Pathfinding.AStar`1.InfiniteCost').  
+Note that, for this method to return a proper result, [nextPos](Map#TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos 'TinyLife.World.Map.CanWalkBetween(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).nextPos') has to be directly or diagonally adjacent to [currPos](Map#TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos 'TinyLife.World.Map.CanWalkBetween(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).currPos').  
+```csharp
+public bool CanWalkBetween(TinyLife.Objects.Person person, Microsoft.Xna.Framework.Point currPos, Microsoft.Xna.Framework.Point nextPos);
+```
+#### Parameters
+<a name='TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to get the path cost for
+  
+<a name='TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos'></a>
+`currPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The current position
+  
+<a name='TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos'></a>
+`nextPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The next, neighboring position
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the two locations can be walked between
+  
 <a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool)'></a>
 ## Map.Draw(GameTime, SpriteBatch, bool) Method
 Draws this map and all of its objects.  
@@ -270,7 +295,7 @@ The closest exit road
 ## Map.GetClosestRoad(Point, int) Method
 Returns the clost road marker to the given position, keeping the given radius in mind.  
 ```csharp
-public Microsoft.Xna.Framework.Point GetClosestRoad(Microsoft.Xna.Framework.Point pos, int radius);
+public System.Nullable<Microsoft.Xna.Framework.Point> GetClosestRoad(Microsoft.Xna.Framework.Point pos, int radius);
 ```
 #### Parameters
 <a name='TinyLife_World_Map_GetClosestRoad(Microsoft_Xna_Framework_Point_int)_pos'></a>
@@ -282,7 +307,7 @@ The position to find the closest road to
 The radius, in tiles, to search for roads in
   
 #### Returns
-[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The closest road point
   
 <a name='TinyLife_World_Map_GetClosestSidewalk(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Vector2)'></a>
@@ -291,7 +316,7 @@ Returns the closest sidewalk position to the given road position.
 A sidewalk is a tile whose name starts with "Concrete" that is [RoadRadius](Map#TinyLife_World_Map_RoadRadius 'TinyLife.World.Map.RoadRadius')+1 tiles away from the road marker.  
 Note that the road position must have [IsRoad(Point)](Map#TinyLife_World_Map_IsRoad(Microsoft_Xna_Framework_Point) 'TinyLife.World.Map.IsRoad(Microsoft.Xna.Framework.Point)') return true for it.  
 ```csharp
-public Microsoft.Xna.Framework.Point GetClosestSidewalk(Microsoft.Xna.Framework.Point road, Microsoft.Xna.Framework.Vector2 pos);
+public System.Nullable<Microsoft.Xna.Framework.Point> GetClosestSidewalk(Microsoft.Xna.Framework.Point road, Microsoft.Xna.Framework.Vector2 pos);
 ```
 #### Parameters
 <a name='TinyLife_World_Map_GetClosestSidewalk(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Vector2)_road'></a>
@@ -303,7 +328,7 @@ The road marker
 The position to which the distance should be shortest
   
 #### Returns
-[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The closest sidewalk position
   
 <a name='TinyLife_World_Map_GetDeadPerson(System_Guid)'></a>
@@ -479,19 +504,23 @@ The area, in tile coordinates
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](Map#TinyLife_World_Map_GetObjects_T_(MLEM_Misc_RectangleF)_T 'TinyLife.World.Map.GetObjects&lt;T&gt;(MLEM.Misc.RectangleF).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of objects that match the criteria
   
-<a name='TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)'></a>
-## Map.GetPathCost(Point, Point) Method
+<a name='TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)'></a>
+## Map.GetPathCost(Person, Point, Point) Method
 Returns the cost to pathfind from the given current position to the given next position.  
-Note that, for this method to return a proper result, [nextPos](Map#TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos 'TinyLife.World.Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).nextPos') has to be directly or diagonally adjacent to [currPos](Map#TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos 'TinyLife.World.Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).currPos').  
+Note that, for this method to return a proper result, [nextPos](Map#TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos 'TinyLife.World.Map.GetPathCost(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).nextPos') has to be directly or diagonally adjacent to [currPos](Map#TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos 'TinyLife.World.Map.GetPathCost(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point).currPos').  
 ```csharp
-public float GetPathCost(Microsoft.Xna.Framework.Point currPos, Microsoft.Xna.Framework.Point nextPos);
+public float GetPathCost(TinyLife.Objects.Person person, Microsoft.Xna.Framework.Point currPos, Microsoft.Xna.Framework.Point nextPos);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos'></a>
+<a name='TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to get the path cost for
+  
+<a name='TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_currPos'></a>
 `currPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
 The current position
   
-<a name='TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos'></a>
+<a name='TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)_nextPos'></a>
 `nextPos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
 The next, neighboring position
   
@@ -731,7 +760,7 @@ The static map that was loaded
 <a name='TinyLife_World_Map_MarkDirtyForPathfinding(Microsoft_Xna_Framework_Point)'></a>
 ## Map.MarkDirtyForPathfinding(Point) Method
 Marks the given position dirty for pathfinding purposes.  
-When a path is found again close to this position, its cost ([GetPathCost(Point, Point)](Map#TinyLife_World_Map_GetPathCost(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point) 'TinyLife.World.Map.GetPathCost(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)')) will be re-calculated.  
+When a path is found again close to this position, its cost ([GetPathCost(Person, Point, Point)](Map#TinyLife_World_Map_GetPathCost(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point) 'TinyLife.World.Map.GetPathCost(TinyLife.Objects.Person, Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Point)')) will be re-calculated.  
 This method is called by [Furniture](Furniture 'TinyLife.Objects.Furniture') when it is placed for removed.  
 ```csharp
 public void MarkDirtyForPathfinding(Microsoft.Xna.Framework.Point pos);

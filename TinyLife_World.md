@@ -96,6 +96,12 @@ A roof is an object on a [Map](Map 'TinyLife.World.Map') that is on a higher lev
 A room is an area on a [Map](Room#TinyLife_World_Room_Map 'TinyLife.World.Room.Map') that is surrounded by [Wall](Wall 'TinyLife.World.Wall') objects  
 
 ***
+[SwingingDoor](SwingingDoor 'TinyLife.World.SwingingDoor')
+
+An opening is some sort of extrusion in a [Wall](Wall 'TinyLife.World.Wall'), like a window or a door.  
+Openings are created from their underlying [OpeningType](OpeningType 'TinyLife.World.OpeningType').  
+
+***
 [Tile](Tile 'TinyLife.World.Tile')
 
 A tile is an object on a [Map](Map 'TinyLife.World.Map') that represents the covering of the ground (or the ground itself)  
@@ -118,6 +124,12 @@ To register custom wallpapers, use [Register(string, int, UniformTextureAtlas, P
 A priced object is an object that has a floating point price value attached to it.  
 In the world of Tiny Life, prices are written as "tiny bucks", but they don't necessarily resemble the prices of the American dollar.  
 ### Enums
+
+***
+[LockType](LockType 'TinyLife.World.LockType')
+
+A flags enumeration that determines which groups of people a [SwingingDoor](SwingingDoor 'TinyLife.World.SwingingDoor') is locked for.  
+Use [IsLockedFor(LockType, Person, Lot)](Extensions#TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot) 'TinyLife.Utilities.Extensions.IsLockedFor(TinyLife.World.LockType, TinyLife.Objects.Person, TinyLife.World.Lot)') to determine whether a combined lock type flag is locked for a given person.  
 
 ***
 [RoofType](RoofType 'TinyLife.World.RoofType')

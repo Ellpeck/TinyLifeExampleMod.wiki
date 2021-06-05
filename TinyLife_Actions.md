@@ -19,7 +19,7 @@ An action info is a set of information that is required to execute an action
 [ActionType](ActionType 'TinyLife.Actions.ActionType')
 
 Action types are blueprints for [Action](Action 'TinyLife.Actions.Action') instances which can be registered using [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)').  
-An action type contains information about its action and can create an instance using [Construct](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Construct 'TinyLife.Actions.ActionType.TypeSettings.Construct').  
+An action type contains information about its action and can create an instance using [ConstructedType](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructedType 'TinyLife.Actions.ActionType.TypeSettings.ConstructedType').  
 
 ***
 [ComputerAction](ComputerAction 'TinyLife.Actions.ComputerAction')
@@ -124,6 +124,12 @@ Note that, when using this class, [Update(GameTime, TimeSpan, GameSpeed)](Underl
 
 A pathfinding action is an action that first finds a path and then allows that path to be traversed.  
 The pathfinding is done using [MLEM.Pathfinding.AStar2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Pathfinding.AStar2 'MLEM.Pathfinding.AStar2').  
+
+***
+[WatchTvAction](WatchTvAction 'TinyLife.Actions.WatchTvAction')
+
+A multi action is an action that can have different actions executed before and/or after itself.  
+This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
 ### Structs
 
 ***
@@ -157,6 +163,11 @@ An enumeration that represents whether or not an action can be executed. This is
 [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')
 
 A flag enumeration that represents the types of [Emote](Emote 'TinyLife.Actions.Emote') that are available  
+
+***
+[WatchTvAction.Channel](WatchTvAction_Channel 'TinyLife.Actions.WatchTvAction.Channel')
+
+An enumeration that represents channels that a tv can display in [WatchTvAction](WatchTvAction 'TinyLife.Actions.WatchTvAction')
 ### Delegates
 
 ***

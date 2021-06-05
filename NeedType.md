@@ -9,30 +9,30 @@ public class NeedType
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; NeedType  
 ### Constructors
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)'></a>
-## NeedType.NeedType(string, float, Func&lt;Person,ActionType&gt;, Func&lt;Person,TimeSpan&gt;, float) Constructor
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)'></a>
+## NeedType.NeedType(string, Func&lt;Person,float&gt;, Func&lt;Person,ActionType&gt;, Func&lt;Person,TimeSpan&gt;, float) Constructor
 Instantiates a new need type with the given settings  
 ```csharp
-public NeedType(string name, float passiveReduction, System.Func<TinyLife.Objects.Person,TinyLife.Actions.ActionType> needLowAction=null, System.Func<TinyLife.Objects.Person,System.TimeSpan> needLowTime=null, float solveImportance=0f);
+public NeedType(string name, System.Func<TinyLife.Objects.Person,float> passiveReduction, System.Func<TinyLife.Objects.Person,TinyLife.Actions.ActionType> needLowAction=null, System.Func<TinyLife.Objects.Person,System.TimeSpan> needLowTime=null, float solveImportance=0f);
 ```
 #### Parameters
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_name'></a>
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name of this need
   
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_passiveReduction'></a>
-`passiveReduction` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_passiveReduction'></a>
+`passiveReduction` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
 The amount that this need instance's [Value](Need#TinyLife_Need_Value 'TinyLife.Need.Value') is reduced by automatically every update frame
   
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowAction'></a>
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowAction'></a>
 `needLowAction` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[ActionType](ActionType 'TinyLife.Actions.ActionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
 The action that is executed when this need's value is very low
   
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowTime'></a>
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowTime'></a>
 `needLowTime` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
-The amount of in-game time until [needLowAction](NeedType#TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowAction 'TinyLife.NeedType.NeedType(string, float, System.Func&lt;TinyLife.Objects.Person,TinyLife.Actions.ActionType&gt;, System.Func&lt;TinyLife.Objects.Person,System.TimeSpan&gt;, float).needLowAction') is enqueued
+The amount of in-game time until [needLowAction](NeedType#TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_needLowAction 'TinyLife.NeedType.NeedType(string, System.Func&lt;TinyLife.Objects.Person,float&gt;, System.Func&lt;TinyLife.Objects.Person,TinyLife.Actions.ActionType&gt;, System.Func&lt;TinyLife.Objects.Person,System.TimeSpan&gt;, float).needLowAction') is enqueued
   
-<a name='TinyLife_NeedType_NeedType(string_float_System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_solveImportance'></a>
+<a name='TinyLife_NeedType_NeedType(string_System_Func_TinyLife_Objects_Person_float__System_Func_TinyLife_Objects_Person_TinyLife_Actions_ActionType__System_Func_TinyLife_Objects_Person_System_TimeSpan__float)_solveImportance'></a>
 `solveImportance` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The priority for solving this need over other needs, where higher numbers are more urgent
   
@@ -70,10 +70,10 @@ public readonly Func<Person,TimeSpan> NeedLowTime;
 ## NeedType.PassiveReduction Field
 The amount that a need instance's [Value](Need#TinyLife_Need_Value 'TinyLife.Need.Value') is reduced by automatically every update frame  
 ```csharp
-public readonly float PassiveReduction;
+public readonly Func<Person,float> PassiveReduction;
 ```
 #### Field Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Person](Person 'TinyLife.Objects.Person')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
 <a name='TinyLife_NeedType_SolveImportance'></a>
 ## NeedType.SolveImportance Field

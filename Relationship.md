@@ -52,6 +52,16 @@ public const float Max = 100000;
 #### Field Value
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
+<a name='TinyLife_Relationship_MaxRecentSocialsAmount'></a>
+## Relationship.MaxRecentSocialsAmount Field
+The maximum amount of social actions that are "remembered" in this relationship.  
+This is equivalent to [RecentActions](Person#TinyLife_Objects_Person_RecentActions 'TinyLife.Objects.Person.RecentActions'), but related to this relationship only.  
+```csharp
+public const int MaxRecentSocialsAmount = 10;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='TinyLife_Relationship_PassiveFriendReduction'></a>
 ## Relationship.PassiveFriendReduction Field
 The amount of points (out of [Max](Relationship#TinyLife_Relationship_Max 'TinyLife.Relationship.Max')) that are removed from each relationship's [FriendLevel](Relationship#TinyLife_Relationship_FriendLevel 'TinyLife.Relationship.FriendLevel') each update frame  
@@ -136,4 +146,48 @@ public TinyLife.RelationshipType Type { get; }
 ```
 #### Property Value
 [RelationshipType](RelationshipType 'TinyLife.RelationshipType')
+  
+### Methods
+<a name='TinyLife_Relationship_AddRecentSocial(TinyLife_Actions_ActionType)'></a>
+## Relationship.AddRecentSocial(ActionType) Method
+Adds the given action to the list of recent social actions for this relationship.  
+If the list's length exceeds [MaxRecentSocialsAmount](Relationship#TinyLife_Relationship_MaxRecentSocialsAmount 'TinyLife.Relationship.MaxRecentSocialsAmount'), the least recent socials will be removed.  
+Note that this method is automatically invoked in [Evaluate(SocialAction)](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_Evaluate(TinyLife_Actions_SocialAction) 'TinyLife.Actions.TalkAction.TalkSettings.Evaluate(TinyLife.Actions.SocialAction)').  
+```csharp
+public void AddRecentSocial(TinyLife.Actions.ActionType action);
+```
+#### Parameters
+<a name='TinyLife_Relationship_AddRecentSocial(TinyLife_Actions_ActionType)_action'></a>
+`action` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The action to add to the recent socials list
+  
+  
+<a name='TinyLife_Relationship_GetRecentSocialAmount(TinyLife_Actions_ActionType)'></a>
+## Relationship.GetRecentSocialAmount(ActionType) Method
+Returns the amount of times that the given [ActionType](ActionType 'TinyLife.Actions.ActionType') has been used out of the last [MaxRecentSocialsAmount](Relationship#TinyLife_Relationship_MaxRecentSocialsAmount 'TinyLife.Relationship.MaxRecentSocialsAmount') social actions in this relationship  
+```csharp
+public int GetRecentSocialAmount(TinyLife.Actions.ActionType action);
+```
+#### Parameters
+<a name='TinyLife_Relationship_GetRecentSocialAmount(TinyLife_Actions_ActionType)_action'></a>
+`action` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+  
+#### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+  
+<a name='TinyLife_Relationship_GetSocialEffectiveness(TinyLife_Actions_ActionType)'></a>
+## Relationship.GetSocialEffectiveness(ActionType) Method
+Returns the effectiveness percentage that the given [ActionType](ActionType 'TinyLife.Actions.ActionType') has right now, based on the amount of times that it has been used previously.  
+In [TalkAction](TalkAction 'TinyLife.Actions.TalkAction'), this effectiveness is used to reduce the friendship and romance gain based on the "boringness" of an action.  
+```csharp
+public float GetSocialEffectiveness(TinyLife.Actions.ActionType action);
+```
+#### Parameters
+<a name='TinyLife_Relationship_GetSocialEffectiveness(TinyLife_Actions_ActionType)_action'></a>
+`action` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The action whose effectiveness to query
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The social effectiveness, which is a percentage between 0 and 1
   

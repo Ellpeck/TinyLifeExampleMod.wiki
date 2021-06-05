@@ -81,7 +81,7 @@ The game's current speed setting
   
 <a name='TinyLife_Objects_BreakableFurniture_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool)_isAuxiliary'></a>
 `isAuxiliary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether this object counts as an auxiliary object. If this value is false, the object is th e[ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject')
+Whether this object counts as an auxiliary object. If this value is false, the object is th e[GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')
   
   
 <a name='TinyLife_Objects_BreakableFurniture_GetDescription()'></a>

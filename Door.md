@@ -8,6 +8,9 @@ public class Door : TinyLife.World.Opening
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [Opening](Opening 'TinyLife.World.Opening') &#129106; Door  
+
+Derived  
+&#8627; [SwingingDoor](SwingingDoor 'TinyLife.World.SwingingDoor')  
 ### Constructors
 <a name='TinyLife_World_Door_Door(TinyLife_World_OpeningType_int)'></a>
 ## Door.Door(OpeningType, int) Constructor
@@ -26,13 +29,20 @@ The index of the color
   
   
 ### Methods
-<a name='TinyLife_World_Door_CanWalkThrough()'></a>
-## Door.CanWalkThrough() Method
+<a name='TinyLife_World_Door_CanWalkThrough(TinyLife_World_Wall_TinyLife_Objects_Person)'></a>
+## Door.CanWalkThrough(Wall, Person) Method
 Returns whether a [Person](Person 'TinyLife.Objects.Person') is able to walk through a [Wall](Wall 'TinyLife.World.Wall') that has this opening.  
-This returns true for [Door](Door 'TinyLife.World.Door') and false for [Opening](Opening 'TinyLife.World.Opening').  
+This returns true for [Door](Door 'TinyLife.World.Door') and [SwingingDoor](SwingingDoor 'TinyLife.World.SwingingDoor') and false for [Opening](Opening 'TinyLife.World.Opening').  
 ```csharp
-public override bool CanWalkThrough();
+public override bool CanWalkThrough(TinyLife.World.Wall wall, TinyLife.Objects.Person person);
 ```
+#### Parameters
+<a name='TinyLife_World_Door_CanWalkThrough(TinyLife_World_Wall_TinyLife_Objects_Person)_wall'></a>
+`wall` [Wall](Wall 'TinyLife.World.Wall')  
+  
+<a name='TinyLife_World_Door_CanWalkThrough(TinyLife_World_Wall_TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+  
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   

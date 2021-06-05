@@ -11,27 +11,17 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='TinyLife_Actions_ActionInfo_ActionLocation'></a>
 ## ActionInfo.ActionLocation Field
 The location that this action should be executed in.  
-Note that this is mostly only relevant if there is no [ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject').  
+Note that this is mostly only relevant if there is no [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject').  
 ```csharp
 public readonly Vector2 ActionLocation;
 ```
 #### Field Value
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
   
-<a name='TinyLife_Actions_ActionInfo_ActionObject'></a>
-## ActionInfo.ActionObject Field
-The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of the object that this action is related to. Can be [System.Guid.Empty](https://docs.microsoft.com/en-us/dotnet/api/System.Guid.Empty 'System.Guid.Empty'), which indicates that there is no action object.  
-To retrieve the actual object, use [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()').  
-```csharp
-public readonly Guid ActionObject;
-```
-#### Field Value
-[System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')
-  
 ### Properties
 <a name='TinyLife_Actions_ActionInfo_ActionSpot'></a>
 ## ActionInfo.ActionSpot Property
-The [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot') that this action is related to. Can be null, even if the [ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject') exists.  
+The [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot') that this action is related to. Can be null, even if the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject') exists.  
 ```csharp
 public TinyLife.Objects.ActionSpot ActionSpot { get; }
 ```
@@ -42,7 +32,7 @@ public TinyLife.Objects.ActionSpot ActionSpot { get; }
 ## ActionInfo.Map Property
 The [Map](ActionInfo#TinyLife_Actions_ActionInfo_Map 'TinyLife.Actions.ActionInfo.Map') that the action is executed on  
 ```csharp
-public TinyLife.World.Map Map { get; set; }
+public TinyLife.World.Map Map { get; }
 ```
 #### Property Value
 [Map](Map 'TinyLife.World.Map')
@@ -59,7 +49,7 @@ public TinyLife.Objects.Person Person { get; set; }
 ### Methods
 <a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject)'></a>
 ## ActionInfo.AddAuxiliaryObject(MapObject) Method
-Adds an additional object that, along with the [ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject'), is involved in this action.  
+Adds an additional object that, along with the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), is involved in this action.  
 Adding an auxiliary object causes [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') to consider it, as well as [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)') to be called for it.  
 ```csharp
 public void AddAuxiliaryObject(TinyLife.Objects.MapObject o);
@@ -111,9 +101,9 @@ A new action info with the given data
 <a name='TinyLife_Actions_ActionInfo_GetActionObject_T_()'></a>
 ## ActionInfo.GetActionObject&lt;T&gt;() Method
 Returns the object that this action is related to, or null if there is none or the object isn't of the given type.  
+If this action is related to a [Wall](Wall 'TinyLife.World.Wall') and [T](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_()_T 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;().T') is [Wall](Wall 'TinyLife.World.Wall'), the wall is returned. Otherwise, the involved [MapObject](MapObject 'TinyLife.Objects.MapObject') is returned, if it matches [T](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_()_T 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;().T').  
 ```csharp
-public T GetActionObject<T>()
-    where T : TinyLife.Objects.MapObject;
+public T GetActionObject<T>();
 ```
 #### Type parameters
 <a name='TinyLife_Actions_ActionInfo_GetActionObject_T_()_T'></a>
@@ -148,10 +138,9 @@ The first object that matches the criteria described in [GetInvolvedObjects&lt;T
 <a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)'></a>
 ## ActionInfo.GetInvolvedObjects&lt;T&gt;(ObjectCategory) Method
 Returns a set of objects of the given type [T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).T') that match the given [category](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_category 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).category').  
-The objects considered are the [ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)').  
+The objects considered are the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)').  
 ```csharp
-public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=TinyLife.Objects.ObjectCategory.Nothing)
-    where T : TinyLife.Objects.MapObject;
+public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=TinyLife.Objects.ObjectCategory.Nothing);
 ```
 #### Type parameters
 <a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T'></a>
@@ -193,7 +182,10 @@ Whether or not we were able to occupy a free action spot
   
 <a name='TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory)'></a>
 ## ActionInfo.ToFreeActionSpot(ObjectCategory) Method
-This is a shorthand method for [GetFreeActionSpotInfo(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpotInfo(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)') that is applied to our action object ([GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')).  
+Returns the first free action spot that matches the given [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag for this action's [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()').  
+If this action has no action object and [context](https://docs.microsoft.com/en-us/dotnet/api/context 'context') contains [Ground](ObjectCategory#TinyLife_Objects_ObjectCategory_Ground 'TinyLife.Objects.ObjectCategory.Ground'), ```csharp
+this```
+ is returned.  
 ```csharp
 public TinyLife.Actions.ActionInfo ToFreeActionSpot(TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
 ```

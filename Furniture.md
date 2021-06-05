@@ -122,7 +122,7 @@ public Microsoft.Xna.Framework.Vector2 VisualPosition { get; }
 ### Methods
 <a name='TinyLife_Objects_Furniture_AddChild(TinyLife_Objects_Furniture_MLEM_Misc_Direction2_System_Nullable_Microsoft_Xna_Framework_Vector2_)'></a>
 ## Furniture.AddChild(Furniture, Direction2, Nullable&lt;Vector2&gt;) Method
-Adds a child to this furniture, setting its parent ([SetParent(Furniture, ObjectSpot)](Furniture#TinyLife_Objects_Furniture_SetParent(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectSpot) 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture.  
+Adds a child to this furniture, setting its parent ([SetParent(Furniture, ObjectSpot)](Furniture#TinyLife_Objects_Furniture_SetParent(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectSpot) 'TinyLife.Objects.Furniture.SetParent(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectSpot)')) to this furniture and adding it to this furniture's [Map](Map 'TinyLife.World.Map').  
 The object spot selected is the first available object spot.  
 ```csharp
 public bool AddChild(TinyLife.Objects.Furniture item, MLEM.Misc.Direction2 rotation, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null);
@@ -403,9 +403,9 @@ A free action spot and the direction it's free in, or an empty tuple if there is
   
 <a name='TinyLife_Objects_Furniture_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)'></a>
 ## Furniture.GetFreeActionSpotInfo(Person, ObjectCategory) Method
-Returns the first free action spot from [GetFreeActionSpot(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpot(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpot(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)'), but packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
+Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
 ```csharp
-public TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Furniture_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
@@ -570,7 +570,7 @@ The children that were removed from this furniture
   
 <a name='TinyLife_Objects_Furniture_SetChild(TinyLife_Objects_ObjectSpot_TinyLife_Objects_Furniture_MLEM_Misc_Direction2)'></a>
 ## Furniture.SetChild(ObjectSpot, Furniture, Direction2) Method
-Sets the child element in the given object spot to the given furniture.  
+Sets the child element in the given object spot to the given furniture and adds it to this furniture's [Map](Map 'TinyLife.World.Map').  
 If there are already children in the given object spot, those are removed prior to adding the new child.  
 ```csharp
 public void SetChild(TinyLife.Objects.ObjectSpot spot, TinyLife.Objects.Furniture item, MLEM.Misc.Direction2 rotation);
@@ -591,7 +591,7 @@ The desired rotation of the child furniture
   
 <a name='TinyLife_Objects_Furniture_SetChild(TinyLife_Objects_ObjectSpot_TinyLife_Objects_FurnitureType_MLEM_Misc_Direction2_int___System_Nullable_System_Guid_)'></a>
 ## Furniture.SetChild(ObjectSpot, FurnitureType, Direction2, int[], Nullable&lt;Guid&gt;) Method
-Sets the child element in the given object spot to the given furniture.  
+Sets the child element in the given object spot to the given furniture and adds it to this furniture's [Map](Map 'TinyLife.World.Map').  
 If there are already children in the given object spot, those are removed prior to adding the new child.  
 ```csharp
 public void SetChild(TinyLife.Objects.ObjectSpot spot, TinyLife.Objects.FurnitureType type, MLEM.Misc.Direction2 rotation, int[] colors=null, System.Nullable<System.Guid> id=null);
@@ -621,6 +621,8 @@ The id that the child should have, random by default
 <a name='TinyLife_Objects_Furniture_SetParent(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectSpot)'></a>
 ## Furniture.SetParent(Furniture, ObjectSpot) Method
 Sets the parent of this furniture, changing its [Position](MapObject#TinyLife_Objects_MapObject_Position 'TinyLife.Objects.MapObject.Position') and settings its [ParentObjectSpot](Furniture#TinyLife_Objects_Furniture_ParentObjectSpot 'TinyLife.Objects.Furniture.ParentObjectSpot') value.  
+Note that this does not add the object to the map ([AddObject(MapObject)](Map#TinyLife_World_Map_AddObject(TinyLife_Objects_MapObject) 'TinyLife.World.Map.AddObject(TinyLife.Objects.MapObject)')).  
+When modifying furniture in the world, it is preferred to use [SetChild(ObjectSpot, Furniture, Direction2)](Furniture#TinyLife_Objects_Furniture_SetChild(TinyLife_Objects_ObjectSpot_TinyLife_Objects_Furniture_MLEM_Misc_Direction2) 'TinyLife.Objects.Furniture.SetChild(TinyLife.Objects.ObjectSpot, TinyLife.Objects.Furniture, MLEM.Misc.Direction2)') on the parent furniture instead.  
 ```csharp
 public void SetParent(TinyLife.Objects.Furniture parent, TinyLife.Objects.ObjectSpot spot);
 ```

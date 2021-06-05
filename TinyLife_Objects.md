@@ -178,6 +178,11 @@ An enumeration that represents visibility settings for [MapObject](MapObject 'Ti
 A delegate used for [OnGetEfficiencyModifier](Person#TinyLife_Objects_Person_OnGetEfficiencyModifier 'TinyLife.Objects.Person.OnGetEfficiencyModifier')
 
 ***
+[Person.PassiveActionPriorityDelegate(ActionType, float)](Person_PassiveActionPriorityDelegate(ActionType_float) 'TinyLife.Objects.Person.PassiveActionPriorityDelegate(TinyLife.Actions.ActionType, float)')
+
+A delegate used for [OnGetPassiveActionPriority](Person#TinyLife_Objects_Person_OnGetPassiveActionPriority 'TinyLife.Objects.Person.OnGetPassiveActionPriority')
+
+***
 [Person.WalkSpeedDelegate(float)](Person_WalkSpeedDelegate(float) 'TinyLife.Objects.Person.WalkSpeedDelegate(float)')
 
 A delegate used for [OnGetWalkSpeed](Person#TinyLife_Objects_Person_OnGetWalkSpeed 'TinyLife.Objects.Person.OnGetWalkSpeed')

@@ -98,6 +98,16 @@ Whether the object is a stove (or a counter)
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of object spots for the stove or counter
   
+<a name='TinyLife_Objects_ObjectSpot_DeskSpots()'></a>
+## ObjectSpot.DeskSpots() Method
+A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for a desk spot and two chair attachment spots on both sides of the desk  
+```csharp
+public static TinyLife.Objects.ObjectSpot[] DeskSpots();
+```
+#### Returns
+[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+A set of object spots for desks
+  
 <a name='TinyLife_Objects_ObjectSpot_DoubleShelfSpots(float)'></a>
 ## ObjectSpot.DoubleShelfSpots(float) Method
 A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for things that can store two objects side by side (or one big object in the center).  

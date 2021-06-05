@@ -46,6 +46,7 @@ public bool NeedsFreeActionSpot;
 A function that returns the passive priority of this action type.  
 By default, the passive priority is 0, meaning this action will never be executed randomly.  
 The higher the passive priority, the more likely it is that this action will be invoked randomly by a person.  
+This function is usually only queried through [GetPassiveActionPriority(ActionType)](Person#TinyLife_Objects_Person_GetPassiveActionPriority(TinyLife_Actions_ActionType) 'TinyLife.Objects.Person.GetPassiveActionPriority(TinyLife.Actions.ActionType)'), as personality modifiers and the like get applied there.  
 ```csharp
 public Func<Person,float> PassivePriority;
 ```

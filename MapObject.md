@@ -35,14 +35,14 @@ The position that the object should have
   
   
 ### Fields
-<a name='TinyLife_Objects_MapObject_Id'></a>
-## MapObject.Id Field
-The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of this object instance  
+<a name='TinyLife_Objects_MapObject_IsStatic'></a>
+## MapObject.IsStatic Field
+A field that is true for objects that are part of the exported base map that the current map is created from  
 ```csharp
-public Guid Id;
+public bool IsStatic;
 ```
 #### Field Value
-[System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='TinyLife_Objects_MapObject_PersonRotationOrder'></a>
 ## MapObject.PersonRotationOrder Field
@@ -62,6 +62,15 @@ public TinyLife.World.Lot CurrentLot { get; }
 ```
 #### Property Value
 [Lot](Lot 'TinyLife.World.Lot')
+  
+<a name='TinyLife_Objects_MapObject_Id'></a>
+## MapObject.Id Property
+The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of this object instance  
+```csharp
+public System.Guid Id { get; set; }
+```
+#### Property Value
+[System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')
   
 <a name='TinyLife_Objects_MapObject_IsInWorld'></a>
 ## MapObject.IsInWorld Property
@@ -119,7 +128,7 @@ The game's current speed setting
   
 <a name='TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool)_isAuxiliary'></a>
 `isAuxiliary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether this object counts as an auxiliary object. If this value is false, the object is th e[ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject')
+Whether this object counts as an auxiliary object. If this value is false, the object is th e[GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')
   
   
 <a name='TinyLife_Objects_MapObject_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
@@ -256,6 +265,25 @@ The person to query categories for
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 A set of categories that this object has
   
+<a name='TinyLife_Objects_MapObject_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)'></a>
+## MapObject.GetFreeActionSpotInfo(Person, ObjectCategory) Method
+Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
+```csharp
+public virtual TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+```
+#### Parameters
+<a name='TinyLife_Objects_MapObject_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to query free action spots for
+  
+<a name='TinyLife_Objects_MapObject_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_context'></a>
+`context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The object category that this action spot needs to have
+  
+#### Returns
+[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The first free action spot as an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')
+  
 <a name='TinyLife_Objects_MapObject_GetHoverInfo()'></a>
 ## MapObject.GetHoverInfo() Method
 Returns a [MLEM.Ui.Elements.Tooltip](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Tooltip 'MLEM.Ui.Elements.Tooltip') object that is displayed whenever the mouse is hovered over this object in the world.  
@@ -349,7 +377,7 @@ The type of the action's completion
   
 <a name='TinyLife_Objects_MapObject_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)_isAuxiliary'></a>
 `isAuxiliary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether this object counts as an auxiliary object. If this value is false, the object is th e[ActionObject](ActionInfo#TinyLife_Actions_ActionInfo_ActionObject 'TinyLife.Actions.ActionInfo.ActionObject')
+Whether this object counts as an auxiliary object. If this value is false, the object is th e[GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')
   
   
 <a name='TinyLife_Objects_MapObject_OnAdded()'></a>

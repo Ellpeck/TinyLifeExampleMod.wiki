@@ -16,6 +16,7 @@ Derived
 &#8627; [SellAction](SellAction 'TinyLife.Actions.SellAction')  
 &#8627; [SitAction](SitAction 'TinyLife.Actions.SitAction')  
 &#8627; [SitAtDeskObjectAction](SitAtDeskObjectAction 'TinyLife.Actions.SitAtDeskObjectAction')  
+&#8627; [WatchTvAction](WatchTvAction 'TinyLife.Actions.WatchTvAction')  
 ### Constructors
 <a name='TinyLife_Actions_MultiAction_MultiAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
 ## MultiAction.MultiAction(ActionType, ActionInfo) Constructor

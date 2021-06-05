@@ -237,6 +237,16 @@ public Tab Tab;
 #### Field Value
 [Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab')
   
+<a name='TinyLife_Objects_FurnitureType_TypeSettings_TextureName'></a>
+## FurnitureType.TypeSettings.TextureName Field
+The name of the base texture that this furniture type should use.  
+If this is not explicitly set, it defaults to this furniture type's [Name](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_Name 'TinyLife.Objects.FurnitureType.TypeSettings.Name').  
+```csharp
+public string TextureName;
+```
+#### Field Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_Visibility'></a>
 ## FurnitureType.TypeSettings.Visibility Field
 The visibility settings for this furniture type.  

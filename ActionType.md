@@ -2,7 +2,7 @@
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## ActionType Class
 Action types are blueprints for [Action](Action 'TinyLife.Actions.Action') instances which can be registered using [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)').  
-An action type contains information about its action and can create an instance using [Construct](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_Construct 'TinyLife.Actions.ActionType.TypeSettings.Construct').  
+An action type contains information about its action and can create an instance using [ConstructedType](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructedType 'TinyLife.Actions.ActionType.TypeSettings.ConstructedType').  
 ```csharp
 public class ActionType
 ```
@@ -30,6 +30,25 @@ public TinyLife.Actions.ActionType.TypeSettings Settings { get; }
 [TypeSettings](ActionType_TypeSettings 'TinyLife.Actions.ActionType.TypeSettings')
   
 ### Methods
+<a name='TinyLife_Actions_ActionType_AreDating(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.AreDating(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether the person and the interaction partner are currently dating  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult AreDating(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_AreDating(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_AreDating(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action is automatic (unused)
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if they are dating, [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden') otherwise
+  
 <a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.CanDoImportantAction(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether an important action can be executed.  
@@ -190,6 +209,22 @@ Whether or not this action is started automatically. This property is unused, bu
 #### Returns
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if there is a chair, [NoChair](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_NoChair 'TinyLife.Actions.ActionType.CanExecuteResult.NoChair') if there is no valid chair
+  
+<a name='TinyLife_Actions_ActionType_IsActionType(System_Type)'></a>
+## ActionType.IsActionType(Type) Method
+Returns whether this action type's [ConstructedType](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_ConstructedType 'TinyLife.Actions.ActionType.TypeSettings.ConstructedType') is or extends the passed type [t](ActionType#TinyLife_Actions_ActionType_IsActionType(System_Type)_t 'TinyLife.Actions.ActionType.IsActionType(System.Type).t').  
+This method is equivalent to `Settings.ConstructedType.IsAssignableTo(t)`.  
+```csharp
+public bool IsActionType(System.Type t);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_IsActionType(System_Type)_t'></a>
+`t` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+The type to compare this action's constructed type to
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if the passed type is a supertype of, or the same type as, this action's constructed type
   
 <a name='TinyLife_Actions_ActionType_IsComfortable(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.IsComfortable(ActionInfo, bool) Method

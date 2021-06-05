@@ -23,3 +23,7 @@ An emote category that represents negative emotes
 `Travel` 2  
 An emote category that represents travel-related emotes  
   
+<a name='TinyLife_Actions_EmoteCategory_Unable'></a>
+`Unable` 16  
+An emote category that represents emotes that represent confusion or inability to do something  
+  

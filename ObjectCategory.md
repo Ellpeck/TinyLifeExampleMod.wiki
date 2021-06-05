@@ -149,7 +149,15 @@ An object category that represents trees
 `WallHanging` 8388608  
 An object category that represents objects which need to be hung on [Wall](Wall 'TinyLife.World.Wall') objects
   
+<a name='TinyLife_Objects_ObjectCategory_Walls'></a>
+`Walls` 34359738368  
+An object category that represents [Wall](Wall 'TinyLife.World.Wall') objects. If this category is used, [FindAllFreeWalls(Person, Nullable&lt;int&gt;)](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_int_) 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;int&gt;)') is used for AI-based invocation.
+  
 <a name='TinyLife_Objects_ObjectCategory_Wardrobe'></a>
 `Wardrobe` 1048576  
 An object category that represents objects where a [Person](Person 'TinyLife.Objects.Person') can change
+  
+<a name='TinyLife_Objects_ObjectCategory_WorkoutEquipment'></a>
+`WorkoutEquipment` 68719476736  
+An object category that represents any workout equipment, which is used by the [Set.Workout](https://docs.microsoft.com/en-us/dotnet/api/Set.Workout 'Set.Workout') set
   
