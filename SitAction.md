@@ -1,8 +1,9 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## SitAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+A sit action is an action in which someone perpetually sits on an object while the action is being executed.  
+This action is the base class used for [TinyLife.Actions.ActionType.SitToilet](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.SitToilet 'TinyLife.Actions.ActionType.SitToilet')'s action class.  
+Note that, for desk object interactions and interactions with movable held items, [WorkAtDeskObjectAction](WorkAtDeskObjectAction 'TinyLife.Actions.WorkAtDeskObjectAction') or [GetAndSitDownAction](GetAndSitDownAction 'TinyLife.Actions.GetAndSitDownAction') should be used instead.  
 ```csharp
 public class SitAction : TinyLife.Actions.MultiAction
 ```

@@ -27,6 +27,14 @@ public override bool CanSaveOrSwitchModes();
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the game can be saved or mode switched right now
   
+<a name='TinyLife_Tools_MoveTool_Closed()'></a>
+## MoveTool.Closed() Method
+Called when this build tool is closed.  
+By default, this method removes its elements from the ui.  
+```csharp
+public override void Closed();
+```
+  
 <a name='TinyLife_Tools_MoveTool_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch)'></a>
 ## MoveTool.Draw(GameTime, SpriteBatch) Method
 This method is called every draw frame for the [CurrentTool](GameImpl#TinyLife_GameImpl_CurrentTool 'TinyLife.GameImpl.CurrentTool').  
@@ -43,17 +51,6 @@ The game's time
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch used for drawing
   
-  
-<a name='TinyLife_Tools_MoveTool_ForceWallsUp()'></a>
-## MoveTool.ForceWallsUp() Method
-Returns whether the [WallDisplay](WallDisplay 'TinyLife.WallDisplay') should be forcibly changed by this tool.  
-If it shouldn't be changed, null should be returned. Otherwise, the required [WallDisplay](WallDisplay 'TinyLife.WallDisplay') should be returned.  
-```csharp
-public override System.Nullable<TinyLife.WallDisplay> ForceWallsUp();
-```
-#### Returns
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[WallDisplay](WallDisplay 'TinyLife.WallDisplay')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
-The required wall display, or null if the default should be used
   
 <a name='TinyLife_Tools_MoveTool_GetMouseCursor()'></a>
 ## MoveTool.GetMouseCursor() Method

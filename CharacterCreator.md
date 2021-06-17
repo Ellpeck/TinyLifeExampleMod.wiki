@@ -18,6 +18,16 @@ public const int MaxHouseholdSize = 8;
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
+<a name='TinyLife_Uis_CharacterCreator_MaxOutfitAmount'></a>
+## CharacterCreator.MaxOutfitAmount Field
+The maximum amount of outfits that any given person can have.  
+This is a constant that is set to 10.  
+```csharp
+public const int MaxOutfitAmount = 10;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 ### Properties
 <a name='TinyLife_Uis_CharacterCreator_Active'></a>
 ## CharacterCreator.Active Property

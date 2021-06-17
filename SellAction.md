@@ -1,8 +1,8 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## SellAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+A sell action is an action where an item that can be picked up gets sold at a mailbox.  
+Since this action can be invoked by clicking on the sold object, or by clicking on a mailbox while holding the sold object, [GetSoldObject&lt;T&gt;(ActionInfo)](SellAction#TinyLife_Actions_SellAction_GetSoldObject_T_(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.SellAction.GetSoldObject&lt;T&gt;(TinyLife.Actions.ActionInfo)') should be used to return the correct object in both circumstances.  
 ```csharp
 public class SellAction : TinyLife.Actions.MultiAction
 ```

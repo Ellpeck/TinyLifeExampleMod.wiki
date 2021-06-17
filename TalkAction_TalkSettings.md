@@ -39,12 +39,13 @@ public EmotionModifier FailEmotion;
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_FriendshipGain'></a>
 ## TalkAction.TalkSettings.FriendshipGain Field
-The amount of friendship that can be gained at max  
+The amount of friendship that can be gained at max.  
+If friendship should primiarily be lost through this action (because it is a mean action, for example), set [GoBadlyChance](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_GoBadlyChance 'TinyLife.Actions.TalkAction.TalkSettings.GoBadlyChance') to greater than or equal to 1.  
 ```csharp
-public Func<ActionInfo,int> FriendshipGain;
+public Func<ActionInfo,uint> FriendshipGain;
 ```
 #### Field Value
-[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_GainedSkill'></a>
 ## TalkAction.TalkSettings.GainedSkill Field
@@ -87,7 +88,8 @@ public bool GainSkillOnFailure;
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_GoBadlyChance'></a>
 ## TalkAction.TalkSettings.GoBadlyChance Field
-The chance (from 0 to 1) that this action goes badly and friendship is reduced instead  
+The chance (should be 0 or greater) that this action goes badly and friendship is reduced instead.  
+Note that, for very good relationships, this value is multiplied with a value greater than or equal to 0.25. This means that, if an action should go badly with a very high chance, a value greater than 1 should be returned here.  
 ```csharp
 public Func<ActionInfo,float> GoBadlyChance;
 ```

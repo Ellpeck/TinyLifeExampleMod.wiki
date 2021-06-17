@@ -50,6 +50,13 @@ public readonly Mod Mod;
 [Mod](Mod 'TinyLife.Mods.Mod')
   
 ### Methods
+<a name='TinyLife_Mods_ModInfo_~ModInfo()'></a>
+## ModInfo.~ModInfo() Method
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+```csharp
+~ModInfo();
+```
+  
 <a name='TinyLife_Mods_ModInfo_Dispose()'></a>
 ## ModInfo.Dispose() Method
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.

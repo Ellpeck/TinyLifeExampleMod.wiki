@@ -15,8 +15,8 @@ Derived
 &#8627; [OutOfTownAction](OutOfTownAction 'TinyLife.Actions.OutOfTownAction')  
 &#8627; [SellAction](SellAction 'TinyLife.Actions.SellAction')  
 &#8627; [SitAction](SitAction 'TinyLife.Actions.SitAction')  
-&#8627; [SitAtDeskObjectAction](SitAtDeskObjectAction 'TinyLife.Actions.SitAtDeskObjectAction')  
 &#8627; [WatchTvAction](WatchTvAction 'TinyLife.Actions.WatchTvAction')  
+&#8627; [WorkAtDeskObjectAction](WorkAtDeskObjectAction 'TinyLife.Actions.WorkAtDeskObjectAction')  
 ### Constructors
 <a name='TinyLife_Actions_MultiAction_MultiAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
 ## MultiAction.MultiAction(ActionType, ActionInfo) Constructor
@@ -170,7 +170,7 @@ Returns the amount of time that this action has "properly" been in progress for.
 This is used by [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') and [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
 By default, [ElapsedTime](Action#TinyLife_Actions_Action_ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is returned.  
 ```csharp
-protected override System.TimeSpan GetInProgressTime();
+public override System.TimeSpan GetInProgressTime();
 ```
 #### Returns
 [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
@@ -180,7 +180,7 @@ The amount of time that this action has properly been in progress for
 ## MultiAction.GoToActionLocation(ObjectCategory) Method
 A helper method intended to be used with [CreateFirstActions()](MultiAction#TinyLife_Actions_MultiAction_CreateFirstActions() 'TinyLife.Actions.MultiAction.CreateFirstActions()') that only returns an instance of [TinyLife.Actions.ActionType.GoHere](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GoHere 'TinyLife.Actions.ActionType.GoHere') for a [ToFreeActionSpot(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.ToFreeActionSpot(TinyLife.Objects.ObjectCategory)')
 ```csharp
-protected System.Collections.Generic.IEnumerable<TinyLife.Actions.Action> GoToActionLocation(TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+protected System.Collections.Generic.IEnumerable<TinyLife.Actions.Action> GoToActionLocation(TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Actions_MultiAction_GoToActionLocation(TinyLife_Objects_ObjectCategory)_context'></a>

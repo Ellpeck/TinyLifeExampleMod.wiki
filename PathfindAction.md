@@ -10,7 +10,6 @@ public abstract class PathfindAction : TinyLife.Actions.Action
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; PathfindAction  
 
 Derived  
-&#8627; [DriveAction](DriveAction 'TinyLife.Actions.DriveAction')  
 &#8627; [WalkAction](WalkAction 'TinyLife.Actions.WalkAction')  
 ### Constructors
 <a name='TinyLife_Actions_PathfindAction_PathfindAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
@@ -28,6 +27,17 @@ The type to create this action from
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The information for this action
   
+  
+### Fields
+<a name='TinyLife_Actions_PathfindAction_SpeedMultiplier'></a>
+## PathfindAction.SpeedMultiplier Field
+A modifier that the pathfinding person's [GetWalkSpeed()](Person#TinyLife_Objects_Person_GetWalkSpeed() 'TinyLife.Objects.Person.GetWalkSpeed()') is multiplied with.  
+By default, this value is set to 1.  
+```csharp
+public float SpeedMultiplier;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 ### Properties
 <a name='TinyLife_Actions_PathfindAction_Path'></a>

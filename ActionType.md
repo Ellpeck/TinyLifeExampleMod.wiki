@@ -49,6 +49,26 @@ Whether the action is automatic (unused)
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if they are dating, [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden') otherwise
   
+<a name='TinyLife_Actions_ActionType_CanBeSexual(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanBeSexual(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether a person can invoke a sexual activity.  
+A [Person](Person 'TinyLife.Objects.Person') can invoke such an activity iff [automatic](ActionType#TinyLife_Actions_ActionType_CanBeSexual(TinyLife_Actions_ActionInfo_bool)_automatic 'TinyLife.Actions.ActionType.CanBeSexual(TinyLife.Actions.ActionInfo, bool).automatic') is false, or the person is not asexual ([IsAsexual](Person#TinyLife_Objects_Person_IsAsexual 'TinyLife.Objects.Person.IsAsexual')).  
+```csharp
+public static TinyLife.Actions.ActionType.CanExecuteResult CanBeSexual(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanBeSexual(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanBeSexual(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this action is automatic
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+[Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden') if the person cannot be sexual, [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') otherwise
+  
 <a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.CanDoImportantAction(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether an important action can be executed.  
@@ -117,24 +137,24 @@ Whether or not this action is started automatically. This property is unused, bu
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the object has a free object spot, otherwise [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden')
   
-<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)'></a>
-## ActionType.CanWorkAtComputer(ActionInfo, bool) Method
-A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action object (which is expected to be a computer) meets all of the criteria for working at it  
+<a name='TinyLife_Actions_ActionType_CanWorkAtDeskObject(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanWorkAtDeskObject(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action object (which is expected to be a desk object like a computer) meets all of the criteria for working at it  
 ```csharp
-public static TinyLife.Actions.ActionType.CanExecuteResult CanWorkAtComputer(TinyLife.Actions.ActionInfo info, bool automatic);
+public static TinyLife.Actions.ActionType.CanExecuteResult CanWorkAtDeskObject(TinyLife.Actions.ActionInfo info, bool automatic);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)_info'></a>
+<a name='TinyLife_Actions_ActionType_CanWorkAtDeskObject(TinyLife_Actions_ActionInfo_bool)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The action info
   
-<a name='TinyLife_Actions_ActionType_CanWorkAtComputer(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+<a name='TinyLife_Actions_ActionType_CanWorkAtDeskObject(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
 `automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether this action is automatic (unused)
   
 #### Returns
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
-[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the computer can be worked at, several possible results like [NoChair](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_NoChair 'TinyLife.Actions.ActionType.CanExecuteResult.NoChair') and [HoldingItem](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_HoldingItem 'TinyLife.Actions.ActionType.CanExecuteResult.HoldingItem') otherwise
+[Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if the desk object can be worked at, several possible results like [NoChair](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_NoChair 'TinyLife.Actions.ActionType.CanExecuteResult.NoChair') and [HoldingItem](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_HoldingItem 'TinyLife.Actions.ActionType.CanExecuteResult.HoldingItem') otherwise
   
 <a name='TinyLife_Actions_ActionType_Construct(TinyLife_Actions_ActionInfo_System_Nullable_TinyLife_Actions_ActionVariety_)'></a>
 ## ActionType.Construct(ActionInfo, Nullable&lt;ActionVariety&gt;) Method
@@ -191,18 +211,18 @@ The skill whose building is involved in the action
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 A modifier that is between 0 and 1, based on whether the person's personality or existing skills boost the passed skill
   
-<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)'></a>
-## ActionType.HasChair(ActionInfo, bool) Method
-A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the given object is sat on a table or desk that has a chair.  
+<a name='TinyLife_Actions_ActionType_HasChairOrIsStandingDesk(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.HasChairOrIsStandingDesk(ActionInfo, bool) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the given object is sat on a table or desk that has a chair or sat on a standing desk that doesn't need a chair  
 ```csharp
-public static TinyLife.Actions.ActionType.CanExecuteResult HasChair(TinyLife.Actions.ActionInfo info, bool automatic);
+public static TinyLife.Actions.ActionType.CanExecuteResult HasChairOrIsStandingDesk(TinyLife.Actions.ActionInfo info, bool automatic);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)_info'></a>
+<a name='TinyLife_Actions_ActionType_HasChairOrIsStandingDesk(TinyLife_Actions_ActionInfo_bool)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The action info
   
-<a name='TinyLife_Actions_ActionType_HasChair(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+<a name='TinyLife_Actions_ActionType_HasChairOrIsStandingDesk(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
 `automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not this action is started automatically. This property is unused, but present for ease of use with [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute')
   
@@ -304,22 +324,27 @@ Whether this action is automatic (unused)
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [ObjectBroken](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_ObjectBroken 'TinyLife.Actions.ActionType.CanExecuteResult.ObjectBroken') if the object is broken, [UtilitiesDisabled](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_UtilitiesDisabled 'TinyLife.Actions.ActionType.CanExecuteResult.UtilitiesDisabled') if utilities are disabled, or otherwise [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid')
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)'></a>
-## ActionType.IsHoldingOrPlaceableOn(ActionInfo, ObjectCategory, Predicate&lt;Furniture&gt;) Method
-A helper method to check whether or not the person in the given [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') is an item that matches the predicate ([isAllowed](ActionType#TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed 'TinyLife.Actions.ActionType.IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;).isAllowed')) and the [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()') is of the required type ([goalParent](ActionType#TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent 'TinyLife.Actions.ActionType.IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo, TinyLife.Objects.ObjectCategory, System.Predicate&lt;TinyLife.Objects.Furniture&gt;).goalParent')) or if the action object itself matches the predicate.  
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)'></a>
+## ActionType.IsHoldingOrValidParent(ActionInfo, ObjectCategory, Predicate&lt;Furniture&gt;) Method
+A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that returns [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') in the following cases:  
+<list type="bullet">
+  <item>The held object <paramref name="isAllowed" /> and the action object matches the <paramref name="goalParent" /> category</item>
+  <item>The held object is null and the action objectt <paramref name="isAllowed" /></item>
+</list>  
+This helper method is useful in cases like [TinyLife.Actions.ActionType.Eat](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.Eat 'TinyLife.Actions.ActionType.Eat'), where the action should be allowed if the person is holding a food plate and clicking a chair, or if a person is clicking the food plate itself.  
 ```csharp
-public static TinyLife.Actions.ActionType.CanExecuteResult IsHoldingOrPlaceableOn(TinyLife.Actions.ActionInfo info, TinyLife.Objects.ObjectCategory goalParent, System.Predicate<TinyLife.Objects.Furniture> isAllowed);
+public static TinyLife.Actions.ActionType.CanExecuteResult IsHoldingOrValidParent(TinyLife.Actions.ActionInfo info, TinyLife.Objects.ObjectCategory goalParent, System.Predicate<TinyLife.Objects.Furniture> isAllowed);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_info'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The action info
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent'></a>
 `goalParent` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The object that the required item should be a child of
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrPlaceableOn(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed'></a>
 `isAllowed` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
 A predicate that checks if the given item is the one searched for
   

@@ -1,13 +1,61 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## GetAndSitDownAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+A get-and-sit-down action is an action where a person gets an action object that can be picked up (like a plate of food) and interacts with it on a chair or at a standing desk.  
+This action considers a multitude of possible circumstances for the action, including the item being on a counter, on the ground, already on a valid table, in the person's hand, and more.  
+Note that [GetInteractingItemForAction&lt;T&gt;(ActionInfo, FurnitureType[])](GetAndSitDownAction#TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__) 'TinyLife.Actions.GetAndSitDownAction.GetInteractingItemForAction&lt;T&gt;(TinyLife.Actions.ActionInfo, TinyLife.Objects.FurnitureType[])') should be used to ensure that the correct interaction item is returned in every circumstance.  
 ```csharp
 public abstract class GetAndSitDownAction : TinyLife.Actions.MultiAction
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') &#129106; GetAndSitDownAction  
+### Constructors
+<a name='TinyLife_Actions_GetAndSitDownAction_GetAndSitDownAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
+## GetAndSitDownAction.GetAndSitDownAction(ActionType, ActionInfo) Constructor
+Creates a new action from the given [ActionType](ActionType 'TinyLife.Actions.ActionType')
+```csharp
+protected GetAndSitDownAction(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+```
+#### Parameters
+<a name='TinyLife_Actions_GetAndSitDownAction_GetAndSitDownAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type to create this action from
+  
+<a name='TinyLife_Actions_GetAndSitDownAction_GetAndSitDownAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The information for this action
+  
+  
+### Properties
+<a name='TinyLife_Actions_GetAndSitDownAction_AllowStandingDesk'></a>
+## GetAndSitDownAction.AllowStandingDesk Property
+A property that determines whether this action can be executed at a [StandingDesk](ObjectCategory#TinyLife_Objects_ObjectCategory_StandingDesk 'TinyLife.Objects.ObjectCategory.StandingDesk')
+```csharp
+protected abstract bool AllowStandingDesk { get; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_GetAndSitDownAction_ForceTable'></a>
+## GetAndSitDownAction.ForceTable Property
+A property that determines whether this action requires a table to be executed.  
+If this value is false, the person is able to sit down on a chair or a bench without a table if there is none present.  
+```csharp
+protected abstract bool ForceTable { get; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Actions_GetAndSitDownAction_WorkItems'></a>
+## GetAndSitDownAction.WorkItems Property
+An array of [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') instances that represents all ietms which can be gotten and sat down with.  
+This array is used to check the validity of a person's held item and items on tables.  
+```csharp
+protected abstract TinyLife.Objects.FurnitureType[] WorkItems { get; }
+```
+#### Property Value
+[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
 ### Methods
 <a name='TinyLife_Actions_GetAndSitDownAction_AndThenInitialize()'></a>
 ## GetAndSitDownAction.AndThenInitialize() Method
@@ -81,28 +129,28 @@ The type that the object is expected to be
 [T](GetAndSitDownAction#TinyLife_Actions_GetAndSitDownAction_GetInteractingItem_T_()_T 'TinyLife.Actions.GetAndSitDownAction.GetInteractingItem&lt;T&gt;().T')  
 The object, or null if there is none
   
-<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType)'></a>
-## GetAndSitDownAction.GetInteractingItemForAction&lt;T&gt;(ActionInfo, FurnitureType) Method
+<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__)'></a>
+## GetAndSitDownAction.GetInteractingItemForAction&lt;T&gt;(ActionInfo, FurnitureType[]) Method
 A helper method that returns the item instance that is currently being interacted with in this action.  
 Since this action type is rather complex, this is the favored way over [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()').  
 ```csharp
-public static T GetInteractingItemForAction<T>(TinyLife.Actions.ActionInfo info, TinyLife.Objects.FurnitureType workItem)
+public static T GetInteractingItemForAction<T>(TinyLife.Actions.ActionInfo info, params TinyLife.Objects.FurnitureType[] workItems)
     where T : TinyLife.Objects.Furniture;
 ```
 #### Type parameters
-<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType)_T'></a>
+<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__)_T'></a>
 `T`  
 The type that the object is expected to be
   
 #### Parameters
-<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType)_info'></a>
+<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
   
-<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType)_workItem'></a>
-`workItem` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+<a name='TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__)_workItems'></a>
+`workItems` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[T](GetAndSitDownAction#TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType)_T 'TinyLife.Actions.GetAndSitDownAction.GetInteractingItemForAction&lt;T&gt;(TinyLife.Actions.ActionInfo, TinyLife.Objects.FurnitureType).T')  
+[T](GetAndSitDownAction#TinyLife_Actions_GetAndSitDownAction_GetInteractingItemForAction_T_(TinyLife_Actions_ActionInfo_TinyLife_Objects_FurnitureType__)_T 'TinyLife.Actions.GetAndSitDownAction.GetInteractingItemForAction&lt;T&gt;(TinyLife.Actions.ActionInfo, TinyLife.Objects.FurnitureType[]).T')  
 The object, or null if there is none
   
 <a name='TinyLife_Actions_GetAndSitDownAction_GetNextAction(TinyLife_Actions_Action_CompletionType)'></a>

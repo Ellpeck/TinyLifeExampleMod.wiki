@@ -2,7 +2,7 @@
 ### [TinyLife.Emotions](TinyLife_Emotions 'TinyLife.Emotions').[EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')
 ## EmotionModifier.Instance Class
 This class represents an applied instance of a [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier').  
-It is used by [AddEmotion(EmotionModifier, int, TimeSpan)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan)').  
+It is used by [AddEmotion(EmotionModifier, int, TimeSpan, bool)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan, bool)').  
 ```csharp
 public class EmotionModifier.Instance
 ```

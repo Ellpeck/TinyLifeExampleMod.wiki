@@ -1,8 +1,8 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## GoHereAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+A go here action is an action that uses two underlying actions for its execution: an action where a person walks to a goal and an action where a person drives to a goal.  
+This is the action class used by [TinyLife.Actions.ActionType.GoHere](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GoHere 'TinyLife.Actions.ActionType.GoHere').  
 ```csharp
 public class GoHereAction : TinyLife.Actions.MultiAction
 ```

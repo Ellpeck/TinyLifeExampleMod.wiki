@@ -10,16 +10,28 @@ public class Relationship
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Relationship  
 ### Constructors
-<a name='TinyLife_Relationship_Relationship(System_Guid)'></a>
-## Relationship.Relationship(Guid) Constructor
+<a name='TinyLife_Relationship_Relationship(TinyLife_Objects_Person_System_Guid_float_float)'></a>
+## Relationship.Relationship(Person, Guid, float, float) Constructor
 Creates a new relationship to the given other person  
 ```csharp
-public Relationship(System.Guid otherPerson);
+public Relationship(TinyLife.Objects.Person person, System.Guid otherPerson, float friendLevel=0f, float romanceLevel=0f);
 ```
 #### Parameters
-<a name='TinyLife_Relationship_Relationship(System_Guid)_otherPerson'></a>
+<a name='TinyLife_Relationship_Relationship(TinyLife_Objects_Person_System_Guid_float_float)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that this relationship belongs to
+  
+<a name='TinyLife_Relationship_Relationship(TinyLife_Objects_Person_System_Guid_float_float)_otherPerson'></a>
 `otherPerson` [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')  
 The other person
+  
+<a name='TinyLife_Relationship_Relationship(TinyLife_Objects_Person_System_Guid_float_float)_friendLevel'></a>
+`friendLevel` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The initial value for [FriendLevel](Relationship#TinyLife_Relationship_FriendLevel 'TinyLife.Relationship.FriendLevel')
+  
+<a name='TinyLife_Relationship_Relationship(TinyLife_Objects_Person_System_Guid_float_float)_romanceLevel'></a>
+`romanceLevel` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The initial value for [RomanceLevel](Relationship#TinyLife_Relationship_RomanceLevel 'TinyLife.Relationship.RomanceLevel')
   
   
 ### Fields
@@ -123,6 +135,7 @@ public System.Guid OtherPerson { get; set; }
 ## Relationship.RomanceLevel Property
 The current amount of romance points (out of [Max](Relationship#TinyLife_Relationship_Max 'TinyLife.Relationship.Max')) that this relationship has.  
 This value is automatically clamped between 0 and [Max](Relationship#TinyLife_Relationship_Max 'TinyLife.Relationship.Max').  
+Note that, for aromantic people, getting and setting this value always gets and sets [FriendLevel](Relationship#TinyLife_Relationship_FriendLevel 'TinyLife.Relationship.FriendLevel') instead.  
 ```csharp
 public float RomanceLevel { get; set; }
 ```
@@ -190,4 +203,20 @@ The action whose effectiveness to query
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The social effectiveness, which is a percentage between 0 and 1
+  
+<a name='TinyLife_Relationship_Validate(TinyLife_Objects_Person)'></a>
+## Relationship.Validate(Person) Method
+Validates this relationship, setting its internal person reference to the given [Person](Person 'TinyLife.Objects.Person').  
+This method is automatically called for all of their relationships in [Validate()](Person#TinyLife_Objects_Person_Validate() 'TinyLife.Objects.Person.Validate()').  
+```csharp
+public bool Validate(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Relationship_Validate(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that this relationship belongs to
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+True
   

@@ -70,6 +70,26 @@ public TinyLife.World.LotEmployment[] Employments { get; set; }
 [LotEmployment](LotEmployment 'TinyLife.World.LotEmployment')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
 ### Methods
+<a name='TinyLife_World_LotType_GetGroupVisitPriority(TinyLife_World_Lot_int)'></a>
+## LotType.GetGroupVisitPriority(Lot, int) Method
+A helper method intended to be used with [GetVisitPriority](LotType#TinyLife_World_LotType_GetVisitPriority 'TinyLife.World.LotType.GetVisitPriority') that increases the passed visit priority if there are already other people on the lot.  
+This method should be used for public lots to increase the likelihood of additional people visiting if the player visits the lot.  
+```csharp
+public static int GetGroupVisitPriority(TinyLife.World.Lot lot, int basePriority);
+```
+#### Parameters
+<a name='TinyLife_World_LotType_GetGroupVisitPriority(TinyLife_World_Lot_int)_lot'></a>
+`lot` [Lot](Lot 'TinyLife.World.Lot')  
+The lot whose visit priority to query
+  
+<a name='TinyLife_World_LotType_GetGroupVisitPriority(TinyLife_World_Lot_int)_basePriority'></a>
+`basePriority` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The base visit priority that the lot should have if no one is there already
+  
+#### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+A visit priority affected by the amount of people on the lot
+  
 <a name='TinyLife_World_LotType_Register(TinyLife_World_LotType)'></a>
 ## LotType.Register(LotType) Method
 Registers a new lot type to the [Types](LotType#TinyLife_World_LotType_Types 'TinyLife.World.LotType.Types') registry  

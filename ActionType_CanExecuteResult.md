@@ -63,6 +63,10 @@ A result that should be returned if the [Person](Person 'TinyLife.Objects.Person
 `TooSad` 11  
 A result that should be returned if the [Person](Person 'TinyLife.Objects.Person') is considered too sad to do something  
   
+<a name='TinyLife_Actions_ActionType_CanExecuteResult_TooStunned'></a>
+`TooStunned` 19  
+A result that should be returned if a person is [TinyLife.Emotions.EmotionType.Stunned](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Stunned 'TinyLife.Emotions.EmotionType.Stunned') and it prevents an action  
+  
 <a name='TinyLife_Actions_ActionType_CanExecuteResult_TooUncomfortable'></a>
 `TooUncomfortable` 9  
 A result that should be returned if the [Person](Person 'TinyLife.Objects.Person') is considered emotionally too uncomfortable to do something  

@@ -33,6 +33,16 @@ public CanExecuteDelegate CanExecute;
 #### Field Value
 [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
   
+<a name='TinyLife_Actions_ActionVariety_CustomLayout'></a>
+## ActionVariety.CustomLayout Field
+An action that is invoked when this action variety is added to a play mode ui.  
+If this action is set, the [MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button') that is passed can be modified to look different based on this variety.  
+```csharp
+public Action<Button> CustomLayout;
+```
+#### Field Value
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
 <a name='TinyLife_Actions_ActionVariety_Description'></a>
 ## ActionVariety.Description Field
 A function that is called to describe this action variety in more detail.  

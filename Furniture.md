@@ -16,6 +16,7 @@ Derived
 &#8627; [Fence](Fence 'TinyLife.Objects.Fence')  
 &#8627; [FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')  
 &#8627; [Gravestone](Gravestone 'TinyLife.Objects.Gravestone')  
+&#8627; [OverlayWallHanging](OverlayWallHanging 'TinyLife.Objects.OverlayWallHanging')  
 &#8627; [Painting](Painting 'TinyLife.Objects.Painting')  
 
 Implements [IPricedObject](IPricedObject 'TinyLife.World.IPricedObject')  
@@ -386,7 +387,7 @@ A set of description lines for this furniture item
 ## Furniture.GetFreeActionSpot(Person, ObjectCategory) Method
 Returns the first free action spot from [GetFreeActionSpots(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpots(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpots(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)').  
 ```csharp
-public (TinyLife.Objects.ActionSpot,MLEM.Misc.Direction2) GetFreeActionSpot(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public (TinyLife.Objects.ActionSpot,MLEM.Misc.Direction2) GetFreeActionSpot(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Furniture_GetFreeActionSpot(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
@@ -405,7 +406,7 @@ A free action spot and the direction it's free in, or an empty tuple if there is
 ## Furniture.GetFreeActionSpotInfo(Person, ObjectCategory) Method
 Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
 ```csharp
-public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Furniture_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>

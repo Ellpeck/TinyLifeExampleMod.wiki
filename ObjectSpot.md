@@ -98,12 +98,19 @@ Whether the object is a stove (or a counter)
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of object spots for the stove or counter
   
-<a name='TinyLife_Objects_ObjectSpot_DeskSpots()'></a>
-## ObjectSpot.DeskSpots() Method
+<a name='TinyLife_Objects_ObjectSpot_DeskSpots(float_bool)'></a>
+## ObjectSpot.DeskSpots(float, bool) Method
 A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for a desk spot and two chair attachment spots on both sides of the desk  
 ```csharp
-public static TinyLife.Objects.ObjectSpot[] DeskSpots();
+public static TinyLife.Objects.ObjectSpot[] DeskSpots(float yOffset=-0.625f, bool chairs=true);
 ```
+#### Parameters
+<a name='TinyLife_Objects_ObjectSpot_DeskSpots(float_bool)_yOffset'></a>
+`yOffset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+  
+<a name='TinyLife_Objects_ObjectSpot_DeskSpots(float_bool)_chairs'></a>
+`chairs` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
 #### Returns
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of object spots for desks
@@ -154,7 +161,7 @@ A set of children of this spot, or an empty set if there are none
 A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for a table of the given size.  
 The resulting set of object spots will have spots for [Chair](ObjectCategory#TinyLife_Objects_ObjectCategory_Chair 'TinyLife.Objects.ObjectCategory.Chair') objects on each side as well as [SmallObject](ObjectCategory#TinyLife_Objects_ObjectCategory_SmallObject 'TinyLife.Objects.ObjectCategory.SmallObject') objects on each tile position.  
 ```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.Objects.ObjectSpot> TableSpots(Microsoft.Xna.Framework.Point size);
+public static TinyLife.Objects.ObjectSpot[] TableSpots(Microsoft.Xna.Framework.Point size);
 ```
 #### Parameters
 <a name='TinyLife_Objects_ObjectSpot_TableSpots(Microsoft_Xna_Framework_Point)_size'></a>
@@ -162,6 +169,6 @@ public static System.Collections.Generic.IEnumerable<TinyLife.Objects.ObjectSpot
 The size that the table has in tiles
   
 #### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 A set of object spots for the table
   

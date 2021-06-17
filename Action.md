@@ -12,10 +12,10 @@ public abstract class Action : MLEM.Misc.GenericDataHolder
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; Action  
 
 Derived  
+&#8627; [DieAction](DieAction 'TinyLife.Actions.DieAction')  
 &#8627; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction')  
 &#8627; [PathfindAction](PathfindAction 'TinyLife.Actions.PathfindAction')  
 &#8627; [SocialAction](SocialAction 'TinyLife.Actions.SocialAction')  
-&#8627; [TellPeopleToLeaveRoomAction](TellPeopleToLeaveRoomAction 'TinyLife.Actions.TellPeopleToLeaveRoomAction')  
 ### Constructors
 <a name='TinyLife_Actions_Action_Action(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
 ## Action.Action(ActionType, ActionInfo) Constructor
@@ -462,7 +462,7 @@ Returns the amount of time that this action has "properly" been in progress for.
 This is used by [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') and [SocialAction](SocialAction 'TinyLife.Actions.SocialAction') and returns true only once the first actions are completed or the conversation has started, respectively.  
 By default, [ElapsedTime](Action#TinyLife_Actions_Action_ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is returned.  
 ```csharp
-protected virtual System.TimeSpan GetInProgressTime();
+public virtual System.TimeSpan GetInProgressTime();
 ```
 #### Returns
 [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  

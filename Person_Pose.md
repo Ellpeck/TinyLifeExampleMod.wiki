@@ -12,6 +12,10 @@ public enum Person.Pose
 A pose that represents a person who is lying down.  
 Note that the default textures for this pose only contain the upper body and head.  
   
+<a name='TinyLife_Objects_Person_Pose_Running'></a>
+`Running` 7  
+A pose that represents a person who is running  
+  
 <a name='TinyLife_Objects_Person_Pose_Sitting'></a>
 `Sitting` 2  
 A pose that represents a sitting person  

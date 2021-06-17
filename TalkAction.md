@@ -116,7 +116,7 @@ A mod can subscribe to this event to change the outcome of any basic conversatio
 public static event OnEvaluate;
 ```
 #### Event Type
-[EvaluationResult(SocialAction, float, float, float)](TalkAction_TalkSettings_EvaluationResult(SocialAction_float_float_float) 'TinyLife.Actions.TalkAction.TalkSettings.EvaluationResult(TinyLife.Actions.SocialAction, float, float, float)')
+[EvaluationResult(SocialAction, float, float, float, float, float)](TalkAction_TalkSettings_EvaluationResult(SocialAction_float_float_float_float_float) 'TinyLife.Actions.TalkAction.TalkSettings.EvaluationResult(TinyLife.Actions.SocialAction, float, float, float, float, float)')
   
 <a name='TinyLife_Actions_TalkAction_OnTalkFailure'></a>
 ## TalkAction.OnTalkFailure Event

@@ -41,7 +41,7 @@ public abstract string Name { get; }
 ### Methods
 <a name='TinyLife_Mods_Mod_AddGameContent(TinyLife_GameImpl)'></a>
 ## Mod.AddGameContent(GameImpl) Method
-Add the content that this mod provides for the given [GameImpl](GameImpl 'TinyLife.GameImpl') instance. The following ways of content registration are supported:  
+Add the content that this mod provides for the given [GameImpl](GameImpl 'TinyLife.GameImpl') instance. Some of the supported things to register are:  
 [Register(TypeSettings)](FurnitureType#TinyLife_Objects_FurnitureType_Register(TinyLife_Objects_FurnitureType_TypeSettings) 'TinyLife.Objects.FurnitureType.Register(TinyLife.Objects.FurnitureType.TypeSettings)') to register furniture types,  
 [Register(TypeSettings)](ActionType#TinyLife_Actions_ActionType_Register(TinyLife_Actions_ActionType_TypeSettings) 'TinyLife.Actions.ActionType.Register(TinyLife.Actions.ActionType.TypeSettings)') to register action types,  
 [Register(Clothes)](Clothes#TinyLife_Objects_Clothes_Register(TinyLife_Objects_Clothes) 'TinyLife.Objects.Clothes.Register(TinyLife.Objects.Clothes)') to register clothes (and hair),  

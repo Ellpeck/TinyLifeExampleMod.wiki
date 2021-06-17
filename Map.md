@@ -87,6 +87,13 @@ public int StaticVersion { get; set; }
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
 ### Methods
+<a name='TinyLife_World_Map_~Map()'></a>
+## Map.~Map() Method
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+```csharp
+~Map();
+```
+  
 <a name='TinyLife_World_Map_AddHousehold(TinyLife_World_Lot_TinyLife_Objects_Person__)'></a>
 ## Map.AddHousehold(Lot, Person[]) Method
 Adds a new household to this map by calling the [Household](Household 'TinyLife.World.Household') constructor.  
@@ -537,6 +544,34 @@ public System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> GetPeople
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 This map's people
+  
+<a name='TinyLife_World_Map_GetRandomTile(System_Random_Microsoft_Xna_Framework_Vector2_int_System_Predicate_Microsoft_Xna_Framework_Point_)'></a>
+## Map.GetRandomTile(Random, Vector2, int, Predicate&lt;Point&gt;) Method
+Returns a random tile in the given radius that matches the given predicate.  
+If no tile is found, an empty [System.Nullable&lt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1') is returned.  
+```csharp
+public System.Nullable<Microsoft.Xna.Framework.Point> GetRandomTile(System.Random random, Microsoft.Xna.Framework.Vector2 pos, int radius=32, System.Predicate<Microsoft.Xna.Framework.Point> valid=null);
+```
+#### Parameters
+<a name='TinyLife_World_Map_GetRandomTile(System_Random_Microsoft_Xna_Framework_Vector2_int_System_Predicate_Microsoft_Xna_Framework_Point_)_random'></a>
+`random` [System.Random](https://docs.microsoft.com/en-us/dotnet/api/System.Random 'System.Random')  
+The random to use
+  
+<a name='TinyLife_World_Map_GetRandomTile(System_Random_Microsoft_Xna_Framework_Vector2_int_System_Predicate_Microsoft_Xna_Framework_Point_)_pos'></a>
+`pos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position that the radius should be centered on
+  
+<a name='TinyLife_World_Map_GetRandomTile(System_Random_Microsoft_Xna_Framework_Vector2_int_System_Predicate_Microsoft_Xna_Framework_Point_)_radius'></a>
+`radius` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The radius
+  
+<a name='TinyLife_World_Map_GetRandomTile(System_Random_Microsoft_Xna_Framework_Vector2_int_System_Predicate_Microsoft_Xna_Framework_Point_)_valid'></a>
+`valid` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+A predicate that determines whether tile should be included
+  
+#### Returns
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+A random tile that matches the given conditions
   
 <a name='TinyLife_World_Map_GetRoads()'></a>
 ## Map.GetRoads() Method

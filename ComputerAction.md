@@ -1,13 +1,41 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## ComputerAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+A computer action is an action that is executed at a computer.  
+Using this class automatically turns the computer on ([TurnOn(string)](ScreenObject#TinyLife_Objects_ScreenObject_TurnOn(string) 'TinyLife.Objects.ScreenObject.TurnOn(string)')) and plays a typing sound.  
 ```csharp
-public abstract class ComputerAction : TinyLife.Actions.SitAtDeskObjectAction
+public abstract class ComputerAction : TinyLife.Actions.WorkAtDeskObjectAction
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') &#129106; [SitAtDeskObjectAction](SitAtDeskObjectAction 'TinyLife.Actions.SitAtDeskObjectAction') &#129106; ComputerAction  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; [Action](Action 'TinyLife.Actions.Action') &#129106; [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') &#129106; [WorkAtDeskObjectAction](WorkAtDeskObjectAction 'TinyLife.Actions.WorkAtDeskObjectAction') &#129106; ComputerAction  
+### Constructors
+<a name='TinyLife_Actions_ComputerAction_ComputerAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
+## ComputerAction.ComputerAction(ActionType, ActionInfo) Constructor
+Creates a new action from the given [ActionType](ActionType 'TinyLife.Actions.ActionType')
+```csharp
+protected ComputerAction(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+```
+#### Parameters
+<a name='TinyLife_Actions_ComputerAction_ComputerAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
+`type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
+The type to create this action from
+  
+<a name='TinyLife_Actions_ComputerAction_ComputerAction(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The information for this action
+  
+  
+### Properties
+<a name='TinyLife_Actions_ComputerAction_ScreenContent'></a>
+## ComputerAction.ScreenContent Property
+The name of the image that should be displayed on the computer's screen.  
+This is passed to [TurnOn(string)](ScreenObject#TinyLife_Objects_ScreenObject_TurnOn(string) 'TinyLife.Objects.ScreenObject.TurnOn(string)').  
+```csharp
+protected abstract string ScreenContent { get; }
+```
+#### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
 ### Methods
 <a name='TinyLife_Actions_ComputerAction_AndThenInitialize()'></a>
 ## ComputerAction.AndThenInitialize() Method

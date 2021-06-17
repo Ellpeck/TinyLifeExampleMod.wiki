@@ -75,10 +75,10 @@ The categories that this [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') 
 This is used by things like [TinyLife.Objects.FurnitureType.ModernBed](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.ModernBed 'TinyLife.Objects.FurnitureType.ModernBed') to declare separate spots for sitting on and sleeping on.  
 By default, this is set to null.  
 ```csharp
-public Nullable<ObjectCategory> CategoryRestriction;
+public ObjectCategory CategoryRestriction;
 ```
 #### Field Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
   
 ### Methods
 <a name='TinyLife_Objects_ActionSpot_BedSpots(bool)'></a>

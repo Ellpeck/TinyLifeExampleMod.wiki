@@ -20,6 +20,11 @@ A skill category for skills that require logical thinking
 `None` 0  
 A skill category for skills that fit into none of the other categories  
   
+<a name='TinyLife_Skills_SkillCategory_Physical'></a>
+`Physical` 8  
+A skill category for skills that are physical in nature.  
+Skilled in this category are boosted by the [TinyLife.Skills.SkillType.Fitness](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Skills.SkillType.Fitness 'TinyLife.Skills.SkillType.Fitness') skill and are affected negatively by the [TinyLife.Emotions.EmotionType.Stunned](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Stunned 'TinyLife.Emotions.EmotionType.Stunned') emotion.  
+  
 <a name='TinyLife_Skills_SkillCategory_Social'></a>
 `Social` 4  
 A skill category for skills that are related to social interaction.  

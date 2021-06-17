@@ -67,13 +67,17 @@ public List<Wall> Walls;
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Wall](Wall 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
   
 ### Methods
-<a name='TinyLife_World_ExportedLot_GetCoveredArea()'></a>
-## ExportedLot.GetCoveredArea() Method
+<a name='TinyLife_World_ExportedLot_GetCoveredArea(TinyLife_World_Map)'></a>
+## ExportedLot.GetCoveredArea(Map) Method
 Returns a [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF') that represents the area that this lot actually covers.  
 The area covered by this lot is always bounded by its [Area](ExportedLot#TinyLife_World_ExportedLot_Area 'TinyLife.World.ExportedLot.Area'), but will be smaller if there are fewer objects on the lot.  
 ```csharp
-public MLEM.Misc.RectangleF GetCoveredArea();
+public MLEM.Misc.RectangleF GetCoveredArea(TinyLife.World.Map map);
 ```
+#### Parameters
+<a name='TinyLife_World_ExportedLot_GetCoveredArea(TinyLife_World_Map)_map'></a>
+`map` [Map](Map 'TinyLife.World.Map')  
+  
 #### Returns
 [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF')  
 The area that this lot covers

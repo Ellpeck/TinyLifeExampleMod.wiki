@@ -10,32 +10,28 @@ public class FoodType
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; FoodType  
 ### Constructors
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)'></a>
-## FoodType.FoodType(string, int, int, int, bool) Constructor
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)'></a>
+## FoodType.FoodType(string, int, int, int) Constructor
 Creates a new food type with the given settings  
 ```csharp
-public FoodType(string name, int requiredCookingLevel, int price, int foodAmount, bool needsCooking=true);
+public FoodType(string name, int requiredCookingLevel, int price, int foodAmount);
 ```
 #### Parameters
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)_name'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The food type's name
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)_requiredCookingLevel'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_requiredCookingLevel'></a>
 `requiredCookingLevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The required cooking skill level
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)_price'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_price'></a>
 `price` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The price to prepare this food type
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)_foodAmount'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_foodAmount'></a>
 `foodAmount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The amount of food points that this food gives
-  
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_bool)_needsCooking'></a>
-`needsCooking` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether or not this food item needs to be cooked on a stove
   
   
 ### Fields
@@ -58,16 +54,6 @@ public readonly string Name;
 ```
 #### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-  
-<a name='TinyLife_Skills_FoodType_NeedsCooking'></a>
-## FoodType.NeedsCooking Field
-Whether or not this food item needs to be cooked on a stove to be created.  
-If this value is false, the food will instantly go from being on a cutting board to being finished.  
-```csharp
-public readonly bool NeedsCooking;
-```
-#### Field Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='TinyLife_Skills_FoodType_Price'></a>
 ## FoodType.Price Field
@@ -117,7 +103,55 @@ public string DisplayName { get; }
 #### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
+<a name='TinyLife_Skills_FoodType_IsInGlass'></a>
+## FoodType.IsInGlass Property
+A property that stores whether this food type should be served in a glass rather than on a plate  
+```csharp
+public bool IsInGlass { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Skills_FoodType_NeedsCooking'></a>
+## FoodType.NeedsCooking Property
+Whether or not this food item needs to be cooked on a stove to be created.  
+If this value is false, the food will instantly go from being on a cutting board to being finished.  
+```csharp
+public bool NeedsCooking { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Skills_FoodType_OnEaten'></a>
+## FoodType.OnEaten Property
+An optional action that is invoked when this food object has been eaten.  
+This method is called if the underlying [Action](Action 'TinyLife.Actions.Action') is completed after a sufficient amount of time, so the food item has not necessarily been fully finished when this action is invoked.  
+```csharp
+public System.Action<TinyLife.Actions.Action> OnEaten { get; set; }
+```
+#### Property Value
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
 ### Methods
+<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)'></a>
+## FoodType.GetActions(int, Func&lt;FoodType,bool&gt;) Method
+Returns a set of action varieties for all [FoodType](FoodType 'TinyLife.Skills.FoodType') objects that match the given predicate  
+```csharp
+public static System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionVariety> GetActions(int servingSize, System.Func<TinyLife.Skills.FoodType,bool> include);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The serving size that should be served when using the variety
+  
+<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)_include'></a>
+`include` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[FoodType](FoodType 'TinyLife.Skills.FoodType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
+Whether the given food type should be included in the list of varieties
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of action varieties representing food types
+  
 <a name='TinyLife_Skills_FoodType_GetPrice(int)'></a>
 ## FoodType.GetPrice(int) Method
 Returns the price of this food type, based on the amount of servings provided  

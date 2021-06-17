@@ -118,7 +118,7 @@ The action object, or null if there is none or the type does not match
 ## ActionInfo.GetInvolvedObject&lt;T&gt;(ObjectCategory) Method
 A helper method that returns the first available entry from [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') or null if there is none  
 ```csharp
-public T GetInvolvedObject<T>(TinyLife.Objects.ObjectCategory category=TinyLife.Objects.ObjectCategory.Nothing)
+public T GetInvolvedObject<T>(TinyLife.Objects.ObjectCategory category=null)
     where T : TinyLife.Objects.MapObject;
 ```
 #### Type parameters
@@ -138,9 +138,9 @@ The first object that matches the criteria described in [GetInvolvedObjects&lt;T
 <a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)'></a>
 ## ActionInfo.GetInvolvedObjects&lt;T&gt;(ObjectCategory) Method
 Returns a set of objects of the given type [T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).T') that match the given [category](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_category 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).category').  
-The objects considered are the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)').  
+The objects considered are the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), its [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture'), its [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)').  
 ```csharp
-public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=TinyLife.Objects.ObjectCategory.Nothing);
+public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=null);
 ```
 #### Type parameters
 <a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T'></a>
@@ -158,10 +158,10 @@ A set of objects that match the above criteria
   
 <a name='TinyLife_Actions_ActionInfo_OccupyFreeActionSpot(TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)'></a>
 ## ActionInfo.OccupyFreeActionSpot(ObjectCategory, bool, Nullable&lt;Direction2&gt;) Method
-This is a shorthand method for [GetFreeActionSpot(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpot(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpot(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)') and [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)').  
+This is a shorthand method for [OccupyFreeActionSpot(Furniture, ObjectCategory, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyFreeActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ObjectCategory, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)').  
 Note that this method needs to be called every update frame for the person to keep occupying the action spot.  
 ```csharp
-public bool OccupyFreeActionSpot(TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing, bool enter=false, System.Nullable<MLEM.Misc.Direction2> rotation=null);
+public bool OccupyFreeActionSpot(TinyLife.Objects.ObjectCategory context=null, bool enter=false, System.Nullable<MLEM.Misc.Direction2> rotation=null);
 ```
 #### Parameters
 <a name='TinyLife_Actions_ActionInfo_OccupyFreeActionSpot(TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)_context'></a>
@@ -183,11 +183,11 @@ Whether or not we were able to occupy a free action spot
 <a name='TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory)'></a>
 ## ActionInfo.ToFreeActionSpot(ObjectCategory) Method
 Returns the first free action spot that matches the given [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag for this action's [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()').  
-If this action has no action object and [context](https://docs.microsoft.com/en-us/dotnet/api/context 'context') contains [Ground](ObjectCategory#TinyLife_Objects_ObjectCategory_Ground 'TinyLife.Objects.ObjectCategory.Ground'), ```csharp
+If this action has no action object and [context](ActionInfo#TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory)_context 'TinyLife.Actions.ActionInfo.ToFreeActionSpot(TinyLife.Objects.ObjectCategory).context') contains [Ground](ObjectCategory#TinyLife_Objects_ObjectCategory_Ground 'TinyLife.Objects.ObjectCategory.Ground'), ```csharp
 this```
  is returned.  
 ```csharp
-public TinyLife.Actions.ActionInfo ToFreeActionSpot(TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public TinyLife.Actions.ActionInfo ToFreeActionSpot(TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Actions_ActionInfo_ToFreeActionSpot(TinyLife_Objects_ObjectCategory)_context'></a>

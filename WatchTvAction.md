@@ -1,8 +1,9 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## WatchTvAction Class
-A multi action is an action that can have different actions executed before and/or after itself.  
-This is quite useful if an action requires a [Person](Person 'TinyLife.Objects.Person') to go somewhere to pick up an item etc.  
+Watch tv action is the action that is created by the [TinyLife.Actions.ActionType.WatchTv](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.WatchTv 'TinyLife.Actions.ActionType.WatchTv') action types.  
+This action class is exposed as its behavior is rather complex, taking into account the possible locations that a person can stand or sit while watching TV.  
+See [GetViewers(Furniture, int)](WatchTvAction#TinyLife_Actions_WatchTvAction_GetViewers(TinyLife_Objects_Furniture_int) 'TinyLife.Actions.WatchTvAction.GetViewers(TinyLife.Objects.Furniture, int)'), [GetViewingArea(Furniture, int)](WatchTvAction#TinyLife_Actions_WatchTvAction_GetViewingArea(TinyLife_Objects_Furniture_int) 'TinyLife.Actions.WatchTvAction.GetViewingArea(TinyLife.Objects.Furniture, int)') and [GetSeating(Person, Furniture, int)](WatchTvAction#TinyLife_Actions_WatchTvAction_GetSeating(TinyLife_Objects_Person_TinyLife_Objects_Furniture_int) 'TinyLife.Actions.WatchTvAction.GetSeating(TinyLife.Objects.Person, TinyLife.Objects.Furniture, int)') for more information.  
 ```csharp
 public class WatchTvAction : TinyLife.Actions.MultiAction
 ```

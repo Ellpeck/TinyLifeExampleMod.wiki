@@ -1,8 +1,7 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## WalkAction Class
-A pathfinding action is an action that first finds a path and then allows that path to be traversed.  
-The pathfinding is done using [MLEM.Pathfinding.AStar2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Pathfinding.AStar2 'MLEM.Pathfinding.AStar2').  
+A walk action is the action that gets executed by [TinyLife.Actions.ActionType.GoHere](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GoHere 'TinyLife.Actions.ActionType.GoHere') if the distance is short enough, or before and after driving part of the way to the action location.  
 ```csharp
 public class WalkAction : TinyLife.Actions.PathfindAction
 ```
@@ -24,6 +23,17 @@ The type to create this action from
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The information for this action
   
+  
+### Fields
+<a name='TinyLife_Actions_WalkAction_DrainEnergy'></a>
+## WalkAction.DrainEnergy Field
+A field that determines whether this walk action should drain the underlying [Person](Person 'TinyLife.Objects.Person')'s [TinyLife.NeedType.Energy](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.NeedType.Energy 'TinyLife.NeedType.Energy') need.  
+By default, this value is set to true.  
+```csharp
+public bool DrainEnergy;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 ### Methods
 <a name='TinyLife_Actions_WalkAction_FindPath(Microsoft_Xna_Framework_Point)'></a>

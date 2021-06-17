@@ -24,7 +24,7 @@ public TinyLife.Actions.Action Action { get; set; }
 ## UnderlyingAction.Initialize(ActionType, ActionInfo) Method
 Initializes the underlying action of this action  
 ```csharp
-public void Initialize(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+public TinyLife.Actions.Action Initialize(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
 ```
 #### Parameters
 <a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
@@ -35,6 +35,8 @@ The type of action to initialize
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The info to pass to the action
   
+#### Returns
+[Action](Action 'TinyLife.Actions.Action')  
   
 <a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## UnderlyingAction.Update(GameTime, TimeSpan, GameSpeed) Method

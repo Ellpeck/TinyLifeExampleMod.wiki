@@ -3,7 +3,7 @@
 ## EmotionModifier Class
 An emotion modifier stores information about a [Person](Person 'TinyLife.Objects.Person')'s current or past actions or events that influenced their [Emotion](Person#TinyLife_Objects_Person_Emotion 'TinyLife.Objects.Person.Emotion') in some way.  
 Each emotion modifier contributes to the person's emotion, and the emotion modifier with the highest combined [Amount](EmotionModifier_Instance#TinyLife_Emotions_EmotionModifier_Instance_Amount 'TinyLife.Emotions.EmotionModifier.Instance.Amount') determines the person's [Emotion](Person#TinyLife_Objects_Person_Emotion 'TinyLife.Objects.Person.Emotion').  
-Emotion modifiers can be applied automatically using [Condition](EmotionModifier#TinyLife_Emotions_EmotionModifier_Condition 'TinyLife.Emotions.EmotionModifier.Condition') or manually using [AddEmotion(EmotionModifier, int, TimeSpan)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan)').  
+Emotion modifiers can be applied automatically using [Condition](EmotionModifier#TinyLife_Emotions_EmotionModifier_Condition 'TinyLife.Emotions.EmotionModifier.Condition') or manually using [AddEmotion(EmotionModifier, int, TimeSpan, bool)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan, bool)').  
 ```csharp
 public class EmotionModifier
 ```
@@ -39,7 +39,7 @@ An optional condition for this modifier
 ## EmotionModifier.Condition Field
 An (optional) condition that has to be met for this emotion modifier to be applied to a person.  
 If this value is non-null, and the value returned by this function is greater than zero, this emotion modifier will be applied to a [Person](Person 'TinyLife.Objects.Person') with the [Amount](EmotionModifier_Instance#TinyLife_Emotions_EmotionModifier_Instance_Amount 'TinyLife.Emotions.EmotionModifier.Instance.Amount') set to the return value.  
-If this value is not set, the emotion modifier has to be applied manually using [AddEmotion(EmotionModifier, int, TimeSpan)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan)').  
+If this value is not set, the emotion modifier has to be applied manually using [AddEmotion(EmotionModifier, int, TimeSpan, bool)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan, bool)').  
 ```csharp
 public readonly Func<Person,int> Condition;
 ```
@@ -48,7 +48,8 @@ public readonly Func<Person,int> Condition;
   
 <a name='TinyLife_Emotions_EmotionModifier_Emotion'></a>
 ## EmotionModifier.Emotion Field
-The [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that this emotion modifier causes (if the [Amount](EmotionModifier_Instance#TinyLife_Emotions_EmotionModifier_Instance_Amount 'TinyLife.Emotions.EmotionModifier.Instance.Amount') is high enough)  
+The [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that this emotion modifier is set to cause (if the [Amount](EmotionModifier_Instance#TinyLife_Emotions_EmotionModifier_Instance_Amount 'TinyLife.Emotions.EmotionModifier.Instance.Amount') is high enough).  
+To retrieve this value for a specific person, [GetCausedEmotion(Person)](EmotionModifier#TinyLife_Emotions_EmotionModifier_GetCausedEmotion(TinyLife_Objects_Person) 'TinyLife.Emotions.EmotionModifier.GetCausedEmotion(TinyLife.Objects.Person)') should be used.  
 ```csharp
 public readonly EmotionType Emotion;
 ```
@@ -83,6 +84,20 @@ public static readonly IDictionary<string,EmotionModifier> Types;
 [System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
   
 ### Methods
+<a name='TinyLife_Emotions_EmotionModifier_GetCausedEmotion(TinyLife_Objects_Person)'></a>
+## EmotionModifier.GetCausedEmotion(Person) Method
+Returns the emotion that is actually caused in the passed [Person](Person 'TinyLife.Objects.Person'), which is either [Emotion](EmotionModifier#TinyLife_Emotions_EmotionModifier_Emotion 'TinyLife.Emotions.EmotionModifier.Emotion') or a context-dependent override.  
+Specifically, this method returns [TinyLife.Emotions.EmotionType.Happy](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Happy 'TinyLife.Emotions.EmotionType.Happy') instead of [TinyLife.Emotions.EmotionType.Frisky](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Frisky 'TinyLife.Emotions.EmotionType.Frisky') for a person who [IsAsexual](Person#TinyLife_Objects_Person_IsAsexual 'TinyLife.Objects.Person.IsAsexual').  
+```csharp
+public TinyLife.Emotions.EmotionType GetCausedEmotion(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Emotions_EmotionModifier_GetCausedEmotion(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+  
+#### Returns
+[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')  
+  
 <a name='TinyLife_Emotions_EmotionModifier_Register(TinyLife_Emotions_EmotionModifier)'></a>
 ## EmotionModifier.Register(EmotionModifier) Method
 Registers the given emotion type into the [Types](EmotionModifier#TinyLife_Emotions_EmotionModifier_Types 'TinyLife.Emotions.EmotionModifier.Types') registry  

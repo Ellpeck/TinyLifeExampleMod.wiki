@@ -50,6 +50,16 @@ public bool AnimateHeldObject;
 #### Field Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='TinyLife_Objects_Person_AnimationSpeed'></a>
+## Person.AnimationSpeed Field
+The speed that this person's animation should run with.  
+Note that this value is not saved to disk, and is reset to null every [Update(GameTime, TimeSpan, GameSpeed)](Person#TinyLife_Objects_Person_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.Person.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame.  
+```csharp
+public float AnimationSpeed;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
 <a name='TinyLife_Objects_Person_CurrentActions'></a>
 ## Person.CurrentActions Field
 The actions that are currently being executed by this person.  
@@ -73,7 +83,7 @@ public Pose CurrentPose;
 <a name='TinyLife_Objects_Person_EmotionModifiers'></a>
 ## Person.EmotionModifiers Field
 The [Instance](EmotionModifier_Instance 'TinyLife.Emotions.EmotionModifier.Instance') objects that are currently applied to this person.  
-To access this collection efficiently, use [AddEmotion(EmotionModifier, int, TimeSpan)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan)'), [RemoveEmotion(EmotionModifier)](Person#TinyLife_Objects_Person_RemoveEmotion(TinyLife_Emotions_EmotionModifier) 'TinyLife.Objects.Person.RemoveEmotion(TinyLife.Emotions.EmotionModifier)') and [LowerEmotion(EmotionType, float, GameSpeed)](Person#TinyLife_Objects_Person_LowerEmotion(TinyLife_Emotions_EmotionType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.LowerEmotion(TinyLife.Emotions.EmotionType, float, TinyLife.GameSpeed)').  
+To access this collection efficiently, use [AddEmotion(EmotionModifier, int, TimeSpan, bool)](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool) 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan, bool)'), [RemoveEmotion(EmotionModifier)](Person#TinyLife_Objects_Person_RemoveEmotion(TinyLife_Emotions_EmotionModifier) 'TinyLife.Objects.Person.RemoveEmotion(TinyLife.Emotions.EmotionModifier)') and [LowerEmotion(EmotionType, float, GameSpeed)](Person#TinyLife_Objects_Person_LowerEmotion(TinyLife_Emotions_EmotionType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.LowerEmotion(TinyLife.Emotions.EmotionType, float, TinyLife.GameSpeed)').  
 ```csharp
 public readonly List<Instance> EmotionModifiers;
 ```
@@ -99,6 +109,24 @@ public Nullable<Direction2> HeldObjectRotation;
 ```
 #### Field Value
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Objects_Person_IsAromantic'></a>
+## Person.IsAromantic Field
+A field that stores whether this person is aromantic  
+```csharp
+public bool IsAromantic;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Objects_Person_IsAsexual'></a>
+## Person.IsAsexual Field
+A field that stores whether this person is asexual  
+```csharp
+public bool IsAsexual;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='TinyLife_Objects_Person_LastBedSleptIn'></a>
 ## Person.LastBedSleptIn Field
@@ -147,6 +175,16 @@ public readonly Dictionary<string,Need> Needs;
 #### Field Value
 [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[Need](Need 'TinyLife.Need')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
   
+<a name='TinyLife_Objects_Person_Outfits'></a>
+## Person.Outfits Field
+A list of the outfits that this person has, gathered by the [CharacterCreator](CharacterCreator 'TinyLife.Uis.CharacterCreator').  
+Each outfit is a dictionary that matches a [WornClothes](WornClothes 'TinyLife.Objects.WornClothes') item to its layer.  
+```csharp
+public readonly List<Dictionary<ClothesLayer,WornClothes>> Outfits;
+```
+#### Field Value
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[WornClothes](WornClothes 'TinyLife.Objects.WornClothes')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+  
 <a name='TinyLife_Objects_Person_PersonalityTypes'></a>
 ## Person.PersonalityTypes Field
 The names of the [PersonalityType](PersonalityType 'TinyLife.PersonalityType') values that this person has.  
@@ -179,7 +217,7 @@ public readonly List<Project> Projects;
   
 <a name='TinyLife_Objects_Person_RecentActions'></a>
 ## Person.RecentActions Field
-The [ActionType](ActionType 'TinyLife.Actions.ActionType') of actions that this person has done recently, in order that they have been done in.  
+The [ActionType](ActionType 'TinyLife.Actions.ActionType') of actions that this person has done recently, in order that they have been done in, with the most recent action being at the end of the list.  
 Note that the size of this list never exceeds [MaxRecentActionsAmount](Person#TinyLife_Objects_Person_MaxRecentActionsAmount 'TinyLife.Objects.Person.MaxRecentActionsAmount').  
 Completed actions are added to this queue automatically.  
 ```csharp
@@ -207,16 +245,6 @@ public readonly Dictionary<string,Skill> Skills;
 ```
 #### Field Value
 [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[Skill](Skill 'TinyLife.Skills.Skill')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
-  
-<a name='TinyLife_Objects_Person_WornClothes'></a>
-## Person.WornClothes Field
-The [WornClothes](Person#TinyLife_Objects_Person_WornClothes 'TinyLife.Objects.Person.WornClothes') that this person is currently wearing on each of their [ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')s.  
-If a person is not wearing any clothes on any given layer, this dictionary will not contain it.  
-```csharp
-public readonly Dictionary<ClothesLayer,WornClothes> WornClothes;
-```
-#### Field Value
-[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[WornClothes](WornClothes 'TinyLife.Objects.WornClothes')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
   
 <a name='TinyLife_Objects_Person_WornLayers'></a>
 ## Person.WornLayers Field
@@ -247,6 +275,25 @@ public TinyLife.Actions.Emote CurrentEmote { get; set; }
 ```
 #### Property Value
 [Emote](Emote 'TinyLife.Actions.Emote')
+  
+<a name='TinyLife_Objects_Person_CurrentOutfit'></a>
+## Person.CurrentOutfit Property
+Returns the outfit that this person is currently wearing, which is the [Outfits](Person#TinyLife_Objects_Person_Outfits 'TinyLife.Objects.Person.Outfits') entry at the [CurrentOutfitIndex](Person#TinyLife_Objects_Person_CurrentOutfitIndex 'TinyLife.Objects.Person.CurrentOutfitIndex').  
+```csharp
+public System.Collections.Generic.Dictionary<TinyLife.Objects.ClothesLayer,TinyLife.Objects.WornClothes> CurrentOutfit { get; }
+```
+#### Property Value
+[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[WornClothes](WornClothes 'TinyLife.Objects.WornClothes')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
+  
+<a name='TinyLife_Objects_Person_CurrentOutfitIndex'></a>
+## Person.CurrentOutfitIndex Property
+The index of the outfit, in the [Outfits](Person#TinyLife_Objects_Person_Outfits 'TinyLife.Objects.Person.Outfits') list, that this person is currently wearing.  
+To change this value, use [SetCurrentOutfit(ClothesIntention, float)](Person#TinyLife_Objects_Person_SetCurrentOutfit(TinyLife_Objects_ClothesIntention_float) 'TinyLife.Objects.Person.SetCurrentOutfit(TinyLife.Objects.ClothesIntention, float)') or [SetCurrentOutfit(int)](Person#TinyLife_Objects_Person_SetCurrentOutfit(int) 'TinyLife.Objects.Person.SetCurrentOutfit(int)').  
+```csharp
+public int CurrentOutfitIndex { get; set; }
+```
+#### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
 <a name='TinyLife_Objects_Person_CurrentRoom'></a>
 ## Person.CurrentRoom Property
@@ -424,29 +471,49 @@ public Microsoft.Xna.Framework.Vector2 VisualPosition { get; }
 #### Property Value
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
   
+<a name='TinyLife_Objects_Person_WornClothes'></a>
+## Person.WornClothes Property
+This dictionary is obsolete. Use [CurrentOutfit](Person#TinyLife_Objects_Person_CurrentOutfit 'TinyLife.Objects.Person.CurrentOutfit') instead.  
+```csharp
+public System.Collections.Generic.Dictionary<TinyLife.Objects.ClothesLayer,TinyLife.Objects.WornClothes> WornClothes { get; set; }
+```
+#### Property Value
+[System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[WornClothes](WornClothes 'TinyLife.Objects.WornClothes')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
+  
 ### Methods
-<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan)'></a>
-## Person.AddEmotion(EmotionModifier, int, TimeSpan) Method
+<a name='TinyLife_Objects_Person_~Person()'></a>
+## Person.~Person() Method
+Allows an object to try to free resources and perform other cleanup operations before it is reclaimed by garbage collection.
+```csharp
+~Person();
+```
+  
+<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)'></a>
+## Person.AddEmotion(EmotionModifier, int, TimeSpan, bool) Method
 Adds the given [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') with the given intensity and time  
 ```csharp
-public bool AddEmotion(TinyLife.Emotions.EmotionModifier type, int amount, System.TimeSpan time);
+public bool AddEmotion(TinyLife.Emotions.EmotionModifier type, int amount, System.TimeSpan time, bool increaseExisting=false);
 ```
 #### Parameters
-<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan)_type'></a>
+<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)_type'></a>
 `type` [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier')  
 The type of emotion to add
   
-<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan)_amount'></a>
+<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)_amount'></a>
 `amount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The intensity of the emotion to add
   
-<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan)_time'></a>
+<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)_time'></a>
 `time` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
 The amount of in-game time the emotion should last for
   
+<a name='TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)_increaseExisting'></a>
+`increaseExisting` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether existing emotion modifiers of the same type should be increased by the given time and amount. If this is false, existing emotions get removed instead.
+  
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether the emotion could be added or it was already applied
+Whether the emotion could be added or it was already applied. If [increaseExisting](Person#TinyLife_Objects_Person_AddEmotion(TinyLife_Emotions_EmotionModifier_int_System_TimeSpan_bool)_increaseExisting 'TinyLife.Objects.Person.AddEmotion(TinyLife.Emotions.EmotionModifier, int, System.TimeSpan, bool).increaseExisting') is true, this method always returns true.
   
 <a name='TinyLife_Objects_Person_CancelAction(TinyLife_Actions_Action_TinyLife_Actions_Action_bool)'></a>
 ## Person.CancelAction(Action, Action, bool) Method
@@ -743,7 +810,7 @@ The person's efficiency, which is a value close to or equal to 1
 ## Person.GetFreeActionSpotInfo(Person, ObjectCategory) Method
 Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
 ```csharp
-public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public override TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Person_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
@@ -819,6 +886,26 @@ public override MLEM.Ui.Elements.Tooltip GetHoverInfo();
 #### Returns
 [MLEM.Ui.Elements.Tooltip](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Tooltip 'MLEM.Ui.Elements.Tooltip')  
 The tooltip to display
+  
+<a name='TinyLife_Objects_Person_GetMatchingOutfit(TinyLife_Objects_ClothesIntention_float)'></a>
+## Person.GetMatchingOutfit(ClothesIntention, float) Method
+Returns the index of the [Outfits](Person#TinyLife_Objects_Person_Outfits 'TinyLife.Objects.Person.Outfits') collection that best matches the given [ClothesIntention](ClothesIntention 'TinyLife.Objects.ClothesIntention').  
+This method internally uses [GetIntentionMatchingOutfit(IEnumerable&lt;IEnumerable&lt;Clothes&gt;&gt;, ClothesIntention, float)](Clothes#TinyLife_Objects_Clothes_GetIntentionMatchingOutfit(System_Collections_Generic_IEnumerable_System_Collections_Generic_IEnumerable_TinyLife_Objects_Clothes___TinyLife_Objects_ClothesIntention_float) 'TinyLife.Objects.Clothes.GetIntentionMatchingOutfit(System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.IEnumerable&lt;TinyLife.Objects.Clothes&gt;&gt;, TinyLife.Objects.ClothesIntention, float)').  
+```csharp
+public int GetMatchingOutfit(TinyLife.Objects.ClothesIntention intention, float requiredMatchPercentage=0f);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetMatchingOutfit(TinyLife_Objects_ClothesIntention_float)_intention'></a>
+`intention` [ClothesIntention](ClothesIntention 'TinyLife.Objects.ClothesIntention')  
+The intention to match the best outfit to
+  
+<a name='TinyLife_Objects_Person_GetMatchingOutfit(TinyLife_Objects_ClothesIntention_float)_requiredMatchPercentage'></a>
+`requiredMatchPercentage` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+An optional minimum percentage that the returned outfit needs to have. If this is greater than 0, this method can return -1, meaning no outfit is sufficiently matching.
+  
+#### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The index in the [Outfits](Person#TinyLife_Objects_Person_Outfits 'TinyLife.Objects.Person.Outfits') collection that best matches the intention, or -1 if [requiredMatchPercentage](Person#TinyLife_Objects_Person_GetMatchingOutfit(TinyLife_Objects_ClothesIntention_float)_requiredMatchPercentage 'TinyLife.Objects.Person.GetMatchingOutfit(TinyLife.Objects.ClothesIntention, float).requiredMatchPercentage') is set and there is no sufficient match
   
 <a name='TinyLife_Objects_Person_GetNeed(TinyLife_NeedType)'></a>
 ## Person.GetNeed(NeedType) Method
@@ -1164,6 +1251,34 @@ Whether or not the visual position should be updated to enter the spot
 The rotation that this person should get, or null to use the spot's default rotation
   
   
+<a name='TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)'></a>
+## Person.OccupyFreeActionSpot(Furniture, ObjectCategory, bool, Nullable&lt;Direction2&gt;) Method
+This is a shorthand method for [GetFreeActionSpot(Person, ObjectCategory)](Furniture#TinyLife_Objects_Furniture_GetFreeActionSpot(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory) 'TinyLife.Objects.Furniture.GetFreeActionSpot(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory)') and [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)').  
+Note that this method needs to be called every update frame for the person to keep occupying the action spot.  
+```csharp
+public bool OccupyFreeActionSpot(TinyLife.Objects.Furniture furniture, TinyLife.Objects.ObjectCategory context=null, bool enter=false, System.Nullable<MLEM.Misc.Direction2> rotation=null);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)_furniture'></a>
+`furniture` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The furniture whose object spot to occupy
+  
+<a name='TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)_context'></a>
+`context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+The category that the action spot should have
+  
+<a name='TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)_enter'></a>
+`enter` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not the action spot should be entered
+  
+<a name='TinyLife_Objects_Person_OccupyFreeActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)_rotation'></a>
+`rotation` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The rotation that the person should have, or the action spot's rotation by default
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not we were able to occupy a free action spot
+  
 <a name='TinyLife_Objects_Person_RemoveEmotion(TinyLife_Emotions_EmotionModifier)'></a>
 ## Person.RemoveEmotion(EmotionModifier) Method
 Removes the given [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') from this person's [EmotionModifiers](Person#TinyLife_Objects_Person_EmotionModifiers 'TinyLife.Objects.Person.EmotionModifiers')
@@ -1212,6 +1327,39 @@ The amount to restore this need by
 `speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The speed that the need gain should be influenced by
   
+  
+<a name='TinyLife_Objects_Person_SetCurrentOutfit(int)'></a>
+## Person.SetCurrentOutfit(int) Method
+Sets this person's [CurrentOutfitIndex](Person#TinyLife_Objects_Person_CurrentOutfitIndex 'TinyLife.Objects.Person.CurrentOutfitIndex') to the given index.  
+Additionally, this method updates this person's animation and portrait to the new outfit.  
+```csharp
+public void SetCurrentOutfit(int index);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_SetCurrentOutfit(int)_index'></a>
+`index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The index to set
+  
+  
+<a name='TinyLife_Objects_Person_SetCurrentOutfit(TinyLife_Objects_ClothesIntention_float)'></a>
+## Person.SetCurrentOutfit(ClothesIntention, float) Method
+Sets the current outfit to an outfit that matches the given [ClothesIntention](ClothesIntention 'TinyLife.Objects.ClothesIntention').  
+This method returns whether [GetMatchingOutfit(ClothesIntention, float)](Person#TinyLife_Objects_Person_GetMatchingOutfit(TinyLife_Objects_ClothesIntention_float) 'TinyLife.Objects.Person.GetMatchingOutfit(TinyLife.Objects.ClothesIntention, float)') returned a valid outfit index or if no matching outfit could be found.  
+```csharp
+public bool SetCurrentOutfit(TinyLife.Objects.ClothesIntention intention, float requiredMatchPercentage=0f);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_SetCurrentOutfit(TinyLife_Objects_ClothesIntention_float)_intention'></a>
+`intention` [ClothesIntention](ClothesIntention 'TinyLife.Objects.ClothesIntention')  
+The intention to match the best outfit to
+  
+<a name='TinyLife_Objects_Person_SetCurrentOutfit(TinyLife_Objects_ClothesIntention_float)_requiredMatchPercentage'></a>
+`requiredMatchPercentage` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+An optional minimum percentage that the returned outfit needs to have. If this is greater than 0, this method can return false, meaning no outfit is sufficiently matching.
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+True if an outfit could be found, or false if [requiredMatchPercentage](Person#TinyLife_Objects_Person_SetCurrentOutfit(TinyLife_Objects_ClothesIntention_float)_requiredMatchPercentage 'TinyLife.Objects.Person.SetCurrentOutfit(TinyLife.Objects.ClothesIntention, float).requiredMatchPercentage') is greater than 0 and no sufficiently matching outfit could be found
   
 <a name='TinyLife_Objects_Person_SetHeldObject(TinyLife_Objects_Furniture)'></a>
 ## Person.SetHeldObject(Furniture) Method
@@ -1357,6 +1505,16 @@ public event OnActionsChanged;
 ```
 #### Event Type
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
+<a name='TinyLife_Objects_Person_OnActionsCompleted'></a>
+## Person.OnActionsCompleted Event
+An event that is invoked when an [Action](Action 'TinyLife.Actions.Action') is completed, no matter the resulting [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType').  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnActionsCompleted;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[Action](Action 'TinyLife.Actions.Action')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='TinyLife_Objects_Person_OnEmotionChanged'></a>
 ## Person.OnEmotionChanged Event

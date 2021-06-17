@@ -269,7 +269,7 @@ A set of categories that this object has
 ## MapObject.GetFreeActionSpotInfo(Person, ObjectCategory) Method
 Returns the first free action spot, packed into an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo').  
 ```csharp
-public virtual TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=TinyLife.Objects.ObjectCategory.Nothing);
+public virtual TinyLife.Actions.ActionInfo GetFreeActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory context=null);
 ```
 #### Parameters
 <a name='TinyLife_Objects_MapObject_GetFreeActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory)_person'></a>
@@ -298,7 +298,6 @@ The tooltip to display
 <a name='TinyLife_Objects_MapObject_GetModCategory(string)'></a>
 ## MapObject.GetModCategory(string) Method
 Adds and returns a custom [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') with the given name.  
-Note that the returned category is not [System.Enum.IsDefined(System.Type,System.Object)](https://docs.microsoft.com/en-us/dotnet/api/System.Enum.IsDefined#System_Enum_IsDefined_System_Type,System_Object_ 'System.Enum.IsDefined(System.Type,System.Object)'), and thus, does not have a name.  
 The returned category is guaranteed to be unique and mapped to the given name. Additionally, it can be used in combined flags, as it is not a combined flag itself.  
 ```csharp
 public static TinyLife.Objects.ObjectCategory GetModCategory(string name);
