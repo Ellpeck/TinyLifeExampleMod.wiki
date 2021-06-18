@@ -246,6 +246,16 @@ public readonly Dictionary<string,Skill> Skills;
 #### Field Value
 [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[Skill](Skill 'TinyLife.Skills.Skill')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')
   
+<a name='TinyLife_Objects_Person_Tint'></a>
+## Person.Tint Field
+A color that this person should render with.  
+Note that this value is not saved to disk, and is reset to null every [Update(GameTime, TimeSpan, GameSpeed)](Person#TinyLife_Objects_Person_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Objects.Person.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame.  
+```csharp
+public Nullable<Color> Tint;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
 <a name='TinyLife_Objects_Person_WornLayers'></a>
 ## Person.WornLayers Field
 The [ClothesLayer](ClothesLayer 'TinyLife.Objects.ClothesLayer') flags that represent what layers this person is currently wearing.  

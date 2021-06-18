@@ -22,3 +22,7 @@ This is only used by the "Die" cheat.
 A death reason that represents that a person died from hunger.  
 This value is used by [TinyLife.Actions.StarveAction](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.StarveAction 'TinyLife.Actions.StarveAction').  
   
+<a name='TinyLife_Objects_Person_DeathReason_TooMuchProtein'></a>
+`TooMuchProtein` 3  
+A death reason that represents that a person died from drinking too many protein shakes  
+  

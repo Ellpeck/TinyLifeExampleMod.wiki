@@ -94,6 +94,16 @@ public static readonly IDictionary<string,FoodType> Types;
 [System.Collections.Generic.IDictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')[FoodType](FoodType 'TinyLife.Skills.FoodType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IDictionary-2 'System.Collections.Generic.IDictionary`2')
   
 ### Properties
+<a name='TinyLife_Skills_FoodType_CanEat'></a>
+## FoodType.CanEat Property
+An optional [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether this food item can be eaten.  
+If this is null, which is also the default value, this food item can always be eaten.  
+```csharp
+public TinyLife.Actions.ActionType.CanExecuteDelegate CanEat { get; set; }
+```
+#### Property Value
+[CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)')
+  
 <a name='TinyLife_Skills_FoodType_DisplayName'></a>
 ## FoodType.DisplayName Property
 This food type's [Name](FoodType#TinyLife_Skills_FoodType_Name 'TinyLife.Skills.FoodType.Name'), but localized using [Food](LnCategory#TinyLife_LnCategory_Food 'TinyLife.LnCategory.Food')

@@ -1,6 +1,9 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## DieAction Class
+An action that is invoked when a [Person](Person 'TinyLife.Objects.Person') should [Die(DeathReason, bool)](Person#TinyLife_Objects_Person_Die(TinyLife_Objects_Person_DeathReason_bool) 'TinyLife.Objects.Person.Die(TinyLife.Objects.Person.DeathReason, bool)').  
+All default [DeathReason](Person_DeathReason 'TinyLife.Objects.Person.DeathReason') values are handled by this action.  
+To enqueue this action efficiently, use [Enqueue(Person, DeathReason)](DieAction#TinyLife_Actions_DieAction_Enqueue(TinyLife_Objects_Person_TinyLife_Objects_Person_DeathReason) 'TinyLife.Actions.DieAction.Enqueue(TinyLife.Objects.Person, TinyLife.Objects.Person.DeathReason)').  
 ```csharp
 public class DieAction : TinyLife.Actions.Action
 ```
@@ -22,6 +25,16 @@ The type to create this action from
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The information for this action
   
+  
+### Fields
+<a name='TinyLife_Actions_DieAction_Reason'></a>
+## DieAction.Reason Field
+The reason of death  
+```csharp
+public DeathReason Reason;
+```
+#### Field Value
+[DeathReason](Person_DeathReason 'TinyLife.Objects.Person.DeathReason')
   
 ### Methods
 <a name='TinyLife_Actions_DieAction_CanCancel(TinyLife_Actions_Action)'></a>
@@ -61,6 +74,23 @@ The type of action that should be enqueued
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not enqueueing a social action is possible
+  
+<a name='TinyLife_Actions_DieAction_Enqueue(TinyLife_Objects_Person_TinyLife_Objects_Person_DeathReason)'></a>
+## DieAction.Enqueue(Person, DeathReason) Method
+Enqueues a [DieAction](DieAction 'TinyLife.Actions.DieAction') for the given [Person](Person 'TinyLife.Objects.Person').  
+The enqueued action receives priority, and all other current actions are canceled.  
+```csharp
+public static void Enqueue(TinyLife.Objects.Person person, TinyLife.Objects.Person.DeathReason reason);
+```
+#### Parameters
+<a name='TinyLife_Actions_DieAction_Enqueue(TinyLife_Objects_Person_TinyLife_Objects_Person_DeathReason)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that should die
+  
+<a name='TinyLife_Actions_DieAction_Enqueue(TinyLife_Objects_Person_TinyLife_Objects_Person_DeathReason)_reason'></a>
+`reason` [DeathReason](Person_DeathReason 'TinyLife.Objects.Person.DeathReason')  
+The reason for their death
+  
   
 <a name='TinyLife_Actions_DieAction_GetDisplayName()'></a>
 ## DieAction.GetDisplayName() Method

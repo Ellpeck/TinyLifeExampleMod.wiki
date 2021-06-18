@@ -1,6 +1,9 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Objects](TinyLife_Objects 'TinyLife.Objects')
 ## OverlayWallHanging Class
+A class for a wall-hung object like [TinyLife.Objects.FurnitureType.LgbtFlags](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.LgbtFlags 'TinyLife.Objects.FurnitureType.LgbtFlags') and [TinyLife.Objects.FurnitureType.WorkoutPosters](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.WorkoutPosters 'TinyLife.Objects.FurnitureType.WorkoutPosters').  
+Objects that use this class have a default "border" texture that requires all rotations to be present as usual, and an overlay texture that automatically gets rotated and mirrored.  
+To set a default border texture that is different from the overlay, [TextureName](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_TextureName 'TinyLife.Objects.FurnitureType.TypeSettings.TextureName') should be set explicitly.  
 ```csharp
 public class OverlayWallHanging : TinyLife.Objects.Furniture
 ```
