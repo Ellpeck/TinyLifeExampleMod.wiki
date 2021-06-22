@@ -199,7 +199,7 @@ The wall to add
   
 <a name='TinyLife_World_Map_AddWall(TinyLife_World_Wall_bool)_initializeRooms'></a>
 `initializeRooms` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether rooms should be re-calculated. Defaults to true.
+Whether added rooms should have concrete and roofing added to them. Defaults to true.
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -921,16 +921,20 @@ public void RemoveRoof(TinyLife.World.Roof roof);
 The roof to remove
   
   
-<a name='TinyLife_World_Map_RemoveWall(TinyLife_World_Wall)'></a>
-## Map.RemoveWall(Wall) Method
+<a name='TinyLife_World_Map_RemoveWall(TinyLife_World_Wall_bool)'></a>
+## Map.RemoveWall(Wall, bool) Method
 Removes the given wall from the map  
 ```csharp
-public bool RemoveWall(TinyLife.World.Wall wall);
+public bool RemoveWall(TinyLife.World.Wall wall, bool initializeRooms=true);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_RemoveWall(TinyLife_World_Wall)_wall'></a>
+<a name='TinyLife_World_Map_RemoveWall(TinyLife_World_Wall_bool)_wall'></a>
 `wall` [Wall](Wall 'TinyLife.World.Wall')  
 The wall to remove
+  
+<a name='TinyLife_World_Map_RemoveWall(TinyLife_World_Wall_bool)_initializeRooms'></a>
+`initializeRooms` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether added rooms should have concrete and roofing added to them. Defaults to true.
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

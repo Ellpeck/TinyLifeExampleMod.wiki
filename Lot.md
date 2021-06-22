@@ -244,6 +244,19 @@ public void Move(Microsoft.Xna.Framework.Point offset);
 The offset to move the lot by
   
   
+<a name='TinyLife_World_Lot_Rotate(bool)'></a>
+## Lot.Rotate(bool) Method
+Rotates the lot in the given direction, which is either clockwise or counter-clockwise.  
+If the lot can't be rotated into a rotation, that rotation is skipped.  
+```csharp
+public void Rotate(bool ccw);
+```
+#### Parameters
+<a name='TinyLife_World_Lot_Rotate(bool)_ccw'></a>
+`ccw` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the rotation should be counter-clockwise
+  
+  
 <a name='TinyLife_World_Lot_Validate(TinyLife_World_Map)'></a>
 ## Lot.Validate(Map) Method
 This method is called when this object is loaded from disk.  

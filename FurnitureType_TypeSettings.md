@@ -112,7 +112,7 @@ public Type ConstructedType;
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_DecorativeRating'></a>
 ## FurnitureType.TypeSettings.DecorativeRating Field
 A function that returns an integer for a given [Furniture](Furniture 'TinyLife.Objects.Furniture') instance of this type.  
-The integer represents the decoration (or prettiness) rating of the object. The rating determines [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') values like [TinyLife.Emotions.EmotionModifier.UglySurroundings](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionModifier.UglySurroundings 'TinyLife.Emotions.EmotionModifier.UglySurroundings').  
+The integer represents the decoration (or prettiness) rating of the object. The rating determines some [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') values.  
 A negative return value makes the object be perceived as ugly, whereas a positive rating makes the object be perceived as pretty.  
 By default, this function returns 0.  
 ```csharp

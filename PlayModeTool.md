@@ -26,6 +26,15 @@ public TinyLife.Objects.Person SelectedPerson { get; set; }
 #### Property Value
 [Person](Person 'TinyLife.Objects.Person')
   
+<a name='TinyLife_Tools_PlayModeTool_SelectedStat'></a>
+## PlayModeTool.SelectedStat Property
+The [StatType](PlayModeTool_StatType 'TinyLife.Tools.PlayModeTool.StatType') that is currently se  
+```csharp
+public TinyLife.Tools.PlayModeTool.StatType SelectedStat { get; set; }
+```
+#### Property Value
+[StatType](PlayModeTool_StatType 'TinyLife.Tools.PlayModeTool.StatType')
+  
 ### Methods
 <a name='TinyLife_Tools_PlayModeTool_Closed()'></a>
 ## PlayModeTool.Closed() Method

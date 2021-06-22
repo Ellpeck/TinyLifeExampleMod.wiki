@@ -270,6 +270,7 @@ Whether this action is automatic (unused)
 <a name='TinyLife_Actions_ActionType_IsDislikedOrMean(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.IsDislikedOrMean(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if the action is executed manually, the given [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s person has the [TinyLife.PersonalityType.Mean](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.PersonalityType.Mean 'TinyLife.PersonalityType.Mean') personality type, or if the interaction partner has the [Disliked](RelationshipType#TinyLife_RelationshipType_Disliked 'TinyLife.RelationshipType.Disliked') relationship type (or lower).  
+If the person's current [Emotion](Person#TinyLife_Objects_Person_Emotion 'TinyLife.Objects.Person.Emotion') is [TinyLife.Emotions.EmotionType.Angry](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Emotions.EmotionType.Angry 'TinyLife.Emotions.EmotionType.Angry'), this method also returns [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid').  
 ```csharp
 public static TinyLife.Actions.ActionType.CanExecuteResult IsDislikedOrMean(TinyLife.Actions.ActionInfo info, bool automatic);
 ```

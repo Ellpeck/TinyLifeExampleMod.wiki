@@ -32,6 +32,10 @@ A localization category for food items
 `Hints` 9  
 A localization category for hints that display in the loading screen 
   
+<a name='TinyLife_LnCategory_InGameHints'></a>
+`InGameHints` 10  
+A localization category for text related to [InGameHint](InGameHint 'TinyLife.Uis.InGameHint')
+  
 <a name='TinyLife_LnCategory_Jobs'></a>
 `Jobs` 7  
 A localization category for text related to [Job](Job 'TinyLife.Goals.Job')

@@ -45,6 +45,37 @@ public override TinyLife.Uis.CursorType GetMouseCursor();
 [CursorType](CursorType 'TinyLife.Uis.CursorType')  
 The cursor type
   
+<a name='TinyLife_Tools_RemoveTool_PlayDestroySound()'></a>
+## RemoveTool.PlayDestroySound() Method
+Plays the destroy sound  
+```csharp
+public static void PlayDestroySound();
+```
+  
+<a name='TinyLife_Tools_RemoveTool_RemoveFurniture(TinyLife_Objects_Furniture)'></a>
+## RemoveTool.RemoveFurniture(Furniture) Method
+Removes the given furniture from the world, additionally removing all of its [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()') and adding the required amount of [Money](Tool#TinyLife_Tools_Tool_Money 'TinyLife.Tools.Tool.Money')
+```csharp
+public static void RemoveFurniture(TinyLife.Objects.Furniture furniture);
+```
+#### Parameters
+<a name='TinyLife_Tools_RemoveTool_RemoveFurniture(TinyLife_Objects_Furniture)_furniture'></a>
+`furniture` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The furniture item to remove
+  
+  
+<a name='TinyLife_Tools_RemoveTool_RemoveWall(TinyLife_World_Wall)'></a>
+## RemoveTool.RemoveWall(Wall) Method
+Removes the given wall from the world, additionally removing any hanging [Furniture](Furniture 'TinyLife.Objects.Furniture') and adding the required amount of [Money](Tool#TinyLife_Tools_Tool_Money 'TinyLife.Tools.Tool.Money')
+```csharp
+public static void RemoveWall(TinyLife.World.Wall wall);
+```
+#### Parameters
+<a name='TinyLife_Tools_RemoveTool_RemoveWall(TinyLife_World_Wall)_wall'></a>
+`wall` [Wall](Wall 'TinyLife.World.Wall')  
+The wall to remove
+  
+  
 <a name='TinyLife_Tools_RemoveTool_ShouldHighlightSelectedObject()'></a>
 ## RemoveTool.ShouldHighlightSelectedObject() Method
 Whether or not the [SelectedObject](Tool#TinyLife_Tools_Tool_SelectedObject 'TinyLife.Tools.Tool.SelectedObject') should currently have a white highlight around it.  

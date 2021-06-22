@@ -518,6 +518,14 @@ The area that should be checked for
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 true if this object intersects with the given rectangle
   
+<a name='TinyLife_Objects_Furniture_NotifyNeighbors()'></a>
+## Furniture.NotifyNeighbors() Method
+Notifies all of the neighboring [Furniture](Furniture 'TinyLife.Objects.Furniture') objects of a change by calling their [OnNeighborChanged(Furniture)](Furniture#TinyLife_Objects_Furniture_OnNeighborChanged(TinyLife_Objects_Furniture) 'TinyLife.Objects.Furniture.OnNeighborChanged(TinyLife.Objects.Furniture)') methods.  
+This is used by things like fences, which change their orientation if their neighbors are added or removed.  
+```csharp
+public void NotifyNeighbors();
+```
+  
 <a name='TinyLife_Objects_Furniture_OnAdded()'></a>
 ## Furniture.OnAdded() Method
 This method is called when this object is added to a [Map](MapObject#TinyLife_Objects_MapObject_Map 'TinyLife.Objects.MapObject.Map').  

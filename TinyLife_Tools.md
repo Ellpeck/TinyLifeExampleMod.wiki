@@ -20,3 +20,4 @@
 | Enums | |
 | :--- | :--- |
 | [FurnitureTool.Tab](FurnitureTool_Tab 'TinyLife.Tools.FurnitureTool.Tab') | A flags enumeration that represents the tabs of the [FurnitureTool](FurnitureTool 'TinyLife.Tools.FurnitureTool') that objects can display in<br/> |
+| [PlayModeTool.StatType](PlayModeTool_StatType 'TinyLife.Tools.PlayModeTool.StatType') | An enumeration that represents all the tabs, or stat types, that can be displayed in the [PlayModeTool](PlayModeTool 'TinyLife.Tools.PlayModeTool') |

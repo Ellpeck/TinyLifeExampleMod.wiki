@@ -3,10 +3,10 @@
 ## Options Class
 The game's options, which are displayed in the [TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Uis.Menus.InitializeOptions#TinyLife_Uis_Menus_InitializeOptions_MLEM_Ui_UiSystem,System_Boolean,System_Boolean_ 'TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)') menu and saved to disk  
 ```csharp
-public class Options
+public class Options : MLEM.Misc.GenericDataHolder
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Options  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [MLEM.Misc.GenericDataHolder](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder 'MLEM.Misc.GenericDataHolder') &#129106; Options  
 ### Fields
 <a name='TinyLife_Options_AutoSaveIntervalSeconds'></a>
 ## Options.AutoSaveIntervalSeconds Field
@@ -17,6 +17,15 @@ public int AutoSaveIntervalSeconds;
 ```
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
+<a name='TinyLife_Options_DisplayedHints'></a>
+## Options.DisplayedHints Field
+The [InGameHint](InGameHint 'TinyLife.Uis.InGameHint') objects that have already been displayed  
+```csharp
+public readonly HashSet<InGameHint> DisplayedHints;
+```
+#### Field Value
+[System.Collections.Generic.HashSet&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')[InGameHint](InGameHint 'TinyLife.Uis.InGameHint')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')
   
 <a name='TinyLife_Options_Fullscreen'></a>
 ## Options.Fullscreen Field
