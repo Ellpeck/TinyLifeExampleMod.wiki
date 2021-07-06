@@ -205,6 +205,48 @@ Whether added rooms should have concrete and roofing added to them. Defaults to 
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the wall could be added successfully
   
+<a name='TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_)'></a>
+## Map.ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;) Method
+Applies the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') to the given position in world space  
+```csharp
+public Microsoft.Xna.Framework.Vector2 ApplyCameraRotation(Microsoft.Xna.Framework.Vector2 worldPos, bool borderOffset=false, System.Nullable<MLEM.Misc.Direction2> cameraRotation=null);
+```
+#### Parameters
+<a name='TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_)_worldPos'></a>
+`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position, in world space
+  
+<a name='TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_)_borderOffset'></a>
+`borderOffset` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether a border offset should be applied. This is useful for tiles and other objects that aren't centered in the middle of their tiles, but that use the top-left corner of a tile for positioning.
+  
+<a name='TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_)_cameraRotation'></a>
+`cameraRotation` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+An optional override camera rotation which should be used in favor of [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation')
+  
+#### Returns
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position in world space, but with camera rotation appplied
+  
+<a name='TinyLife_World_Map_ApplyInverseCameraRotation(Microsoft_Xna_Framework_Vector2_System_Nullable_MLEM_Misc_Direction2_)'></a>
+## Map.ApplyInverseCameraRotation(Vector2, Nullable&lt;Direction2&gt;) Method
+Applies the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') to the given position in world space in reverse, undoing the action done by [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)')
+```csharp
+public Microsoft.Xna.Framework.Vector2 ApplyInverseCameraRotation(Microsoft.Xna.Framework.Vector2 worldPos, System.Nullable<MLEM.Misc.Direction2> cameraRotation=null);
+```
+#### Parameters
+<a name='TinyLife_World_Map_ApplyInverseCameraRotation(Microsoft_Xna_Framework_Vector2_System_Nullable_MLEM_Misc_Direction2_)_worldPos'></a>
+`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position, in world space
+  
+<a name='TinyLife_World_Map_ApplyInverseCameraRotation(Microsoft_Xna_Framework_Vector2_System_Nullable_MLEM_Misc_Direction2_)_cameraRotation'></a>
+`cameraRotation` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+An optional override camera rotation which should be used in favor of [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation')
+  
+#### Returns
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position in world space, but without camera rotation appplied
+  
 <a name='TinyLife_World_Map_CanWalkBetween(TinyLife_Objects_Person_Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Point)'></a>
 ## Map.CanWalkBetween(Person, Point, Point) Method
 Returns whether the given person can walk between the two given positions.  
@@ -230,25 +272,29 @@ The next, neighboring position
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the two locations can be walked between
   
-<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool)'></a>
-## Map.Draw(GameTime, SpriteBatch, bool) Method
+<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool_System_Nullable_MLEM_Misc_RectangleF_)'></a>
+## Map.Draw(GameTime, SpriteBatch, bool, Nullable&lt;RectangleF&gt;) Method
 Draws this map and all of its objects.  
 Note that drawing in this manner uses multiple [Microsoft.Xna.Framework.Graphics.RenderTarget2D](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.RenderTarget2D 'Microsoft.Xna.Framework.Graphics.RenderTarget2D') objects, for things like the ground and the lightmaps.  
 ```csharp
-public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, bool selectionMode);
+public void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, bool selectionMode, System.Nullable<MLEM.Misc.RectangleF> visibleArea=null);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool)_time'></a>
+<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool_System_Nullable_MLEM_Misc_RectangleF_)_time'></a>
 `time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
 The game's time
   
-<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool)_batch'></a>
+<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool_System_Nullable_MLEM_Misc_RectangleF_)_batch'></a>
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch to use for drawing
   
-<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool)_selectionMode'></a>
+<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool_System_Nullable_MLEM_Misc_RectangleF_)_selectionMode'></a>
 `selectionMode` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether we're drawing in selection mode ("ShowSelectionEffect" cheat displays this mode)
+  
+<a name='TinyLife_World_Map_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_bool_System_Nullable_MLEM_Misc_RectangleF_)_visibleArea'></a>
+`visibleArea` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The area that is visible to the camera. If this is null, [MLEM.Cameras.Camera.GetVisibleRectangle](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Cameras.Camera.GetVisibleRectangle 'MLEM.Cameras.Camera.GetVisibleRectangle') is used instead
   
   
 <a name='TinyLife_World_Map_GetClosestEmptyTile(Microsoft_Xna_Framework_Vector2_int_bool_bool_bool)'></a>
@@ -353,24 +399,32 @@ The id to get a dead person by
 [Person](Person 'TinyLife.Objects.Person')  
 The dead person instance, or null if there is none
   
-<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)'></a>
-## Map.GetDepth(Vector2, float, bool) Method
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)'></a>
+## Map.GetDepth(Vector2, float, bool, bool, bool) Method
 Gets the depth that should be used for drawing a [Wall](Wall 'TinyLife.World.Wall') or [Tile](Tile 'TinyLife.World.Tile') at the given position  
 ```csharp
-public float GetDepth(Microsoft.Xna.Framework.Vector2 worldPos, float offset=0f, bool center=true);
+public float GetDepth(Microsoft.Xna.Framework.Vector2 worldPos, float offset=0f, bool center=true, bool borderOffset=false, bool applyCameraRotation=true);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_worldPos'></a>
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_worldPos'></a>
 `worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position to get depth for, in tile coordinates
   
-<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_offset'></a>
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_offset'></a>
 `offset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 An offset added to the depth value
   
-<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool)_center'></a>
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_center'></a>
 `center` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the position should be centered on the x axis
+  
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_borderOffset'></a>
+`borderOffset` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the map border offset should be applied to the camera rotation using [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)'). This value only has an effect if [applyCameraRotation](Map#TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_applyCameraRotation 'TinyLife.World.Map.GetDepth(Microsoft.Xna.Framework.Vector2, float, bool, bool, bool).applyCameraRotation') is true
+  
+<a name='TinyLife_World_Map_GetDepth(Microsoft_Xna_Framework_Vector2_float_bool_bool_bool)_applyCameraRotation'></a>
+`applyCameraRotation` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') should be applied using [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)')
   
 #### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
@@ -779,7 +833,7 @@ public bool IsRoad(Microsoft.Xna.Framework.Point pos);
 <a name='TinyLife_World_Map_LoadStaticMap(string)'></a>
 ## Map.LoadStaticMap(string) Method
 Loads a static map with the given name from the game's content directory.  
-Note that the map is not validated ([Validate()](Map#TinyLife_World_Map_Validate() 'TinyLife.World.Map.Validate()')).  
+Note that the map is not validated ([Validate(Action&lt;string&gt;)](Map#TinyLife_World_Map_Validate(System_Action_string_) 'TinyLife.World.Map.Validate(System.Action&lt;string&gt;)')).  
 ```csharp
 public static TinyLife.World.Map LoadStaticMap(string name);
 ```
@@ -804,6 +858,21 @@ public void MarkDirtyForPathfinding(Microsoft.Xna.Framework.Point pos);
 <a name='TinyLife_World_Map_MarkDirtyForPathfinding(Microsoft_Xna_Framework_Point)_pos'></a>
 `pos` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
 The position to mark dirty
+  
+  
+<a name='TinyLife_World_Map_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
+## Map.OnCameraRotationChanged(Direction2, Direction2) Method
+A method that is called when [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') is changed.  
+When changing camera rotation manually, this method should be called along with the change.  
+```csharp
+public void OnCameraRotationChanged(MLEM.Misc.Direction2 oldRotation, MLEM.Misc.Direction2 newRotation);
+```
+#### Parameters
+<a name='TinyLife_World_Map_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_oldRotation'></a>
+`oldRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+  
+<a name='TinyLife_World_Map_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_newRotation'></a>
+`newRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
   
   
 <a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)'></a>
@@ -989,13 +1058,17 @@ The amount of time that has passed in game
 The speed that the game is set to
   
   
-<a name='TinyLife_World_Map_Validate()'></a>
-## Map.Validate() Method
+<a name='TinyLife_World_Map_Validate(System_Action_string_)'></a>
+## Map.Validate(Action&lt;string&gt;) Method
 This method is called when this object is loaded from disk.  
 When called on a map, each [MapSection](MapSection 'TinyLife.World.MapSection') is validated, and roads and rooms are generated.  
 ```csharp
-public void Validate();
+public void Validate(System.Action<string> setState);
 ```
+#### Parameters
+<a name='TinyLife_World_Map_Validate(System_Action_string_)_setState'></a>
+`setState` [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')  
+  
   
 ### Events
 <a name='TinyLife_World_Map_OnObjectAdded'></a>

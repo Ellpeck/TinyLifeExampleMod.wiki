@@ -44,6 +44,7 @@ public AiSettings Ai;
 ## ActionType.TypeSettings.CanExecute Field
 A delegate that returns a [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult') based on whether the given situation allows this action to be executed.  
 This value is initialized always return [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid').  
+To query this delegate effectively, use [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public CanExecuteDelegate CanExecute;
 ```

@@ -1,7 +1,7 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife](TinyLife 'TinyLife')
 ## Options Class
-The game's options, which are displayed in the [TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Uis.Menus.InitializeOptions#TinyLife_Uis_Menus_InitializeOptions_MLEM_Ui_UiSystem,System_Boolean,System_Boolean_ 'TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)') menu and saved to disk  
+The game's options, which are displayed in the [TinyLife.Uis.OptionsMenu.Initialize(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Uis.OptionsMenu.Initialize#TinyLife_Uis_OptionsMenu_Initialize_MLEM_Ui_UiSystem,System_Boolean,System_Boolean_ 'TinyLife.Uis.OptionsMenu.Initialize(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)') menu and saved to disk  
 ```csharp
 public class Options : MLEM.Misc.GenericDataHolder
 ```
@@ -17,6 +17,17 @@ public int AutoSaveIntervalSeconds;
 ```
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
+<a name='TinyLife_Options_CameraRotation'></a>
+## Options.CameraRotation Field
+The game's camera rotation.  
+To use this value effectively, you can use [ToVisualY(Vector2)](Extensions#TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2) 'TinyLife.Utilities.Extensions.ToVisualY(Microsoft.Xna.Framework.Vector2)'), [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)') and [ApplyInverseCameraRotation(Vector2, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyInverseCameraRotation(Microsoft_Xna_Framework_Vector2_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyInverseCameraRotation(Microsoft.Xna.Framework.Vector2, System.Nullable&lt;MLEM.Misc.Direction2&gt;)').  
+When changing this value, [OnCameraRotationChanged(Direction2, Direction2)](Map#TinyLife_World_Map_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2) 'TinyLife.World.Map.OnCameraRotationChanged(MLEM.Misc.Direction2, MLEM.Misc.Direction2)') should be called for the game's [Map](GameImpl#TinyLife_GameImpl_Map 'TinyLife.GameImpl.Map').  
+```csharp
+public Direction2 CameraRotation;
+```
+#### Field Value
+[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')
   
 <a name='TinyLife_Options_DisplayedHints'></a>
 ## Options.DisplayedHints Field

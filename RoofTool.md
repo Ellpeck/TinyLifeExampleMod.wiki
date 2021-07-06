@@ -45,6 +45,27 @@ public override System.Nullable<TinyLife.WallDisplay> ForceWallsUp();
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[WallDisplay](WallDisplay 'TinyLife.WallDisplay')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The required wall display, or null if the default should be used
   
+<a name='TinyLife_Tools_RoofTool_GetMouseCursor()'></a>
+## RoofTool.GetMouseCursor() Method
+Returns the [CursorType](CursorType 'TinyLife.Uis.CursorType') that this tool should currently display.  
+By default, [Default](CursorType#TinyLife_Uis_CursorType_Default 'TinyLife.Uis.CursorType.Default') is returned.  
+```csharp
+public override TinyLife.Uis.CursorType GetMouseCursor();
+```
+#### Returns
+[CursorType](CursorType 'TinyLife.Uis.CursorType')  
+The cursor type
+  
+<a name='TinyLife_Tools_RoofTool_GetMouseOffsetForCameraRotation()'></a>
+## RoofTool.GetMouseOffsetForCameraRotation() Method
+Returns the mouse offset, in world space, that the [RoofTool](RoofTool 'TinyLife.Tools.RoofTool') uses to select the roof that is currently hovered over  
+```csharp
+public static Microsoft.Xna.Framework.Vector2 GetMouseOffsetForCameraRotation();
+```
+#### Returns
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The mouse offset for the roof tool
+  
 <a name='TinyLife_Tools_RoofTool_InitBuildModeUi(MLEM_Ui_Elements_Panel_MLEM_Ui_Elements_Panel)'></a>
 ## RoofTool.InitBuildModeUi(Panel, Panel) Method
 Override this method to add custom content to the passed ui elements.  

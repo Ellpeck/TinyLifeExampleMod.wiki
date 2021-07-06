@@ -14,6 +14,7 @@ Derived
 &#8627; [GoHereAction](GoHereAction 'TinyLife.Actions.GoHereAction')  
 &#8627; [OutOfTownAction](OutOfTownAction 'TinyLife.Actions.OutOfTownAction')  
 &#8627; [SellAction](SellAction 'TinyLife.Actions.SellAction')  
+&#8627; [SinkAction](SinkAction 'TinyLife.Actions.SinkAction')  
 &#8627; [SitAction](SitAction 'TinyLife.Actions.SitAction')  
 &#8627; [WatchTvAction](WatchTvAction 'TinyLife.Actions.WatchTvAction')  
 &#8627; [WorkAtDeskObjectAction](WorkAtDeskObjectAction 'TinyLife.Actions.WorkAtDeskObjectAction')  

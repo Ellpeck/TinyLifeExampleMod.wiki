@@ -46,6 +46,7 @@
 
 | Delegates | |
 | :--- | :--- |
+| [Person.ActionUpdateDelegate(Action, GameTime, TimeSpan, GameSpeed, EventPhase)](Person_ActionUpdateDelegate(Action_GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.Objects.Person.ActionUpdateDelegate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)') | A delegate used for [OnActionUpdated](Person#TinyLife_Objects_Person_OnActionUpdated 'TinyLife.Objects.Person.OnActionUpdated') |
 | [Person.EfficiencyModifierDelegate(SkillType, float, float)](Person_EfficiencyModifierDelegate(SkillType_float_float) 'TinyLife.Objects.Person.EfficiencyModifierDelegate(TinyLife.Skills.SkillType, float, float)') | A delegate used for [OnGetEfficiencyModifier](Person#TinyLife_Objects_Person_OnGetEfficiencyModifier 'TinyLife.Objects.Person.OnGetEfficiencyModifier') |
 | [Person.PassiveActionPriorityDelegate(ActionType, float)](Person_PassiveActionPriorityDelegate(ActionType_float) 'TinyLife.Objects.Person.PassiveActionPriorityDelegate(TinyLife.Actions.ActionType, float)') | A delegate used for [OnGetPassiveActionPriority](Person#TinyLife_Objects_Person_OnGetPassiveActionPriority 'TinyLife.Objects.Person.OnGetPassiveActionPriority') |
 | [Person.WalkSpeedDelegate(float)](Person_WalkSpeedDelegate(float) 'TinyLife.Objects.Person.WalkSpeedDelegate(float)') | A delegate used for [OnGetWalkSpeed](Person#TinyLife_Objects_Person_OnGetWalkSpeed 'TinyLife.Objects.Person.OnGetWalkSpeed') |

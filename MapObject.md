@@ -106,6 +106,7 @@ public virtual Microsoft.Xna.Framework.Vector2 Position { get; set; }
 ## MapObject.ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool) Method
 This method is called when an [Action](Action 'TinyLife.Actions.Action') that this object is involved in updates, which is every [Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Game.Update#Microsoft_Xna_Framework_Game_Update_Microsoft_Xna_Framework_GameTime_ 'Microsoft.Xna.Framework.Game.Update(Microsoft.Xna.Framework.GameTime)') frame.  
 This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object  
+By default, this method does nothing.  
 ```csharp
 public virtual void ActionUpdate(TinyLife.Actions.Action action, Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed, bool isAuxiliary);
 ```
@@ -361,7 +362,8 @@ true if this object intersects with the given rectangle
 <a name='TinyLife_Objects_MapObject_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)'></a>
 ## MapObject.OnActionCompleted(Action, CompletionType, bool) Method
 This method is called when an [Action](Action 'TinyLife.Actions.Action') that this object is involved in is completed.  
-This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object  
+This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object.  
+By default, this method does nothing.  
 ```csharp
 public virtual void OnActionCompleted(TinyLife.Actions.Action action, TinyLife.Actions.Action.CompletionType type, bool isAuxiliary);
 ```
@@ -386,6 +388,23 @@ By default, it does nothing.
 ```csharp
 public virtual void OnAdded();
 ```
+  
+<a name='TinyLife_Objects_MapObject_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
+## MapObject.OnCameraRotationChanged(Direction2, Direction2) Method
+This method is invoked when the game's camera rotation changes.  
+Additionally, the old and new rotations are passed.  
+```csharp
+public virtual void OnCameraRotationChanged(MLEM.Misc.Direction2 oldRotation, MLEM.Misc.Direction2 newRotation);
+```
+#### Parameters
+<a name='TinyLife_Objects_MapObject_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_oldRotation'></a>
+`oldRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The old camera rotation
+  
+<a name='TinyLife_Objects_MapObject_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_newRotation'></a>
+`newRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The new camera rotation
+  
   
 <a name='TinyLife_Objects_MapObject_OnRemoved()'></a>
 ## MapObject.OnRemoved() Method

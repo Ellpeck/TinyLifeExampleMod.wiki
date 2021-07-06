@@ -77,6 +77,30 @@ public static void CloseLater(this MLEM.Ui.Elements.Element element);
 The element to close
   
   
+<a name='TinyLife_Utilities_Extensions_DrawIsoArea(Microsoft_Xna_Framework_Graphics_SpriteBatch_MLEM_Misc_RectangleF_Microsoft_Xna_Framework_Color_bool)'></a>
+## Extensions.DrawIsoArea(SpriteBatch, RectangleF, Color, bool) Method
+Draws an isometric rectangle with the given data  
+```csharp
+public static void DrawIsoArea(this Microsoft.Xna.Framework.Graphics.SpriteBatch batch, MLEM.Misc.RectangleF area, Microsoft.Xna.Framework.Color color, bool showSize=false);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_DrawIsoArea(Microsoft_Xna_Framework_Graphics_SpriteBatch_MLEM_Misc_RectangleF_Microsoft_Xna_Framework_Color_bool)_batch'></a>
+`batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
+The sprite batch to draw with
+  
+<a name='TinyLife_Utilities_Extensions_DrawIsoArea(Microsoft_Xna_Framework_Graphics_SpriteBatch_MLEM_Misc_RectangleF_Microsoft_Xna_Framework_Color_bool)_area'></a>
+`area` [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF')  
+The area, in world space, to draw a rectangle around
+  
+<a name='TinyLife_Utilities_Extensions_DrawIsoArea(Microsoft_Xna_Framework_Graphics_SpriteBatch_MLEM_Misc_RectangleF_Microsoft_Xna_Framework_Color_bool)_color'></a>
+`color` [Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')  
+The color that the rectangle should have
+  
+<a name='TinyLife_Utilities_Extensions_DrawIsoArea(Microsoft_Xna_Framework_Graphics_SpriteBatch_MLEM_Misc_RectangleF_Microsoft_Xna_Framework_Color_bool)_showSize'></a>
+`showSize` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the rectangle's size in world tiles should be displayed on the screen as a string in the center of the drawn rectangle
+  
+  
 <a name='TinyLife_Utilities_Extensions_GetChanceModifier(TinyLife_Skills_Quality)'></a>
 ## Extensions.GetChanceModifier(Quality) Method
 Returns a chance modifier for the given [Quality](Quality 'TinyLife.Skills.Quality'), which is always greater than 0 and less than or equal to 1.  
@@ -277,29 +301,6 @@ A function to gather the second completion type
 [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 The first non-active completion type, or [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') if there is none
   
-<a name='TinyLife_Utilities_Extensions_RotateBy(MLEM_Misc_Direction2_MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
-## Extensions.RotateBy(Direction2, Direction2, Direction2) Method
-Rotates the given direction by a given reference direction.  
-```csharp
-public static MLEM.Misc.Direction2 RotateBy(this MLEM.Misc.Direction2 dir, MLEM.Misc.Direction2 reference, MLEM.Misc.Direction2 start=MLEM.Misc.Direction2.Up);
-```
-#### Parameters
-<a name='TinyLife_Utilities_Extensions_RotateBy(MLEM_Misc_Direction2_MLEM_Misc_Direction2_MLEM_Misc_Direction2)_dir'></a>
-`dir` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to rotate
-  
-<a name='TinyLife_Utilities_Extensions_RotateBy(MLEM_Misc_Direction2_MLEM_Misc_Direction2_MLEM_Misc_Direction2)_reference'></a>
-`reference` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to rotate by
-  
-<a name='TinyLife_Utilities_Extensions_RotateBy(MLEM_Misc_Direction2_MLEM_Misc_Direction2_MLEM_Misc_Direction2)_start'></a>
-`start` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to use as the default direction, Up by default
-  
-#### Returns
-[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction, rotated by the reference direction
-  
 <a name='TinyLife_Utilities_Extensions_SetTimeSpan(MLEM_Misc_IGenericDataHolder_string_System_TimeSpan)'></a>
 ## Extensions.SetTimeSpan(IGenericDataHolder, string, TimeSpan) Method
 Sets a time span to the object's generic data.  
@@ -338,20 +339,28 @@ The quality
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 A localized string representing the quality
   
-<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool)'></a>
-## Extensions.ToScreenPos(Vector2, bool) Method
+<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)'></a>
+## Extensions.ToScreenPos(Vector2, bool, bool, bool) Method
 Converts the given world-space position into a draw-space position  
 ```csharp
-public static Microsoft.Xna.Framework.Vector2 ToScreenPos(this Microsoft.Xna.Framework.Vector2 position, bool center=false);
+public static Microsoft.Xna.Framework.Vector2 ToScreenPos(this Microsoft.Xna.Framework.Vector2 position, bool center=false, bool applyCameraRotation=true, bool borderOffset=false);
 ```
 #### Parameters
-<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool)_position'></a>
+<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)_position'></a>
 `position` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position to convert
   
-<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool)_center'></a>
+<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)_center'></a>
 `center` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If this is true, the position will be offset by half a tile, centering it on the screen
+  
+<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)_applyCameraRotation'></a>
+`applyCameraRotation` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') should be applied using [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)')
+  
+<a name='TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)_borderOffset'></a>
+`borderOffset` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the map border offset should be applied to the camera rotation using [ApplyCameraRotation(Vector2, bool, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyCameraRotation(Microsoft_Xna_Framework_Vector2_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyCameraRotation(Microsoft.Xna.Framework.Vector2, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)'). This value only has an effect if [applyCameraRotation](Extensions#TinyLife_Utilities_Extensions_ToScreenPos(Microsoft_Xna_Framework_Vector2_bool_bool_bool)_applyCameraRotation 'TinyLife.Utilities.Extensions.ToScreenPos(Microsoft.Xna.Framework.Vector2, bool, bool, bool).applyCameraRotation') is true
   
 #### Returns
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
@@ -388,6 +397,22 @@ The time to localize
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 A simple localized string for the time span
   
+<a name='TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2)'></a>
+## Extensions.ToVisualY(Vector2) Method
+Returns the given offset, but translated based on the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation').  
+For any vector that is passed to this method, the translation that it represents will not be based on cardinal directions, but on directions related to the screen's orientation.  
+```csharp
+public static Microsoft.Xna.Framework.Vector2 ToVisualY(this Microsoft.Xna.Framework.Vector2 pos);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2)_pos'></a>
+`pos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The position to turn into a visual y position
+  
+#### Returns
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The given position translated into virtual y space
+  
 <a name='TinyLife_Utilities_Extensions_ToWallSide(MLEM_Misc_Direction2)'></a>
 ## Extensions.ToWallSide(Direction2) Method
 Returns an integer that represents the given [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') as a side of a [Wall](Wall 'TinyLife.World.Wall').  
@@ -423,16 +448,20 @@ The working version of the given pose
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If the given pose does not have a working version
   
-<a name='TinyLife_Utilities_Extensions_ToWorldPos(Microsoft_Xna_Framework_Vector2)'></a>
-## Extensions.ToWorldPos(Vector2) Method
+<a name='TinyLife_Utilities_Extensions_ToWorldPos(Microsoft_Xna_Framework_Vector2_bool)'></a>
+## Extensions.ToWorldPos(Vector2, bool) Method
 Converts the given draw-space position into a world-space position  
 ```csharp
-public static Microsoft.Xna.Framework.Vector2 ToWorldPos(this Microsoft.Xna.Framework.Vector2 position);
+public static Microsoft.Xna.Framework.Vector2 ToWorldPos(this Microsoft.Xna.Framework.Vector2 position, bool applyCameraRotation=true);
 ```
 #### Parameters
-<a name='TinyLife_Utilities_Extensions_ToWorldPos(Microsoft_Xna_Framework_Vector2)_position'></a>
+<a name='TinyLife_Utilities_Extensions_ToWorldPos(Microsoft_Xna_Framework_Vector2_bool)_position'></a>
 `position` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position to convert
+  
+<a name='TinyLife_Utilities_Extensions_ToWorldPos(Microsoft_Xna_Framework_Vector2_bool)_applyCameraRotation'></a>
+`applyCameraRotation` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') should be applied using [ApplyInverseCameraRotation(Vector2, Nullable&lt;Direction2&gt;)](Map#TinyLife_World_Map_ApplyInverseCameraRotation(Microsoft_Xna_Framework_Vector2_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.World.Map.ApplyInverseCameraRotation(Microsoft.Xna.Framework.Vector2, System.Nullable&lt;MLEM.Misc.Direction2&gt;)')
   
 #### Returns
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  

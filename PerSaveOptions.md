@@ -1,7 +1,7 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife](TinyLife 'TinyLife')
 ## PerSaveOptions Class
-The game's per-save options, which are displayed in the [TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Uis.Menus.InitializeOptions#TinyLife_Uis_Menus_InitializeOptions_MLEM_Ui_UiSystem,System_Boolean,System_Boolean_ 'TinyLife.Uis.Menus.InitializeOptions(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)') menu and saved to disk.  
+The game's per-save options, which are displayed in the [TinyLife.Uis.OptionsMenu.Initialize(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Uis.OptionsMenu.Initialize#TinyLife_Uis_OptionsMenu_Initialize_MLEM_Ui_UiSystem,System_Boolean,System_Boolean_ 'TinyLife.Uis.OptionsMenu.Initialize(MLEM.Ui.UiSystem,System.Boolean,System.Boolean)') menu and saved to disk.  
 Note that [Instance](PerSaveOptions#TinyLife_PerSaveOptions_Instance 'TinyLife.PerSaveOptions.Instance') is null if there is no [Map](GameImpl#TinyLife_GameImpl_Map 'TinyLife.GameImpl.Map') loaded.  
 ```csharp
 public class PerSaveOptions : MLEM.Misc.GenericDataHolder

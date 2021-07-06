@@ -5,6 +5,7 @@ An action is something that a [Person](Person 'TinyLife.Objects.Person') does.
 An action is always derived from an underlying [ActionType](ActionType 'TinyLife.Actions.ActionType') that contains various action settings.  
 Actions can be queued up for a person ([ActionQueue](Person#TinyLife_Objects_Person_ActionQueue 'TinyLife.Objects.Person.ActionQueue')) or currently active ([CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions')).  
 To create a more complex action, it is best to extend [MultiAction](MultiAction 'TinyLife.Actions.MultiAction').  
+You can find a multitude of action-related events in [Person](Person 'TinyLife.Objects.Person'), like [OnActionsCompleted](Person#TinyLife_Objects_Person_OnActionsCompleted 'TinyLife.Objects.Person.OnActionsCompleted').  
 ```csharp
 public abstract class Action : MLEM.Misc.GenericDataHolder
 ```
@@ -280,6 +281,34 @@ Whether the action should only be completed in the given amount of time if it ha
 #### Returns
 [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the time has passed, [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') otherwise
+  
+<a name='TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)'></a>
+## Action.DisplayEmotes(GameTime, GameSpeed, EmoteCategory, int) Method
+Displays emotes for this action's [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') with the given settings as if they were talking to themselves out loud.  
+This is used by actions like [TinyLife.Actions.ActionType.PracticeJokes](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.PracticeJokes 'TinyLife.Actions.ActionType.PracticeJokes') and [TinyLife.Actions.ActionType.PracticeSpeech](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.PracticeSpeech 'TinyLife.Actions.ActionType.PracticeSpeech').  
+```csharp
+protected bool DisplayEmotes(Microsoft.Xna.Framework.GameTime time, TinyLife.GameSpeed speed, TinyLife.Actions.EmoteCategory possibleCategories, int totalEmoteAmount=int.MaxValue);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The game's current time
+  
+<a name='TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's current speed
+  
+<a name='TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_possibleCategories'></a>
+`possibleCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
+The categories to pick emotes from, can be a combined flag
+  
+<a name='TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_totalEmoteAmount'></a>
+`totalEmoteAmount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The total amount of emotes to display, defaults to an infinite amount ([System.Int32.MaxValue](https://docs.microsoft.com/en-us/dotnet/api/System.Int32.MaxValue 'System.Int32.MaxValue'))
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether all emotes were succesfully displayed. This method only returns true if [totalEmoteAmount](Action#TinyLife_Actions_Action_DisplayEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_totalEmoteAmount 'TinyLife.Actions.Action.DisplayEmotes(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, int).totalEmoteAmount') is less than the default value
   
 <a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)'></a>
 ## Action.FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool) Method

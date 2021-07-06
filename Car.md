@@ -76,6 +76,23 @@ The position, in draw space, to draw this furniture at
 The color that should be used instead of this object's actual color. If null, the object's regular color should be used.
   
   
+<a name='TinyLife_Objects_Car_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
+## Car.OnCameraRotationChanged(Direction2, Direction2) Method
+This method is invoked when the game's camera rotation changes.  
+Additionally, the old and new rotations are passed.  
+```csharp
+public override void OnCameraRotationChanged(MLEM.Misc.Direction2 oldRotation, MLEM.Misc.Direction2 newRotation);
+```
+#### Parameters
+<a name='TinyLife_Objects_Car_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_oldRotation'></a>
+`oldRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The old camera rotation
+  
+<a name='TinyLife_Objects_Car_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_newRotation'></a>
+`newRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The new camera rotation
+  
+  
 <a name='TinyLife_Objects_Car_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## Car.Update(GameTime, TimeSpan, GameSpeed) Method
 The update method, which is called every update frame by the underlying [Map](Map 'TinyLife.World.Map')

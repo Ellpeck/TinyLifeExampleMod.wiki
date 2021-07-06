@@ -246,16 +246,20 @@ The rotation to return the size for
 [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
 The modified size
   
-<a name='TinyLife_Objects_FurnitureType_GetTexture(string)'></a>
-## FurnitureType.GetTexture(string) Method
+<a name='TinyLife_Objects_FurnitureType_GetTexture(string_bool)'></a>
+## FurnitureType.GetTexture(string, bool) Method
 Returns a [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion') with the given name, based on all of the textures in the base game and all [GetCustomFurnitureTextures()](Mod#TinyLife_Mods_Mod_GetCustomFurnitureTextures() 'TinyLife.Mods.Mod.GetCustomFurnitureTextures()') textures.  
 ```csharp
-public static MLEM.Textures.TextureRegion GetTexture(string name);
+public static MLEM.Textures.TextureRegion GetTexture(string name, bool throwIfNotFound=true);
 ```
 #### Parameters
-<a name='TinyLife_Objects_FurnitureType_GetTexture(string)_name'></a>
+<a name='TinyLife_Objects_FurnitureType_GetTexture(string_bool)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name of the texture to get
+  
+<a name='TinyLife_Objects_FurnitureType_GetTexture(string_bool)_throwIfNotFound'></a>
+`throwIfNotFound` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether an exception should be thrown if the texture is not found
   
 #### Returns
 [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  

@@ -61,6 +61,16 @@ public int[] Colors;
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
+<a name='TinyLife_Objects_Furniture_DevaluedThroughUse'></a>
+## Furniture.DevaluedThroughUse Field
+A field that gets set to true in [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)').  
+If this value is true, the [GetPrice()](Furniture#TinyLife_Objects_Furniture_GetPrice() 'TinyLife.Objects.Furniture.GetPrice()') of this object is greatly reduced.  
+```csharp
+public bool DevaluedThroughUse;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='TinyLife_Objects_Furniture_Rotation'></a>
 ## Furniture.Rotation Field
 The current rotation of this furniture.  
@@ -525,6 +535,28 @@ This is used by things like fences, which change their orientation if their neig
 ```csharp
 public void NotifyNeighbors();
 ```
+  
+<a name='TinyLife_Objects_Furniture_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)'></a>
+## Furniture.OnActionCompleted(Action, CompletionType, bool) Method
+This method is called when an [Action](Action 'TinyLife.Actions.Action') that this object is involved in is completed.  
+This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object.  
+By default, this method does nothing.  
+```csharp
+public override void OnActionCompleted(TinyLife.Actions.Action action, TinyLife.Actions.Action.CompletionType type, bool isAuxiliary);
+```
+#### Parameters
+<a name='TinyLife_Objects_Furniture_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)_action'></a>
+`action` [Action](Action 'TinyLife.Actions.Action')  
+The action
+  
+<a name='TinyLife_Objects_Furniture_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)_type'></a>
+`type` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The type of the action's completion
+  
+<a name='TinyLife_Objects_Furniture_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)_isAuxiliary'></a>
+`isAuxiliary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this object counts as an auxiliary object. If this value is false, the object is th e[GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')
+  
   
 <a name='TinyLife_Objects_Furniture_OnAdded()'></a>
 ## Furniture.OnAdded() Method

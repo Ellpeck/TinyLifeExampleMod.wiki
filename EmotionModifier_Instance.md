@@ -81,3 +81,19 @@ public void PassTime(System.TimeSpan passedInGame);
 The amount of time that should pass
   
   
+<a name='TinyLife_Emotions_EmotionModifier_Instance_Validate(TinyLife_Objects_Person)'></a>
+## EmotionModifier.Instance.Validate(Person) Method
+Validates this emotion modifier using the given [Person](Person 'TinyLife.Objects.Person') after it is loaded from disk.  
+This method is automatically called in [Validate()](Person#TinyLife_Objects_Person_Validate() 'TinyLife.Objects.Person.Validate()').  
+```csharp
+public bool Validate(TinyLife.Objects.Person person);
+```
+#### Parameters
+<a name='TinyLife_Emotions_EmotionModifier_Instance_Validate(TinyLife_Objects_Person)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person that this emotion modifier belongs to
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether this emotion modifier is still valid
+  

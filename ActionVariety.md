@@ -26,7 +26,8 @@ The name of this action variety
 <a name='TinyLife_Actions_ActionVariety_CanExecute'></a>
 ## ActionVariety.CanExecute Field
 A function that returns whether or not this action variety can currently be chosen.  
-This is an extension of [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute')
+This is an extension of [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute').  
+To query this delegate effectively, use [CanBeExecuted(ActionInfo, bool)](ActionVariety#TinyLife_Actions_ActionVariety_CanBeExecuted(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionVariety.CanBeExecuted(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public CanExecuteDelegate CanExecute;
 ```
@@ -37,6 +38,7 @@ public CanExecuteDelegate CanExecute;
 ## ActionVariety.CustomLayout Field
 An action that is invoked when this action variety is added to a play mode ui.  
 If this action is set, the [MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button') that is passed can be modified to look different based on this variety.  
+Predefined custom layouts such as [ImageLayout(float, DrawCallback, Padding)](ActionVariety#TinyLife_Actions_ActionVariety_ImageLayout(float_MLEM_Ui_Elements_Element_DrawCallback_MLEM_Misc_Padding) 'TinyLife.Actions.ActionVariety.ImageLayout(float, MLEM.Ui.Elements.Element.DrawCallback, MLEM.Misc.Padding)') can be found statically in this class.  
 ```csharp
 public Action<Button> CustomLayout;
 ```
@@ -161,6 +163,30 @@ The person for whom to return the passive priority
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The passive priority of this action variety
+  
+<a name='TinyLife_Actions_ActionVariety_ImageLayout(float_MLEM_Ui_Elements_Element_DrawCallback_MLEM_Misc_Padding)'></a>
+## ActionVariety.ImageLayout(float, DrawCallback, Padding) Method
+A helper method intended to be used with [CustomLayout](ActionVariety#TinyLife_Actions_ActionVariety_CustomLayout 'TinyLife.Actions.ActionVariety.CustomLayout') that creates a layout with large, rectangular variety buttons that can draw something on themselves.  
+This layout is used by actions like [TinyLife.Actions.ActionType.GetIngredientsSingle](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.GetIngredientsSingle 'TinyLife.Actions.ActionType.GetIngredientsSingle') and [TinyLife.Actions.ActionType.ChangeOutfit](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.ChangeOutfit 'TinyLife.Actions.ActionType.ChangeOutfit').  
+```csharp
+public static System.Action<MLEM.Ui.Elements.Button> ImageLayout(float height, MLEM.Ui.Elements.Element.DrawCallback draw, MLEM.Misc.Padding padding=default(MLEM.Misc.Padding));
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionVariety_ImageLayout(float_MLEM_Ui_Elements_Element_DrawCallback_MLEM_Misc_Padding)_height'></a>
+`height` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The height that each button should have
+  
+<a name='TinyLife_Actions_ActionVariety_ImageLayout(float_MLEM_Ui_Elements_Element_DrawCallback_MLEM_Misc_Padding)_draw'></a>
+`draw` [MLEM.Ui.Elements.Element.DrawCallback](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Element.DrawCallback 'MLEM.Ui.Elements.Element.DrawCallback')  
+A [MLEM.Ui.Elements.Element.DrawCallback](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Element.DrawCallback 'MLEM.Ui.Elements.Element.DrawCallback') that can be used to draw onto the button
+  
+<a name='TinyLife_Actions_ActionVariety_ImageLayout(float_MLEM_Ui_Elements_Element_DrawCallback_MLEM_Misc_Padding)_padding'></a>
+`padding` [MLEM.Misc.Padding](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Padding 'MLEM.Misc.Padding')  
+The padding that the group that the image is displayed on should have, defaults to no padding
+  
+#### Returns
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[MLEM.Ui.Elements.Button](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Button 'MLEM.Ui.Elements.Button')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')  
+An action that can be fed into [CustomLayout](ActionVariety#TinyLife_Actions_ActionVariety_CustomLayout 'TinyLife.Actions.ActionVariety.CustomLayout')
   
 <a name='TinyLife_Actions_ActionVariety_SetData(string_object)'></a>
 ## ActionVariety.SetData(string, object) Method

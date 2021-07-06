@@ -89,6 +89,26 @@ Whether the action is automatic
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') if an important action can be executed, [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden') otherwise
   
+<a name='TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.CanExecute(ActionInfo, bool) Method
+Returns this action's [CanExecute](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_CanExecute 'TinyLife.Actions.ActionType.TypeSettings.CanExecute') delegate's result.  
+This method additionally catches and handles any exceptions by printing them out as a [Notifications](Notifications 'TinyLife.Uis.Notifications') notification to the player.  
+```csharp
+public TinyLife.Actions.ActionType.CanExecuteResult CanExecute(TinyLife.Actions.ActionInfo info, bool automatic);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool)_info'></a>
+`info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info
+  
+<a name='TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action is automatically executed
+  
+#### Returns
+[CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
+A [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult') that represents whether the action can be executed right now
+  
 <a name='TinyLife_Actions_ActionType_CanExecuteAll(TinyLife_Actions_ActionInfo_bool_TinyLife_Actions_ActionType_CanExecuteDelegate__)'></a>
 ## ActionType.CanExecuteAll(ActionInfo, bool, CanExecuteDelegate[]) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines if all of the passed [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') checks pass.  

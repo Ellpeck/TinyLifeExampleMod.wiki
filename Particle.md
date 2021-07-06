@@ -108,23 +108,12 @@ public Vector2 Friction;
   
 <a name='TinyLife_Objects_Particle_Gravity'></a>
 ## Particle.Gravity Field
-The amount that this particle's [Motion](Particle#TinyLife_Objects_Particle_Motion 'TinyLife.Objects.Particle.Motion') should be modified by each update frame.  
-This value only has an effect if [GroundLevel](Particle#TinyLife_Objects_Particle_GroundLevel 'TinyLife.Objects.Particle.GroundLevel') is set.  
+The amount that this particle's [Motion](Particle#TinyLife_Objects_Particle_Motion 'TinyLife.Objects.Particle.Motion') should be modified by each update frame  
 ```csharp
 public float Gravity;
 ```
 #### Field Value
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='TinyLife_Objects_Particle_GroundLevel'></a>
-## Particle.GroundLevel Field
-An optional y value for the position that this particle should treat as the ground.  
-If this is set, this particle will have [Gravity](Particle#TinyLife_Objects_Particle_Gravity 'TinyLife.Objects.Particle.Gravity').  
-```csharp
-public Nullable<float> GroundLevel;
-```
-#### Field Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
   
 <a name='TinyLife_Objects_Particle_Motion'></a>
 ## Particle.Motion Field
@@ -172,6 +161,27 @@ public TimeSpan TimeToLive;
 #### Field Value
 [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
   
+<a name='TinyLife_Objects_Particle_UpwardsMotion'></a>
+## Particle.UpwardsMotion Field
+The motion that this particle's [UpwardsOffset](Particle#TinyLife_Objects_Particle_UpwardsOffset 'TinyLife.Objects.Particle.UpwardsOffset') is moved by every update frame.  
+If [Gravity](Particle#TinyLife_Objects_Particle_Gravity 'TinyLife.Objects.Particle.Gravity') is set, this value is modified by [Gravity](Particle#TinyLife_Objects_Particle_Gravity 'TinyLife.Objects.Particle.Gravity') every update frame as well.  
+This value is not affected by [Friction](Particle#TinyLife_Objects_Particle_Friction 'TinyLife.Objects.Particle.Friction').  
+```csharp
+public Vector2 UpwardsMotion;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
+<a name='TinyLife_Objects_Particle_UpwardsOffset'></a>
+## Particle.UpwardsOffset Field
+The offset from this particle's [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position') that is added in visual y space only, using [ToVisualY(Vector2)](Extensions#TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2) 'TinyLife.Utilities.Extensions.ToVisualY(Microsoft.Xna.Framework.Vector2)').  
+This value is used by [VisualPosition](Particle#TinyLife_Objects_Particle_VisualPosition 'TinyLife.Objects.Particle.VisualPosition').  
+```csharp
+public Vector2 UpwardsOffset;
+```
+#### Field Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
 ### Properties
 <a name='TinyLife_Objects_Particle_Map'></a>
 ## Particle.Map Property
@@ -183,25 +193,31 @@ protected static TinyLife.World.Map Map { get; }
 #### Property Value
 [Map](Map 'TinyLife.World.Map')
   
+<a name='TinyLife_Objects_Particle_VisualPosition'></a>
+## Particle.VisualPosition Property
+The position that this particle has in world space, but with the [UpwardsOffset](Particle#TinyLife_Objects_Particle_UpwardsOffset 'TinyLife.Objects.Particle.UpwardsOffset') applied.  
+This offset represents the world space version of what the camera sees.  
+```csharp
+public Microsoft.Xna.Framework.Vector2 VisualPosition { get; }
+```
+#### Property Value
+[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
+  
 ### Methods
-<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)'></a>
-## Particle.Draw(GameTime, SpriteBatch, Vector2) Method
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch)'></a>
+## Particle.Draw(GameTime, SpriteBatch) Method
 Draws this particle on the current [Map](Particle#TinyLife_Objects_Particle_Map 'TinyLife.Objects.Particle.Map'), at the current [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position').  
 ```csharp
-public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch, Microsoft.Xna.Framework.Vector2 drawPos);
+public virtual void Draw(Microsoft.Xna.Framework.GameTime time, Microsoft.Xna.Framework.Graphics.SpriteBatch batch);
 ```
 #### Parameters
-<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_time'></a>
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch)_time'></a>
 `time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
 The current time
   
-<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_batch'></a>
+<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch)_batch'></a>
 `batch` [Microsoft.Xna.Framework.Graphics.SpriteBatch](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Graphics.SpriteBatch 'Microsoft.Xna.Framework.Graphics.SpriteBatch')  
 The sprite batch to use for drawing
-  
-<a name='TinyLife_Objects_Particle_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2)_drawPos'></a>
-`drawPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
-The position, in draw space, to draw this furniture at
   
   
 <a name='TinyLife_Objects_Particle_Spawn(TinyLife_Objects_Particle)'></a>

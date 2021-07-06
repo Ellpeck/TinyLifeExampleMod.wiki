@@ -143,6 +143,41 @@ public System.Action<TinyLife.Actions.Action> OnEaten { get; set; }
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 ### Methods
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)'></a>
+## FoodType.Construct(Map, Quality, TimeSpan, int, Guid, Nullable&lt;Guid&gt;) Method
+Constructs a new [Food](Food 'TinyLife.Objects.Food') furniture instance based on this food type's [GetContainer(int)](FoodType#TinyLife_Skills_FoodType_GetContainer(int) 'TinyLife.Skills.FoodType.GetContainer(int)')
+```csharp
+public TinyLife.Objects.Food Construct(TinyLife.World.Map map, TinyLife.Skills.Quality quality, System.TimeSpan timeToLive, int servingSize, System.Guid creator=default(System.Guid), System.Nullable<System.Guid> id=null);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_map'></a>
+`map` [Map](Map 'TinyLife.World.Map')  
+The map
+  
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_quality'></a>
+`quality` [Quality](Quality 'TinyLife.Skills.Quality')  
+The quality that the food should have, which also affects the [FoodLeft](Food#TinyLife_Objects_Food_FoodLeft 'TinyLife.Objects.Food.FoodLeft')
+  
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_timeToLive'></a>
+`timeToLive` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The in-game amount of time that this food item should stay fresh for
+  
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The serving size
+  
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_creator'></a>
+`creator` [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')  
+An optional id of a [Person](Person 'TinyLife.Objects.Person') that created this food item
+  
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_id'></a>
+`id` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+An optional id to give to the [Food](Food 'TinyLife.Objects.Food') instance returned
+  
+#### Returns
+[Food](Food 'TinyLife.Objects.Food')  
+A new food instance with the given settings
+  
 <a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)'></a>
 ## FoodType.GetActions(int, Func&lt;FoodType,bool&gt;) Method
 Returns a set of action varieties for all [FoodType](FoodType 'TinyLife.Skills.FoodType') objects that match the given predicate  
@@ -161,6 +196,53 @@ Whether the given food type should be included in the list of varieties
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of action varieties representing food types
+  
+<a name='TinyLife_Skills_FoodType_GetAllContainers(int)'></a>
+## FoodType.GetAllContainers(int) Method
+Returns all of the [GetContainer(int)](FoodType#TinyLife_Skills_FoodType_GetContainer(int) 'TinyLife.Skills.FoodType.GetContainer(int)') furniture types that any registered food types will be stored in, based on the serving size.  
+This method returns a distinct array of [GetContainer(int)](FoodType#TinyLife_Skills_FoodType_GetContainer(int) 'TinyLife.Skills.FoodType.GetContainer(int)') instances of all [Types](FoodType#TinyLife_Skills_FoodType_Types 'TinyLife.Skills.FoodType.Types').  
+```csharp
+public static TinyLife.Objects.FurnitureType[] GetAllContainers(int servingSize);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_GetAllContainers(int)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The serving size
+  
+#### Returns
+[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+All food containers for the given serving size
+  
+<a name='TinyLife_Skills_FoodType_GetContainer(int)'></a>
+## FoodType.GetContainer(int) Method
+Returns the container that this food type should be stored in based on the serving size.  
+For custom food types, this method can be overrided to use custom containers with it.  
+It is expected that the constructed type of the returned [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') is or extends [Food](Food 'TinyLife.Objects.Food').  
+```csharp
+public virtual TinyLife.Objects.FurnitureType GetContainer(int servingSize);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_GetContainer(int)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The serving size
+  
+#### Returns
+[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The furniture type that this food type should be stored in
+#### Exceptions
+[System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
+Thrown by default if this food type [IsInGlass](FoodType#TinyLife_Skills_FoodType_IsInGlass 'TinyLife.Skills.FoodType.IsInGlass') and the serving size is greater than 1
+  
+<a name='TinyLife_Skills_FoodType_GetEmptyContainer()'></a>
+## FoodType.GetEmptyContainer() Method
+Returns the container that should be spawned if the [GetContainer(int)](FoodType#TinyLife_Skills_FoodType_GetContainer(int) 'TinyLife.Skills.FoodType.GetContainer(int)') of this food type becomes empty.  
+For custom food types, this method can be overrided to use custom containers with it.  
+```csharp
+public virtual TinyLife.Objects.FurnitureType GetEmptyContainer();
+```
+#### Returns
+[FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The empty container for this food type
   
 <a name='TinyLife_Skills_FoodType_GetPrice(int)'></a>
 ## FoodType.GetPrice(int) Method

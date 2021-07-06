@@ -213,6 +213,16 @@ public bool IsDown();
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the wall should be rendered down
   
+<a name='TinyLife_World_Wall_IsVerticalForCamera()'></a>
+## Wall.IsVerticalForCamera() Method
+Returns whether the wall is considered [Vertical](Wall#TinyLife_World_Wall_Vertical 'TinyLife.World.Wall.Vertical') based on the game's current [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation').  
+If the camera rotation is offset by 90 or -90 degrees from the default, wall verticalities are visually inversed.  
+```csharp
+public bool IsVerticalForCamera();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
 <a name='TinyLife_World_Wall_SetOpening(TinyLife_World_Map_TinyLife_World_Opening)'></a>
 ## Wall.SetOpening(Map, Opening) Method
 Changes the [Opening](Wall#TinyLife_World_Wall_Opening 'TinyLife.World.Wall.Opening') in this wall to the specified one  

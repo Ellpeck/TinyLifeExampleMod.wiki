@@ -62,11 +62,11 @@ public Microsoft.Xna.Framework.Point Pos { get; }
 Removes all outdated rooms on this map.  
 This is called by [AddWall(Wall, bool)](Map#TinyLife_World_Map_AddWall(TinyLife_World_Wall_bool) 'TinyLife.World.Map.AddWall(TinyLife.World.Wall, bool)') and a few other methods.  
 ```csharp
-public bool RemoveOutdatedRooms();
+public System.Collections.Generic.List<TinyLife.World.Room> RemoveOutdatedRooms();
 ```
 #### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether any outdated rooms were removed
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Room](Room 'TinyLife.World.Room')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
+The rooms that were removed
   
 <a name='TinyLife_World_MapSection_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## MapSection.Update(GameTime, TimeSpan, GameSpeed) Method

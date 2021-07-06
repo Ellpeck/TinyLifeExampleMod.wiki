@@ -1289,6 +1289,23 @@ The rotation that the person should have, or the action spot's rotation by defau
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not we were able to occupy a free action spot
   
+<a name='TinyLife_Objects_Person_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
+## Person.OnCameraRotationChanged(Direction2, Direction2) Method
+This method is invoked when the game's camera rotation changes.  
+Additionally, the old and new rotations are passed.  
+```csharp
+public override void OnCameraRotationChanged(MLEM.Misc.Direction2 oldRotation, MLEM.Misc.Direction2 newRotation);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_oldRotation'></a>
+`oldRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The old camera rotation
+  
+<a name='TinyLife_Objects_Person_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)_newRotation'></a>
+`newRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The new camera rotation
+  
+  
 <a name='TinyLife_Objects_Person_RemoveEmotion(TinyLife_Emotions_EmotionModifier)'></a>
 ## Person.RemoveEmotion(EmotionModifier) Method
 Removes the given [EmotionModifier](EmotionModifier 'TinyLife.Emotions.EmotionModifier') from this person's [EmotionModifiers](Person#TinyLife_Objects_Person_EmotionModifiers 'TinyLife.Objects.Person.EmotionModifiers')
@@ -1526,6 +1543,16 @@ public event OnActionsCompleted;
 #### Event Type
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[Action](Action 'TinyLife.Actions.Action')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
+<a name='TinyLife_Objects_Person_OnActionUpdated'></a>
+## Person.OnActionUpdated Event
+An event that is invoked when an [Action](Action 'TinyLife.Actions.Action') is updated in [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)').  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnActionUpdated;
+```
+#### Event Type
+[ActionUpdateDelegate(Action, GameTime, TimeSpan, GameSpeed, EventPhase)](Person_ActionUpdateDelegate(Action_GameTime_TimeSpan_GameSpeed_EventPhase) 'TinyLife.Objects.Person.ActionUpdateDelegate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, TinyLife.Mods.EventPhase)')
+  
 <a name='TinyLife_Objects_Person_OnEmotionChanged'></a>
 ## Person.OnEmotionChanged Event
 An event that is invoked when the [Emotion](Person#TinyLife_Objects_Person_Emotion 'TinyLife.Objects.Person.Emotion') changes.  
@@ -1595,6 +1622,16 @@ An event that is invoked when the [Skills](Person#TinyLife_Objects_Person_Skills
 This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
 ```csharp
 public event OnNewSkillLearned;
+```
+#### Event Type
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+  
+<a name='TinyLife_Objects_Person_OnOutfitChanged'></a>
+## Person.OnOutfitChanged Event
+An event that is invoked when this person's [CurrentOutfitIndex](Person#TinyLife_Objects_Person_CurrentOutfitIndex 'TinyLife.Objects.Person.CurrentOutfitIndex') changes.  
+This event can be subscribed to using [OnEventsAttachable](MapObject#TinyLife_Objects_MapObject_OnEventsAttachable 'TinyLife.Objects.MapObject.OnEventsAttachable').  
+```csharp
+public event OnOutfitChanged;
 ```
 #### Event Type
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
