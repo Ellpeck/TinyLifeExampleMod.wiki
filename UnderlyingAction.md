@@ -2,7 +2,7 @@
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## UnderlyingAction Class
 An UnderlyingAction is a class that can instantiate a single [Action](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Action 'TinyLife.Actions.UnderlyingAction.Action') that will be executed as part of the action it is used in.  
-Note that, when using this class, [Update(GameTime, TimeSpan, GameSpeed)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') and [Validate(Person)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Validate(TinyLife_Objects_Person) 'TinyLife.Actions.UnderlyingAction.Validate(TinyLife.Objects.Person)') have to be called in the appropriate places.  
+Note that, when using this class, [Update(GameTime, TimeSpan, GameSpeed)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.UnderlyingAction.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)'), [Validate(Person)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Validate(TinyLife_Objects_Person) 'TinyLife.Actions.UnderlyingAction.Validate(TinyLife.Objects.Person)') and especially [OnCompleted(CompletionType)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_OnCompleted(TinyLife_Actions_Action_CompletionType) 'TinyLife.Actions.UnderlyingAction.OnCompleted(TinyLife.Actions.Action.CompletionType)') have to be called in the appropriate places.  
 ```csharp
 public class UnderlyingAction
 ```
@@ -37,6 +37,20 @@ The info to pass to the action
   
 #### Returns
 [Action](Action 'TinyLife.Actions.Action')  
+  
+<a name='TinyLife_Actions_UnderlyingAction_OnCompleted(TinyLife_Actions_Action_CompletionType)'></a>
+## UnderlyingAction.OnCompleted(CompletionType) Method
+Calls this underlying action's [OnCompleted(CompletionType)](Action#TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType) 'TinyLife.Actions.Action.OnCompleted(TinyLife.Actions.Action.CompletionType)') method.  
+This should be called for any completion type that the action that uses this underlying action experiences, even [Canceled](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Canceled 'TinyLife.Actions.Action.CompletionType.Canceled') and [Failed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Failed 'TinyLife.Actions.Action.CompletionType.Failed').  
+If the underlying action is null or already completed, this method has no effect.  
+```csharp
+public void OnCompleted(TinyLife.Actions.Action.CompletionType type);
+```
+#### Parameters
+<a name='TinyLife_Actions_UnderlyingAction_OnCompleted(TinyLife_Actions_Action_CompletionType)_type'></a>
+`type` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
+The completion type
+  
   
 <a name='TinyLife_Actions_UnderlyingAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## UnderlyingAction.Update(GameTime, TimeSpan, GameSpeed) Method

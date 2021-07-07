@@ -59,7 +59,7 @@ public readonly ActionInfo Info;
 A [Random](Action#TinyLife_Actions_Action_Random 'TinyLife.Actions.Action.Random') instance that can be used by actions.  
 This value has the default seed.  
 ```csharp
-protected static readonly Random Random;
+public static readonly Random Random;
 ```
 #### Field Value
 [System.Random](https://docs.microsoft.com/en-us/dotnet/api/System.Random 'System.Random')
