@@ -222,6 +222,22 @@ The time span
 #### See Also
 - [MLEM.Misc.GenericDataHolder.GetData&lt;&gt;.String)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.GenericDataHolder.GetData--1#MLEM_Misc_GenericDataHolder_GetData__1_System_String_ 'MLEM.Misc.GenericDataHolder.GetData``1(System.String)')
   
+<a name='TinyLife_Utilities_Extensions_IsHorizontal(MLEM_Misc_Direction2)'></a>
+## Extensions.IsHorizontal(Direction2) Method
+Returns whether the passed direction is considered horizontal.  
+A horizontal direction is [MLEM.Misc.Direction2.Left](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2.Left 'MLEM.Misc.Direction2.Left') and [MLEM.Misc.Direction2.Right](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2.Right 'MLEM.Misc.Direction2.Right'). All other directions return false.  
+```csharp
+public static bool IsHorizontal(this MLEM.Misc.Direction2 dir);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_IsHorizontal(MLEM_Misc_Direction2)_dir'></a>
+`dir` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The direction to check horizontalness for
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether or not the direction is horizontal
+  
 <a name='TinyLife_Utilities_Extensions_IsLockedFor(TinyLife_World_LockType_TinyLife_Objects_Person_TinyLife_World_Lot)'></a>
 ## Extensions.IsLockedFor(LockType, Person, Lot) Method
 Returns whether the given [LockType](LockType 'TinyLife.World.LockType') is considered "locked" for the given [Person](Person 'TinyLife.Objects.Person') on the given [Lot](Lot 'TinyLife.World.Lot')
@@ -396,6 +412,21 @@ The time to localize
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 A simple localized string for the time span
+  
+<a name='TinyLife_Utilities_Extensions_ToSoundPos(Microsoft_Xna_Framework_Vector2)'></a>
+## Extensions.ToSoundPos(Vector2) Method
+Converts the given in-world position to a position that can be used for an [Microsoft.Xna.Framework.Audio.AudioEmitter](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter 'Microsoft.Xna.Framework.Audio.AudioEmitter')
+```csharp
+public static Microsoft.Xna.Framework.Vector3 ToSoundPos(this Microsoft.Xna.Framework.Vector2 worldPos);
+```
+#### Parameters
+<a name='TinyLife_Utilities_Extensions_ToSoundPos(Microsoft_Xna_Framework_Vector2)_worldPos'></a>
+`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The world position to convert
+  
+#### Returns
+[Microsoft.Xna.Framework.Vector3](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector3 'Microsoft.Xna.Framework.Vector3')  
+The sound-space position
   
 <a name='TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2)'></a>
 ## Extensions.ToVisualY(Vector2) Method

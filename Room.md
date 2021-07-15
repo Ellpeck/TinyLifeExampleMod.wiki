@@ -45,6 +45,17 @@ public readonly HashSet<Point> Tiles;
 #### Field Value
 [System.Collections.Generic.HashSet&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')
   
+### Properties
+<a name='TinyLife_World_Room_FullyRoofed'></a>
+## Room.FullyRoofed Property
+A property that stores whether this room is fully roofed, that is, whether all of its [Tiles](Room#TinyLife_World_Room_Tiles 'TinyLife.World.Room.Tiles') are covered by a [Roof](Roof 'TinyLife.World.Roof').  
+This property is evaluated automatically in [Validate()](Room#TinyLife_World_Room_Validate() 'TinyLife.World.Room.Validate()').  
+```csharp
+public bool FullyRoofed { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 ### Methods
 <a name='TinyLife_World_Room_GetConnectedRooms(TinyLife_Objects_Person)'></a>
 ## Room.GetConnectedRooms(Person) Method
@@ -71,6 +82,16 @@ public int GetDecorativeRating();
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The combined decorative rating
+  
+<a name='TinyLife_World_Room_GetLights()'></a>
+## Room.GetLights() Method
+Returns all of the [Light](Light 'TinyLife.Objects.Light') instances that are contained in this room  
+```csharp
+public System.Collections.Generic.IEnumerable<TinyLife.Objects.Light> GetLights();
+```
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Light](Light 'TinyLife.Objects.Light')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+All of the lights in this room
   
 <a name='TinyLife_World_Room_GetObjects_T_()'></a>
 ## Room.GetObjects&lt;T&gt;() Method
@@ -103,16 +124,6 @@ Whether to return border walls only, or include internal walls
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[Wall](Wall 'TinyLife.World.Wall')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of walls and their included sides of this room
   
-<a name='TinyLife_World_Room_IsFullyRoofed()'></a>
-## Room.IsFullyRoofed() Method
-Returns whether or not this room has a [Roof](Roof 'TinyLife.World.Roof') on all of its [Tiles](Room#TinyLife_World_Room_Tiles 'TinyLife.World.Room.Tiles')
-```csharp
-public bool IsFullyRoofed();
-```
-#### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether or not this room is fully roofed
-  
 <a name='TinyLife_World_Room_IsSameRoom(System_Collections_Generic_ICollection_Microsoft_Xna_Framework_Point_)'></a>
 ## Room.IsSameRoom(ICollection&lt;Point&gt;) Method
 Returns whether this room has the same covered [Tiles](Room#TinyLife_World_Room_Tiles 'TinyLife.World.Room.Tiles') as the given collection  
@@ -130,7 +141,7 @@ true if the covered tiles are the same, false otherwise
   
 <a name='TinyLife_World_Room_Validate()'></a>
 ## Room.Validate() Method
-This method is called when this object is loaded from disk.  
+This method is called in [ValidateRooms(Point)](Map#TinyLife_World_Map_ValidateRooms(Microsoft_Xna_Framework_Point) 'TinyLife.World.Map.ValidateRooms(Microsoft.Xna.Framework.Point)') to ensure that this room is still valid  
 ```csharp
 public bool Validate();
 ```

@@ -95,7 +95,7 @@ The reason for their death
 <a name='TinyLife_Actions_DieAction_GetDisplayName()'></a>
 ## DieAction.GetDisplayName() Method
 Returns a localized string that explains this action in short.  
-By default, this method returns [GetDisplayName(ActionInfo)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)').  
+By default, this method returns [GetDisplayName(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public override string GetDisplayName();
 ```

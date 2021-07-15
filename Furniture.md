@@ -16,8 +16,10 @@ Derived
 &#8627; [Fence](Fence 'TinyLife.Objects.Fence')  
 &#8627; [FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')  
 &#8627; [Gravestone](Gravestone 'TinyLife.Objects.Gravestone')  
+&#8627; [LightFurniture](LightFurniture 'TinyLife.Objects.LightFurniture')  
 &#8627; [OverlayWallHanging](OverlayWallHanging 'TinyLife.Objects.OverlayWallHanging')  
 &#8627; [Painting](Painting 'TinyLife.Objects.Painting')  
+&#8627; [Puddle](Puddle 'TinyLife.Objects.Puddle')  
 
 Implements [IPricedObject](IPricedObject 'TinyLife.World.IPricedObject')  
 ### Constructors
@@ -99,6 +101,26 @@ public MLEM.Misc.RectangleF Area { get; }
 ```
 #### Property Value
 [MLEM.Misc.RectangleF](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.RectangleF 'MLEM.Misc.RectangleF')
+  
+<a name='TinyLife_Objects_Furniture_AreUtilitiesDisabled'></a>
+## Furniture.AreUtilitiesDisabled Property
+Returns whether utilities are disabled on the current lot.  
+This is a shorthand for [AreUtilitiesDisabled(Nullable&lt;TimeSpan&gt;)](Household#TinyLife_World_Household_AreUtilitiesDisabled(System_Nullable_System_TimeSpan_) 'TinyLife.World.Household.AreUtilitiesDisabled(System.Nullable&lt;System.TimeSpan&gt;)').  
+```csharp
+public bool AreUtilitiesDisabled { get; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Objects_Furniture_HasParent'></a>
+## Furniture.HasParent Property
+Returns whether a [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') for this furniture exists.  
+Note that, if this object is not in the world, or the [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') is not currently in the world, this property will still be true.  
+```csharp
+public bool HasParent { get; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='TinyLife_Objects_Furniture_ParentFurniture'></a>
 ## Furniture.ParentFurniture Property
@@ -470,22 +492,6 @@ The position that the object spot should be closest too. If null, no position wi
 #### Returns
 [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
 A free object spot, or null if there is none
-  
-<a name='TinyLife_Objects_Furniture_GetParticleDepth(float)'></a>
-## Furniture.GetParticleDepth(float) Method
-Returns the depth that particles and other simple objects would render with on this furniture item.  
-This method returns a depth that represents the object being slotted into an object or action spot, which can be used by [DepthOverride](Particle#TinyLife_Objects_Particle_DepthOverride 'TinyLife.Objects.Particle.DepthOverride').  
-```csharp
-public float GetParticleDepth(float offset=0f);
-```
-#### Parameters
-<a name='TinyLife_Objects_Furniture_GetParticleDepth(float)_offset'></a>
-`offset` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-The offset that the object should render with, in world space
-  
-#### Returns
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-The depth that the particle should render with, for use with [DepthOverride](Particle#TinyLife_Objects_Particle_DepthOverride 'TinyLife.Objects.Particle.DepthOverride')
   
 <a name='TinyLife_Objects_Furniture_GetPrice()'></a>
 ## Furniture.GetPrice() Method

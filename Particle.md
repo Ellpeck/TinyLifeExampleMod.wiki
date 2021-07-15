@@ -69,6 +69,16 @@ protected readonly SpriteAnimation Animation;
 #### Field Value
 [MLEM.Animations.SpriteAnimation](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Animations.SpriteAnimation 'MLEM.Animations.SpriteAnimation')
   
+<a name='TinyLife_Objects_Particle_AttachedFurniture'></a>
+## Particle.AttachedFurniture Field
+The furniture that this particle is attached to.  
+If this is set, [DrawColumns(Map, Vector2, SpriteBatch, Vector2, TextureRegion, Color, float, Point, bool, Furniture, AbstractSpot, Direction2, float, bool, bool, bool, bool, bool)](MapObject#TinyLife_Objects_MapObject_DrawColumns(TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_MLEM_Textures_TextureRegion_Microsoft_Xna_Framework_Color_float_Microsoft_Xna_Framework_Point_bool_TinyLife_Objects_Furniture_TinyLife_Objects_AbstractSpot_MLEM_Misc_Direction2_float_bool_bool_bool_bool_bool) 'TinyLife.Objects.MapObject.DrawColumns(TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, MLEM.Textures.TextureRegion, Microsoft.Xna.Framework.Color, float, Microsoft.Xna.Framework.Point, bool, TinyLife.Objects.Furniture, TinyLife.Objects.AbstractSpot, MLEM.Misc.Direction2, float, bool, bool, bool, bool, bool)') is used to draw this particle with the [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') and [ParentObjectSpot](Furniture#TinyLife_Objects_Furniture_ParentObjectSpot 'TinyLife.Objects.Furniture.ParentObjectSpot') of the object set here.  
+```csharp
+public Furniture AttachedFurniture;
+```
+#### Field Value
+[Furniture](Furniture 'TinyLife.Objects.Furniture')
+  
 <a name='TinyLife_Objects_Particle_DepthOffset'></a>
 ## Particle.DepthOffset Field
 The amount of tiles that this particle's depth display calculation is offset by, from its [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position')
@@ -77,16 +87,6 @@ public Vector2 DepthOffset;
 ```
 #### Field Value
 [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')
-  
-<a name='TinyLife_Objects_Particle_DepthOverride'></a>
-## Particle.DepthOverride Field
-An optional override for this particle's depth calculations.  
-If this value is set, it is used as the depth position of this particle, and [DepthOffset](Particle#TinyLife_Objects_Particle_DepthOffset 'TinyLife.Objects.Particle.DepthOffset') is ignored.  
-```csharp
-public Nullable<float> DepthOverride;
-```
-#### Field Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
   
 <a name='TinyLife_Objects_Particle_DrawOffset'></a>
 ## Particle.DrawOffset Field
@@ -174,7 +174,7 @@ public Vector2 UpwardsMotion;
   
 <a name='TinyLife_Objects_Particle_UpwardsOffset'></a>
 ## Particle.UpwardsOffset Field
-The offset from this particle's [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position') that is added in visual y space only, using [ToVisualY(Vector2)](Extensions#TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2) 'TinyLife.Utilities.Extensions.ToVisualY(Microsoft.Xna.Framework.Vector2)').  
+The offset from this particle's [Position](Particle#TinyLife_Objects_Particle_Position 'TinyLife.Objects.Particle.Position') that is added in visual space only, using [ToVisualY(Vector2)](Extensions#TinyLife_Utilities_Extensions_ToVisualY(Microsoft_Xna_Framework_Vector2) 'TinyLife.Utilities.Extensions.ToVisualY(Microsoft.Xna.Framework.Vector2)').  
 This value is used by [VisualPosition](Particle#TinyLife_Objects_Particle_VisualPosition 'TinyLife.Objects.Particle.VisualPosition').  
 ```csharp
 public Vector2 UpwardsOffset;

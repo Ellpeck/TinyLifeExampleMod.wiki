@@ -11,7 +11,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='TinyLife_Actions_TalkAction_TalkSettings_CanExecute'></a>
 ## TalkAction.TalkSettings.CanExecute Field
 A function that returns whether this action can currently be executed.  
-If this is null, the action can always be executed (if the [RequiredSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') is present).  
+See [CheckCanExecute(ActionInfo, bool)](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_CheckCanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.TalkAction.TalkSettings.CheckCanExecute(TinyLife.Actions.ActionInfo, bool)') for more information on execution requirements.  
 ```csharp
 public CanExecuteDelegate CanExecute;
 ```
@@ -51,19 +51,10 @@ public Func<ActionInfo,uint> FriendshipGain;
 ## TalkAction.TalkSettings.GainedSkill Field
 The skill that is gained if this conversation goes well. Higher levels in this skill also reduce the chance of the conversation going badly.  
 ```csharp
-public SkillType GainedSkill;
+public (SkillType Type,int Amount) GainedSkill;
 ```
 #### Field Value
-[SkillType](SkillType 'TinyLife.Skills.SkillType')
-  
-<a name='TinyLife_Actions_TalkAction_TalkSettings_GainedSkillAmount'></a>
-## TalkAction.TalkSettings.GainedSkillAmount Field
-The amount of the [GainedSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_GainedSkill 'TinyLife.Actions.TalkAction.TalkSettings.GainedSkill') that is gained  
-```csharp
-public int GainedSkillAmount;
-```
-#### Field Value
-[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_GainRomancePercentage'></a>
 ## TalkAction.TalkSettings.GainRomancePercentage Field
@@ -100,22 +91,11 @@ public Func<ActionInfo,float> GoBadlyChance;
 ## TalkAction.TalkSettings.LoweredEmotion Field
 An [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that is lowered when this action is successful for both conversation partners.  
 This uses [LowerEmotion(EmotionType, float, GameSpeed)](Person#TinyLife_Objects_Person_LowerEmotion(TinyLife_Emotions_EmotionType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.LowerEmotion(TinyLife.Emotions.EmotionType, float, TinyLife.GameSpeed)') internally.  
-Note that this value only has an effect if [LoweredEmotionAmount](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_LoweredEmotionAmount 'TinyLife.Actions.TalkAction.TalkSettings.LoweredEmotionAmount') is greater than 0.  
 ```csharp
-public EmotionType LoweredEmotion;
+public (EmotionType Type,float Amount) LoweredEmotion;
 ```
 #### Field Value
-[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
-  
-<a name='TinyLife_Actions_TalkAction_TalkSettings_LoweredEmotionAmount'></a>
-## TalkAction.TalkSettings.LoweredEmotionAmount Field
-The amount that [LoweredEmotion](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_LoweredEmotion 'TinyLife.Actions.TalkAction.TalkSettings.LoweredEmotion') is lowered by when this action is successful for both conversation partners.  
-Note that this value only has an effect if [LoweredEmotion](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_LoweredEmotion 'TinyLife.Actions.TalkAction.TalkSettings.LoweredEmotion') is non-null.  
-```csharp
-public float LoweredEmotionAmount;
-```
-#### Field Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_OnFailure'></a>
 ## TalkAction.TalkSettings.OnFailure Field
@@ -135,9 +115,30 @@ public Action<SocialAction> OnSuccess;
 #### Field Value
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[SocialAction](SocialAction 'TinyLife.Actions.SocialAction')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
+<a name='TinyLife_Actions_TalkAction_TalkSettings_PartnerEmoteCategory'></a>
+## TalkAction.TalkSettings.PartnerEmoteCategory Field
+The emote categories for the interaction partner to use.  
+If this is not set, [EmoteCategory](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_EmoteCategory 'TinyLife.Actions.TalkAction.TalkSettings.EmoteCategory') is used for the partner as well.  
+```csharp
+public Nullable<EmoteCategory> PartnerEmoteCategory;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Actions_TalkAction_TalkSettings_PartnerSpeakStyle'></a>
+## TalkAction.TalkSettings.PartnerSpeakStyle Field
+The speak styles for the interaction partner to use.  
+If this is not set, [SpeakStyle](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_SpeakStyle 'TinyLife.Actions.TalkAction.TalkSettings.SpeakStyle') is used for the partner as well.  
+```csharp
+public Nullable<SpeakStyle> PartnerSpeakStyle;
+```
+#### Field Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
 <a name='TinyLife_Actions_TalkAction_TalkSettings_RequiredEmotion'></a>
 ## TalkAction.TalkSettings.RequiredEmotion Field
-The [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that is required for this action to be available  
+The [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that is required for this action to be available.  
+Internally, this is passed into [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
 ```csharp
 public EmotionType RequiredEmotion;
 ```
@@ -146,39 +147,32 @@ public EmotionType RequiredEmotion;
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill'></a>
 ## TalkAction.TalkSettings.RequiredSkill Field
-The [Skill](Skill 'TinyLife.Skills.Skill') that is required for this action to be available  
+The [SkillType](SkillType 'TinyLife.Skills.SkillType') and level of the skill that is required for this action to become available.  
+When the required skill is leveled up, this action will also be displayed in the list of now-available actions.  
+Internally, this is passed into [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill').  
 ```csharp
-public SkillType RequiredSkill;
+public (SkillType Type,int Level) RequiredSkill;
 ```
 #### Field Value
-[SkillType](SkillType 'TinyLife.Skills.SkillType')
-  
-<a name='TinyLife_Actions_TalkAction_TalkSettings_RequiredSkillLevel'></a>
-## TalkAction.TalkSettings.RequiredSkillLevel Field
-The skill level of [RequiredSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') that is required for this action to be available  
-```csharp
-public int RequiredSkillLevel;
-```
-#### Field Value
-[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_RestoredNeed'></a>
 ## TalkAction.TalkSettings.RestoredNeed Field
 The need (alongside [TinyLife.NeedType.Social](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.NeedType.Social 'TinyLife.NeedType.Social')) that is restored during the conversation  
 ```csharp
-public NeedType RestoredNeed;
+public (NeedType Type,int Amount) RestoredNeed;
 ```
 #### Field Value
-[NeedType](NeedType 'TinyLife.NeedType')
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[NeedType](NeedType 'TinyLife.NeedType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
   
-<a name='TinyLife_Actions_TalkAction_TalkSettings_RestoredNeedAmount'></a>
-## TalkAction.TalkSettings.RestoredNeedAmount Field
-The amount of [RestoredNeed](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RestoredNeed 'TinyLife.Actions.TalkAction.TalkSettings.RestoredNeed') that is restored each update frame  
+<a name='TinyLife_Actions_TalkAction_TalkSettings_SpeakStyle'></a>
+## TalkAction.TalkSettings.SpeakStyle Field
+The speak styles to use when talking, can be a combined flag  
 ```csharp
-public float RestoredNeedAmount;
+public SpeakStyle SpeakStyle;
 ```
 #### Field Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+[SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')
   
 <a name='TinyLife_Actions_TalkAction_TalkSettings_TalkMinutes'></a>
 ## TalkAction.TalkSettings.TalkMinutes Field
@@ -193,7 +187,7 @@ public float TalkMinutes;
 <a name='TinyLife_Actions_TalkAction_TalkSettings_CheckCanExecute(TinyLife_Actions_ActionInfo_bool)'></a>
 ## TalkAction.TalkSettings.CheckCanExecute(ActionInfo, bool) Method
 Checks whether this [TalkSettings](TalkAction_TalkSettings 'TinyLife.Actions.TalkAction.TalkSettings') instance is currently able to be executed.  
-This takes into account all of the parameters, including [CanExecute](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_CanExecute 'TinyLife.Actions.TalkAction.TalkSettings.CanExecute'), [RequiredSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') and [RequiredEmotion](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredEmotion 'TinyLife.Actions.TalkAction.TalkSettings.RequiredEmotion').  
+Note that this does not take into account the [RequiredSkill](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill 'TinyLife.Actions.TalkAction.TalkSettings.RequiredSkill') or [RequiredEmotion](TalkAction_TalkSettings#TinyLife_Actions_TalkAction_TalkSettings_RequiredEmotion 'TinyLife.Actions.TalkAction.TalkSettings.RequiredEmotion'), which can be validated using [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public TinyLife.Actions.ActionType.CanExecuteResult CheckCanExecute(TinyLife.Actions.ActionInfo info, bool automatic);
 ```

@@ -109,6 +109,16 @@ public Type ConstructedType;
 #### Field Value
 [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')
   
+<a name='TinyLife_Objects_FurnitureType_TypeSettings_CreateLights'></a>
+## FurnitureType.TypeSettings.CreateLights Field
+The lights that should be created for an instance of this furniture type.  
+Note that, if this value is set, [Construct(int[], Map, Vector2, Nullable&lt;Guid&gt;)](FurnitureType#TinyLife_Objects_FurnitureType_Construct(int___TinyLife_World_Map_Microsoft_Xna_Framework_Vector2_System_Nullable_System_Guid_) 'TinyLife.Objects.FurnitureType.Construct(int[], TinyLife.World.Map, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;System.Guid&gt;)') will automatically construct an instance of [LightFurniture](LightFurniture 'TinyLife.Objects.LightFurniture'), and any custom [ConstructedType](FurnitureType_TypeSettings#TinyLife_Objects_FurnitureType_TypeSettings_ConstructedType 'TinyLife.Objects.FurnitureType.TypeSettings.ConstructedType') should extend [LightFurniture](LightFurniture 'TinyLife.Objects.LightFurniture') as well.  
+```csharp
+public Func<LightFurniture,Light[]> CreateLights;
+```
+#### Field Value
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[LightFurniture](LightFurniture 'TinyLife.Objects.LightFurniture')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Light](Light 'TinyLife.Objects.Light')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
+  
 <a name='TinyLife_Objects_FurnitureType_TypeSettings_DecorativeRating'></a>
 ## FurnitureType.TypeSettings.DecorativeRating Field
 A function that returns an integer for a given [Furniture](Furniture 'TinyLife.Objects.Furniture') instance of this type.  

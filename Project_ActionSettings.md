@@ -105,6 +105,17 @@ public Func<Project,string> ProjectDisplayName;
 #### Field Value
 [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Project](Project 'TinyLife.Goals.Project')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
+<a name='TinyLife_Goals_Project_ActionSettings_RequiredSkill'></a>
+## Project.ActionSettings.RequiredSkill Field
+The [SkillType](SkillType 'TinyLife.Skills.SkillType') and level of the skill that is required for this action to become available.  
+When the required skill is leveled up, this action will also be displayed in the list of now-available actions.  
+Internally, this is passed into [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill').  
+```csharp
+public (SkillType Type,int Level) RequiredSkill;
+```
+#### Field Value
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
+  
 <a name='TinyLife_Goals_Project_ActionSettings_Type'></a>
 ## Project.ActionSettings.Type Field
 The project [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') to use for the actions  

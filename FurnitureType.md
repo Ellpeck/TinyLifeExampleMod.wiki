@@ -265,22 +265,26 @@ Whether an exception should be thrown if the texture is not found
 [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
 A texture region with the given name, or null if there is none
   
-<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int)'></a>
-## FurnitureType.GetTextures(string, int) Method
+<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int_System_Func_MLEM_Misc_Direction2_bool_)'></a>
+## FurnitureType.GetTextures(string, int, Func&lt;Direction2,bool&gt;) Method
 Create a dictionary of textures for all [MLEM.Misc.Direction2Helper.Adjacent](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2Helper.Adjacent 'MLEM.Misc.Direction2Helper.Adjacent') directions that have a texture registered for them.  
 Textures are gathered using [GetCustomFurnitureTextures()](Mod#TinyLife_Mods_Mod_GetCustomFurnitureTextures() 'TinyLife.Mods.Mod.GetCustomFurnitureTextures()'), and textures need to be suffixed with the direction's string to be recognized.  
 This method is used for furniture of all kinds.  
 ```csharp
-public static System.Collections.Generic.Dictionary<MLEM.Misc.Direction2,MLEM.Textures.TextureRegion[]> GetTextures(string name, int amount=1);
+public static System.Collections.Generic.Dictionary<MLEM.Misc.Direction2,MLEM.Textures.TextureRegion[]> GetTextures(string name, int amount=1, System.Func<MLEM.Misc.Direction2,bool> shouldThrow=null);
 ```
 #### Parameters
-<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int)_name'></a>
+<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int_System_Func_MLEM_Misc_Direction2_bool_)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name of the texture to load
   
-<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int)_amount'></a>
+<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int_System_Func_MLEM_Misc_Direction2_bool_)_amount'></a>
 `amount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The amount of layers the texture has
+  
+<a name='TinyLife_Objects_FurnitureType_GetTextures(string_int_System_Func_MLEM_Misc_Direction2_bool_)_shouldThrow'></a>
+`shouldThrow` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
+Whether an exception should be thrown if the texture is not found
   
 #### Returns
 [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')  

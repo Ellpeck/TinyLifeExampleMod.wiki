@@ -27,6 +27,16 @@ The person that should have this job
   
   
 ### Fields
+<a name='TinyLife_Goals_Job_MaxLevel'></a>
+## Job.MaxLevel Field
+The maximum level that a [Job](Job 'TinyLife.Goals.Job') can have.  
+A job's level goes from 0 to this value, inclusively.  
+```csharp
+public const int MaxLevel = 9;
+```
+#### Field Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='TinyLife_Goals_Job_Type'></a>
 ## Job.Type Field
 The underlying [JobType](JobType 'TinyLife.Goals.JobType') that this job results from  
@@ -49,7 +59,7 @@ public float CurrentHourlyPay { get; }
 <a name='TinyLife_Goals_Job_Level'></a>
 ## Job.Level Property
 The current level that this job is at.  
-Note that the default level is 0, and the level goes up to a maximum of 9.  
+Note that the default level is 0, and the level goes up to a maximum of [MaxLevel](Job#TinyLife_Goals_Job_MaxLevel 'TinyLife.Goals.Job.MaxLevel').  
 ```csharp
 public int Level { get; set; }
 ```
@@ -79,7 +89,7 @@ public TinyLife.Objects.Person Person { get; set; }
 <a name='TinyLife_Goals_Job_AddLevel(int)'></a>
 ## Job.AddLevel(int) Method
 Adds (or removes) the given amount of levels to this job's [Level](Job#TinyLife_Goals_Job_Level 'TinyLife.Goals.Job.Level').  
-Note that the level value is automatically clamped between 0 and 9, inclusively.  
+Note that the level value is automatically clamped between 0 and [MaxLevel](Job#TinyLife_Goals_Job_MaxLevel 'TinyLife.Goals.Job.MaxLevel'), inclusively.  
 ```csharp
 public void AddLevel(int level);
 ```
@@ -101,6 +111,16 @@ public void AddPerformance(float performance);
 `performance` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The amount to add or remove to the current performance
   
+  
+<a name='TinyLife_Goals_Job_HasRequiredPromotionSkills()'></a>
+## Job.HasRequiredPromotionSkills() Method
+Checks whether this job's [Person](Job#TinyLife_Goals_Job_Person 'TinyLife.Goals.Job.Person') has all of the [RequiredPromotionSkills](JobType#TinyLife_Goals_JobType_RequiredPromotionSkills 'TinyLife.Goals.JobType.RequiredPromotionSkills')
+```csharp
+public bool HasRequiredPromotionSkills();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the skills required for promotion are present
   
 <a name='TinyLife_Goals_Job_Update(System_TimeSpan)'></a>
 ## Job.Update(TimeSpan) Method

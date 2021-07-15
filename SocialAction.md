@@ -124,37 +124,10 @@ The action to multi-task with
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether this action can be multi-tasked
   
-<a name='TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)'></a>
-## SocialAction.DisplayConversationEmotes(GameTime, GameSpeed, EmoteCategory, int) Method
-Helper method to display emotes over each conversation partner in a back and forth fashion to make it seem like they are conversing  
-```csharp
-protected bool DisplayConversationEmotes(Microsoft.Xna.Framework.GameTime time, TinyLife.GameSpeed speed, TinyLife.Actions.EmoteCategory possibleCategories, int totalEmoteAmount=int.MaxValue);
-```
-#### Parameters
-<a name='TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_time'></a>
-`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
-The current game time
-  
-<a name='TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_speed'></a>
-`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
-The game's current speed
-  
-<a name='TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_possibleCategories'></a>
-`possibleCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
-A combined flag representing the categories that emotes can be picked from
-  
-<a name='TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_totalEmoteAmount'></a>
-`totalEmoteAmount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-The total amount of emotes that should be shown (not per person, but in total)
-  
-#### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-If [totalEmoteAmount](SocialAction#TinyLife_Actions_SocialAction_DisplayConversationEmotes(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_int)_totalEmoteAmount 'TinyLife.Actions.SocialAction.DisplayConversationEmotes(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, int).totalEmoteAmount') is set, true is returned if the emote back-and-forth is completed
-  
 <a name='TinyLife_Actions_SocialAction_GetDisplayName()'></a>
 ## SocialAction.GetDisplayName() Method
 Returns a localized string that explains this action in short.  
-By default, this method returns [GetDisplayName(ActionInfo)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)').  
+By default, this method returns [GetDisplayName(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo, bool)').  
 ```csharp
 public override string GetDisplayName();
 ```
@@ -255,6 +228,45 @@ public override void OnCompleted(TinyLife.Actions.Action.CompletionType type);
 `type` [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 The type that this action completed with
   
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)'></a>
+## SocialAction.SpeakInConversation(GameTime, GameSpeed, EmoteCategory, SpeakStyle, Nullable&lt;EmoteCategory&gt;, Nullable&lt;SpeakStyle&gt;, int) Method
+Helper method to display emotes over each conversation partner in a back and forth fashion to make it seem like they are conversing  
+```csharp
+protected bool SpeakInConversation(Microsoft.Xna.Framework.GameTime time, TinyLife.GameSpeed speed, TinyLife.Actions.EmoteCategory emoteCategories, TinyLife.Objects.SpeakStyle speakStyles, System.Nullable<TinyLife.Actions.EmoteCategory> partnerEmoteCategories=null, System.Nullable<TinyLife.Objects.SpeakStyle> partnerSpeakStyles=null, int totalAmount=int.MaxValue);
+```
+#### Parameters
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_time'></a>
+`time` [Microsoft.Xna.Framework.GameTime](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.GameTime 'Microsoft.Xna.Framework.GameTime')  
+The current game time
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_speed'></a>
+`speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
+The game's current speed
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_emoteCategories'></a>
+`emoteCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
+A combined flag representing the categories that emotes can be picked from
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_speakStyles'></a>
+`speakStyles` [SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')  
+The speak styles to use for speech sounds, can be a combined flag
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_partnerEmoteCategories'></a>
+`partnerEmoteCategories` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The emote categories for the interaction partner to use, or null to use [emoteCategories](SocialAction#TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_emoteCategories 'TinyLife.Actions.SocialAction.SpeakInConversation(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, TinyLife.Objects.SpeakStyle, System.Nullable&lt;TinyLife.Actions.EmoteCategory&gt;, System.Nullable&lt;TinyLife.Objects.SpeakStyle&gt;, int).emoteCategories')
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_partnerSpeakStyles'></a>
+`partnerSpeakStyles` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The speak styles for the interaction partner to use, or null to use [speakStyles](SocialAction#TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_speakStyles 'TinyLife.Actions.SocialAction.SpeakInConversation(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, TinyLife.Objects.SpeakStyle, System.Nullable&lt;TinyLife.Actions.EmoteCategory&gt;, System.Nullable&lt;TinyLife.Objects.SpeakStyle&gt;, int).speakStyles')
+  
+<a name='TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_totalAmount'></a>
+`totalAmount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The total amount of emotes that should be shown (not per person, but in total)
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+If [totalAmount](SocialAction#TinyLife_Actions_SocialAction_SpeakInConversation(Microsoft_Xna_Framework_GameTime_TinyLife_GameSpeed_TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_System_Nullable_TinyLife_Actions_EmoteCategory__System_Nullable_TinyLife_Objects_SpeakStyle__int)_totalAmount 'TinyLife.Actions.SocialAction.SpeakInConversation(Microsoft.Xna.Framework.GameTime, TinyLife.GameSpeed, TinyLife.Actions.EmoteCategory, TinyLife.Objects.SpeakStyle, System.Nullable&lt;TinyLife.Actions.EmoteCategory&gt;, System.Nullable&lt;TinyLife.Objects.SpeakStyle&gt;, int).totalAmount') is set, true is returned if the emote back-and-forth is completed
   
 <a name='TinyLife_Actions_SocialAction_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## SocialAction.Update(GameTime, TimeSpan, GameSpeed) Method

@@ -18,6 +18,15 @@ public int AutoSaveIntervalSeconds;
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
+<a name='TinyLife_Options_BrightnessIncrease'></a>
+## Options.BrightnessIncrease Field
+A percentage that the game's world's brightness is increased by, mainly intended for users with darker screens  
+```csharp
+public float BrightnessIncrease;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
 <a name='TinyLife_Options_CameraRotation'></a>
 ## Options.CameraRotation Field
 The game's camera rotation.  
@@ -56,6 +65,25 @@ public static readonly GameSpeed[] GameSpeeds;
 #### Field Value
 [GameSpeed](GameSpeed 'TinyLife.GameSpeed')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
+<a name='TinyLife_Options_HideHangingObjects'></a>
+## Options.HideHangingObjects Field
+Whether hanging objects should be hidden in the world if walls are down.  
+This property is automatically evaluated in [Draw(GameTime, SpriteBatch, Vector2, Nullable&lt;Color&gt;)](Furniture#TinyLife_Objects_Furniture_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_) 'TinyLife.Objects.Furniture.Draw(Microsoft.Xna.Framework.GameTime, Microsoft.Xna.Framework.Graphics.SpriteBatch, Microsoft.Xna.Framework.Vector2, System.Nullable&lt;Microsoft.Xna.Framework.Color&gt;)').  
+```csharp
+public bool HideHangingObjects;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='TinyLife_Options_Keybinds'></a>
+## Options.Keybinds Field
+An array that contains all of the fields of type [MLEM.Input.Keybind](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Input.Keybind 'MLEM.Input.Keybind') in the [Options](Options 'TinyLife.Options') class  
+```csharp
+public static readonly FieldInfo[] Keybinds;
+```
+#### Field Value
+[System.Reflection.FieldInfo](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.FieldInfo 'System.Reflection.FieldInfo')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
 <a name='TinyLife_Options_KeyboardLighting'></a>
 ## Options.KeyboardLighting Field
 Whether keyboard lighting should be enabled.  
@@ -81,6 +109,16 @@ public string Language;
 The current sound volume as a percentage, ranging from 0 to 1  
 ```csharp
 public float SoundVolume;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+  
+<a name='TinyLife_Options_SpeechVolume'></a>
+## Options.SpeechVolume Field
+The volume of speech sounds, used by [Speak(SpeakStyle, float, float)](Person#TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float) 'TinyLife.Objects.Person.Speak(TinyLife.Objects.SpeakStyle, float, float)').  
+Note that the speech sound volume is still multiplied with the sound master volume [SoundVolume](Options#TinyLife_Options_SoundVolume 'TinyLife.Options.SoundVolume').  
+```csharp
+public float SpeechVolume;
 ```
 #### Field Value
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
@@ -111,6 +149,16 @@ public static readonly WallDisplay[] WallDisplays;
 ```
 #### Field Value
 [WallDisplay](WallDisplay 'TinyLife.WallDisplay')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
+<a name='TinyLife_Options_WorldSoundVolume'></a>
+## Options.WorldSoundVolume Field
+The volume of in-world sounds, used by [PlaySound(SoundEffect, Vector2, float, float, bool, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool, bool)') and its overloads.  
+Note that the world sound volume is still multiplied with the sound master volume [SoundVolume](Options#TinyLife_Options_SoundVolume 'TinyLife.Options.SoundVolume').  
+```csharp
+public float WorldSoundVolume;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 ### Properties
 <a name='TinyLife_Options_Instance'></a>

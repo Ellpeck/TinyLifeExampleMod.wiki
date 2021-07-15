@@ -55,6 +55,16 @@ public GenealogyType Genealogy;
 #### Field Value
 [GenealogyType](GenealogyType 'TinyLife.GenealogyType')
   
+<a name='TinyLife_Relationship_KnownPersonalityTypes'></a>
+## Relationship.KnownPersonalityTypes Field
+A set of registry names of [PersonalityType](PersonalityType 'TinyLife.PersonalityType') objects that are known about this relationship's [OtherPerson](Relationship#TinyLife_Relationship_OtherPerson 'TinyLife.Relationship.OtherPerson').  
+This collection is populated by [TinyLife.Actions.ActionType.AskAboutPersonality](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.AskAboutPersonality 'TinyLife.Actions.ActionType.AskAboutPersonality').  
+```csharp
+public readonly HashSet<string> KnownPersonalityTypes;
+```
+#### Field Value
+[System.Collections.Generic.HashSet&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.HashSet-1 'System.Collections.Generic.HashSet`1')
+  
 <a name='TinyLife_Relationship_Max'></a>
 ## Relationship.Max Field
 The maximum value that a relationship level can have  

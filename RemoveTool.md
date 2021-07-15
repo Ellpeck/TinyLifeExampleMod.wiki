@@ -64,6 +64,18 @@ public static void RemoveFurniture(TinyLife.Objects.Furniture furniture);
 The furniture item to remove
   
   
+<a name='TinyLife_Tools_RemoveTool_RemoveRoof(TinyLife_World_Roof)'></a>
+## RemoveTool.RemoveRoof(Roof) Method
+Removes the given roof from the world, additionally removing any [CeilingHanging](ObjectCategory#TinyLife_Objects_ObjectCategory_CeilingHanging 'TinyLife.Objects.ObjectCategory.CeilingHanging') furniture below it and returning the money for the objects  
+```csharp
+public static void RemoveRoof(TinyLife.World.Roof roof);
+```
+#### Parameters
+<a name='TinyLife_Tools_RemoveTool_RemoveRoof(TinyLife_World_Roof)_roof'></a>
+`roof` [Roof](Roof 'TinyLife.World.Roof')  
+The roof to remove
+  
+  
 <a name='TinyLife_Tools_RemoveTool_RemoveWall(TinyLife_World_Wall)'></a>
 ## RemoveTool.RemoveWall(Wall) Method
 Removes the given wall from the world, additionally removing any hanging [Furniture](Furniture 'TinyLife.Objects.Furniture') and adding the required amount of [Money](Tool#TinyLife_Tools_Tool_Money 'TinyLife.Tools.Tool.Money')

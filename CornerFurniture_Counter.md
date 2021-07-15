@@ -1,7 +1,8 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife.Objects](TinyLife_Objects 'TinyLife.Objects').[CornerFurniture](CornerFurniture 'TinyLife.Objects.CornerFurniture')
 ## CornerFurniture.Counter Class
-A counter is a [CornerFurniture](CornerFurniture 'TinyLife.Objects.CornerFurniture') that can also connect to objects that have the [Stove](ObjectCategory#TinyLife_Objects_ObjectCategory_Stove 'TinyLife.Objects.ObjectCategory.Stove') category  
+A counter is a [CornerFurniture](CornerFurniture 'TinyLife.Objects.CornerFurniture') that can have four distinct rotations.  
+A corner is only created for a counter if the two neighboring furnitures both face toward the same tile.  
 ```csharp
 public class CornerFurniture.Counter : TinyLife.Objects.CornerFurniture
 ```
@@ -38,19 +39,35 @@ The position that the furniture should have
   
   
 ### Methods
+<a name='TinyLife_Objects_CornerFurniture_Counter_GetCornerStatus(System_Collections_Generic_Dictionary_MLEM_Misc_Direction2_MLEM_Misc_Direction2_)'></a>
+## CornerFurniture.Counter.GetCornerStatus(Dictionary&lt;Direction2,Direction2&gt;) Method
+A method that is used to determine the corner status that this furniture should have, based on the given [neighborRotations](CornerFurniture_Counter#TinyLife_Objects_CornerFurniture_Counter_GetCornerStatus(System_Collections_Generic_Dictionary_MLEM_Misc_Direction2_MLEM_Misc_Direction2_)_neighborRotations 'TinyLife.Objects.CornerFurniture.Counter.GetCornerStatus(System.Collections.Generic.Dictionary&lt;MLEM.Misc.Direction2,MLEM.Misc.Direction2&gt;).neighborRotations').  
+The neighbor rotations are previously gathered based on the information returned for each neighbor in [ShouldConnectTo(Furniture)](CornerFurniture#TinyLife_Objects_CornerFurniture_ShouldConnectTo(TinyLife_Objects_Furniture) 'TinyLife.Objects.CornerFurniture.ShouldConnectTo(TinyLife.Objects.Furniture)').  
+```csharp
+protected override MLEM.Misc.Direction2 GetCornerStatus(System.Collections.Generic.Dictionary<MLEM.Misc.Direction2,MLEM.Misc.Direction2> neighborRotations);
+```
+#### Parameters
+<a name='TinyLife_Objects_CornerFurniture_Counter_GetCornerStatus(System_Collections_Generic_Dictionary_MLEM_Misc_Direction2_MLEM_Misc_Direction2_)_neighborRotations'></a>
+`neighborRotations` [System.Collections.Generic.Dictionary&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2 'System.Collections.Generic.Dictionary`2')  
+The rotations of each neighbor, where the keys are the direction that the neighbor is in, and the values are the neighbor's [Rotation](Furniture#TinyLife_Objects_Furniture_Rotation 'TinyLife.Objects.Furniture.Rotation')
+  
+#### Returns
+[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
+The direction of the texture that should be used for this corner, or [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') for no connection
+  
 <a name='TinyLife_Objects_CornerFurniture_Counter_ShouldConnectTo(TinyLife_Objects_Furniture)'></a>
 ## CornerFurniture.Counter.ShouldConnectTo(Furniture) Method
-This method returns whether this furniture instance should connect to the [neighbor](CornerFurniture_Counter#TinyLife_Objects_CornerFurniture_Counter_ShouldConnectTo(TinyLife_Objects_Furniture)_neighbor 'TinyLife.Objects.CornerFurniture.Counter.ShouldConnectTo(TinyLife.Objects.Furniture).neighbor') furniture.  
-By default, this is only true if the [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') is the same.  
+A method that determines whether this corner furniture should connect to the given neighboring furniture.  
+If this method returns true, the neighbor's rotation is passed to [GetCornerStatus(Dictionary&lt;Direction2,Direction2&gt;)](CornerFurniture#TinyLife_Objects_CornerFurniture_GetCornerStatus(System_Collections_Generic_Dictionary_MLEM_Misc_Direction2_MLEM_Misc_Direction2_) 'TinyLife.Objects.CornerFurniture.GetCornerStatus(System.Collections.Generic.Dictionary&lt;MLEM.Misc.Direction2,MLEM.Misc.Direction2&gt;)').  
 ```csharp
 protected override bool ShouldConnectTo(TinyLife.Objects.Furniture neighbor);
 ```
 #### Parameters
 <a name='TinyLife_Objects_CornerFurniture_Counter_ShouldConnectTo(TinyLife_Objects_Furniture)_neighbor'></a>
 `neighbor` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
-The neighbor furniture
+The neighbor to connect to
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether they should connect
+Whether this object should connect to the neighbor furniture
   

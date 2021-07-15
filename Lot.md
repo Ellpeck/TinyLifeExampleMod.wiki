@@ -106,22 +106,6 @@ The lot to import
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 true if the lot can be imported, false otherwise
   
-<a name='TinyLife_World_Lot_CanMove(MLEM_Misc_Direction2)'></a>
-## Lot.CanMove(Direction2) Method
-Returns whether or not the entire lot can be moved in the given direction.  
-The decision is based on this lot's [GetCoveredArea()](Lot#TinyLife_World_Lot_GetCoveredArea() 'TinyLife.World.Lot.GetCoveredArea()') and its [Area](Lot#TinyLife_World_Lot_Area 'TinyLife.World.Lot.Area').  
-```csharp
-public bool CanMove(MLEM.Misc.Direction2 direction);
-```
-#### Parameters
-<a name='TinyLife_World_Lot_CanMove(MLEM_Misc_Direction2)_direction'></a>
-`direction` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to move the lot in
-  
-#### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-true if the lot can be moved, false otherwise
-  
 <a name='TinyLife_World_Lot_Export()'></a>
 ## Lot.Export() Method
 Exports this lot's data, including all of its [Furniture](Furniture 'TinyLife.Objects.Furniture'), [Wall](Wall 'TinyLife.World.Wall') and [Roof](Roof 'TinyLife.World.Roof') obejects and its [Tile](Tile 'TinyLife.World.Tile') ground.  
@@ -233,32 +217,6 @@ public void Import(TinyLife.World.ExportedLot lot, bool exact=false);
 <a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool)_exact'></a>
 `exact` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether an exact copy of the lot should be imported. If this is false, the imported lot is moved to best fit the lot's dimensions
-  
-  
-<a name='TinyLife_World_Lot_Move(Microsoft_Xna_Framework_Point)'></a>
-## Lot.Move(Point) Method
-Move the entire lot by the given offset.  
-Note that [CanMove(Direction2)](Lot#TinyLife_World_Lot_CanMove(MLEM_Misc_Direction2) 'TinyLife.World.Lot.CanMove(MLEM.Misc.Direction2)') is not called internally.  
-```csharp
-public void Move(Microsoft.Xna.Framework.Point offset);
-```
-#### Parameters
-<a name='TinyLife_World_Lot_Move(Microsoft_Xna_Framework_Point)_offset'></a>
-`offset` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
-The offset to move the lot by
-  
-  
-<a name='TinyLife_World_Lot_Rotate(bool)'></a>
-## Lot.Rotate(bool) Method
-Rotates the lot in the given direction, which is either clockwise or counter-clockwise.  
-If the lot can't be rotated into a rotation, that rotation is skipped.  
-```csharp
-public void Rotate(bool ccw);
-```
-#### Parameters
-<a name='TinyLife_World_Lot_Rotate(bool)_ccw'></a>
-`ccw` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether the rotation should be counter-clockwise
   
   
 <a name='TinyLife_World_Lot_Validate(TinyLife_World_Map)'></a>

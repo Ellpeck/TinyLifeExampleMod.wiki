@@ -72,7 +72,7 @@ Whether this action is automatic
 <a name='TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)'></a>
 ## ActionType.CanDoImportantAction(ActionInfo, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that determines whether an important action can be executed.  
-An important action can be executed if [automatic](ActionType#TinyLife_Actions_ActionType_CanDoImportantAction(TinyLife_Actions_ActionInfo_bool)_automatic 'TinyLife.Actions.ActionType.CanDoImportantAction(TinyLife.Actions.ActionInfo, bool).automatic') is false, or the per-save option [AiImportantActions](PerSaveOptions#TinyLife_PerSaveOptions_AiImportantActions 'TinyLife.PerSaveOptions.AiImportantActions') is true.  
+An important action can be executed if it is manual, not in the current household, or the per-save option [AiImportantActions](PerSaveOptions#TinyLife_PerSaveOptions_AiImportantActions 'TinyLife.PerSaveOptions.AiImportantActions') is true.  
 ```csharp
 public static TinyLife.Actions.ActionType.CanExecuteResult CanDoImportantAction(TinyLife.Actions.ActionInfo info, bool automatic);
 ```
@@ -195,20 +195,36 @@ The variety, or null if this action has no varieties
 [Action](Action 'TinyLife.Actions.Action')  
 A new action instance with the given information
   
-<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo)'></a>
-## ActionType.GetDisplayName(ActionInfo) Method
+<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool)'></a>
+## ActionType.GetDisplayName(ActionInfo, bool) Method
 Returns a localized string that explains this action type in short.  
 Note that, for instantiated actions, [GetDisplayName()](Action#TinyLife_Actions_Action_GetDisplayName() 'TinyLife.Actions.Action.GetDisplayName()') should be used.  
 ```csharp
-public string GetDisplayName(TinyLife.Actions.ActionInfo info);
+public string GetDisplayName(TinyLife.Actions.ActionInfo info, bool includeIcon=true);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo)_info'></a>
+<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
+The action info, can be null if no action info is present
+  
+<a name='TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool)_includeIcon'></a>
+`includeIcon` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the [GetIconName()](ActionType#TinyLife_Actions_ActionType_GetIconName() 'TinyLife.Actions.ActionType.GetIconName()') texture should be included at the start of the name
   
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 This action type's display name
+  
+<a name='TinyLife_Actions_ActionType_GetIconName()'></a>
+## ActionType.GetIconName() Method
+Returns the name of this action type's icon, which is either the manually assigned icon ([IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName')), or an automatically assigned icon based on this action type's requirements, including [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill') and [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
+The icon name can be used in a [MLEM.Ui.Elements.Paragraph](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Paragraph 'MLEM.Ui.Elements.Paragraph') as a [MLEM.Formatting.Codes.ImageCode](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.Codes.ImageCode 'MLEM.Formatting.Codes.ImageCode') as follows: `<c IconName>`
+```csharp
+public string GetIconName();
+```
+#### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The name of this action type's icon
   
 <a name='TinyLife_Actions_ActionType_GetSkillPriorityMod(TinyLife_Objects_Person_TinyLife_Skills_SkillType)'></a>
 ## ActionType.GetSkillPriorityMod(Person, SkillType) Method

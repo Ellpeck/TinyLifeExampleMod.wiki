@@ -26,6 +26,15 @@ public Person FollowingPerson;
 #### Field Value
 [Person](Person 'TinyLife.Objects.Person')
   
+<a name='TinyLife_GameImpl_Version'></a>
+## GameImpl.Version Field
+The game's version, gathered from the assembly  
+```csharp
+public static readonly string Version;
+```
+#### Field Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
 ### Properties
 <a name='TinyLife_GameImpl_Camera'></a>
 ## GameImpl.Camera Property

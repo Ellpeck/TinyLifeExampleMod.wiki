@@ -44,7 +44,7 @@ public AiSettings Ai;
 ## ActionType.TypeSettings.CanExecute Field
 A delegate that returns a [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult') based on whether the given situation allows this action to be executed.  
 This value is initialized always return [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid').  
-To query this delegate effectively, use [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)').  
+To query this delegate effectively, use [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)'), which also validates the [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill') and the [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
 ```csharp
 public CanExecuteDelegate CanExecute;
 ```
@@ -83,7 +83,7 @@ public ObjectCategory Context;
 <a name='TinyLife_Actions_ActionType_TypeSettings_GetDisplayName'></a>
 ## ActionType.TypeSettings.GetDisplayName Field
 A function that determines this action's actual display name.  
-The function is given the default display name ([GetDisplayName(ActionInfo)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo)')) and an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for the current situation.  
+The function is given the default display name ([GetDisplayName(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_GetDisplayName(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.GetDisplayName(TinyLife.Actions.ActionInfo, bool)')) and an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for the current situation.  
 If this value is null (which it is by default), the default display name will be displayed.  
 ```csharp
 public Func<string,ActionInfo,string> GetDisplayName;
@@ -95,6 +95,7 @@ public Func<string,ActionInfo,string> GetDisplayName;
 ## ActionType.TypeSettings.IconName Field
 The name of the icon that this action type should display in front of its name.  
 To make the icon work, its name needs to be added to the [MLEM.Ui.UiSystem](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.UiSystem 'MLEM.Ui.UiSystem')'s [MLEM.Formatting.TextFormatter](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.TextFormatter 'MLEM.Formatting.TextFormatter') using [MLEM.Formatting.Codes.ImageCodeExtensions.AddImage(MLEM.Formatting.TextFormatter,System.String,MLEM.Textures.TextureRegion,System.Boolean)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.Codes.ImageCodeExtensions.AddImage#MLEM_Formatting_Codes_ImageCodeExtensions_AddImage_MLEM_Formatting_TextFormatter,System_String,MLEM_Textures_TextureRegion,System_Boolean_ 'MLEM.Formatting.Codes.ImageCodeExtensions.AddImage(MLEM.Formatting.TextFormatter,System.String,MLEM.Textures.TextureRegion,System.Boolean)').  
+To access an action's icon name, including automatically set icon names, use [GetIconName()](ActionType#TinyLife_Actions_ActionType_GetIconName() 'TinyLife.Actions.ActionType.GetIconName()') instead.  
 ```csharp
 public string IconName;
 ```
@@ -119,6 +120,27 @@ public string Name;
 ```
 #### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion'></a>
+## ActionType.TypeSettings.RequiredEmotion Field
+The [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType') that is required for this action to be available.  
+If the [IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName') is not set, the requird emotion's icon will automatically be used.  
+```csharp
+public EmotionType RequiredEmotion;
+```
+#### Field Value
+[EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_RequiredSkill'></a>
+## ActionType.TypeSettings.RequiredSkill Field
+The [SkillType](SkillType 'TinyLife.Skills.SkillType') and level of the skill that is required for this action to become available, where otherwise it will be [Hidden](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Hidden 'TinyLife.Actions.ActionType.CanExecuteResult.Hidden').  
+When the required skill is leveled up, this action will also be displayed in the list of now-available actions.  
+If the [IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName') is not set, the required skill's icon will automatically be used.  
+```csharp
+public (SkillType Type,int Level) RequiredSkill;
+```
+#### Field Value
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_Texture'></a>
 ## ActionType.TypeSettings.Texture Field

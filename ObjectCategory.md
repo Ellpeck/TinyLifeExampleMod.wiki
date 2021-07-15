@@ -55,6 +55,15 @@ public static readonly ObjectCategory Bookshelf;
 #### Field Value
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
   
+<a name='TinyLife_Objects_ObjectCategory_CeilingHanging'></a>
+## ObjectCategory.CeilingHanging Field
+An object category for things that are hanging on the ceiling. For most objects in this category, [NonColliding](ObjectCategory#TinyLife_Objects_ObjectCategory_NonColliding 'TinyLife.Objects.ObjectCategory.NonColliding') should also be used.
+```csharp
+public static readonly ObjectCategory CeilingHanging;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
 <a name='TinyLife_Objects_ObjectCategory_Chair'></a>
 ## ObjectCategory.Chair Field
 An object category that represents sittable surfaces
@@ -168,6 +177,15 @@ public static readonly ObjectCategory Ground;
 An object category that represents objects that can be held by a [Person](Person 'TinyLife.Objects.Person')
 ```csharp
 public static readonly ObjectCategory Holdable;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
+<a name='TinyLife_Objects_ObjectCategory_Lamp'></a>
+## ObjectCategory.Lamp Field
+An object category for lamps that can be turned on and off. Objects that have this category are expected to extend [LightFurniture](LightFurniture 'TinyLife.Objects.LightFurniture').
+```csharp
+public static readonly ObjectCategory Lamp;
 ```
 #### Field Value
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
@@ -363,7 +381,7 @@ public static readonly ObjectCategory WallHanging;
   
 <a name='TinyLife_Objects_ObjectCategory_Walls'></a>
 ## ObjectCategory.Walls Field
-An object category that represents [Wall](Wall 'TinyLife.World.Wall') objects. If this category is used, [FindAllFreeWalls(Person, Nullable&lt;int&gt;)](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_int_) 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;int&gt;)') is used for AI-based invocation.
+An object category that represents [Wall](Wall 'TinyLife.World.Wall') objects. If this category is used, [FindAllFreeWalls(Person, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool)](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool) 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;int&gt;, bool)') is used for AI-based invocation.
 ```csharp
 public static readonly ObjectCategory Walls;
 ```

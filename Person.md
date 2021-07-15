@@ -160,7 +160,7 @@ public Instance LotEmployment;
 ## Person.MaxRecentActionsAmount Field
 The maximum amount of recent actions that is stored in [RecentActions](Person#TinyLife_Objects_Person_RecentActions 'TinyLife.Objects.Person.RecentActions')
 ```csharp
-public const int MaxRecentActionsAmount = 30;
+public const int MaxRecentActionsAmount = 200;
 ```
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
@@ -239,7 +239,7 @@ public readonly List<Relationship> Relationships;
 <a name='TinyLife_Objects_Person_Skills'></a>
 ## Person.Skills Field
 This person's [Skill](Skill 'TinyLife.Skills.Skill') data.  
-To access this collection efficiently, use [TinyLife.Objects.Person.GetSkill(TinyLife.Skills.SkillType)](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.Person.GetSkill#TinyLife_Objects_Person_GetSkill_TinyLife_Skills_SkillType_ 'TinyLife.Objects.Person.GetSkill(TinyLife.Skills.SkillType)'), [GetSkillLevel(SkillType)](Person#TinyLife_Objects_Person_GetSkillLevel(TinyLife_Skills_SkillType) 'TinyLife.Objects.Person.GetSkillLevel(TinyLife.Skills.SkillType)') and [GainSkill(SkillType, float, GameSpeed)](Person#TinyLife_Objects_Person_GainSkill(TinyLife_Skills_SkillType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.GainSkill(TinyLife.Skills.SkillType, float, TinyLife.GameSpeed)').  
+To access this collection efficiently, use [GetSkillLevel(SkillType)](Person#TinyLife_Objects_Person_GetSkillLevel(TinyLife_Skills_SkillType) 'TinyLife.Objects.Person.GetSkillLevel(TinyLife.Skills.SkillType)') and [GainSkill(SkillType, float, GameSpeed)](Person#TinyLife_Objects_Person_GainSkill(TinyLife_Skills_SkillType_float_TinyLife_GameSpeed) 'TinyLife.Objects.Person.GainSkill(TinyLife.Skills.SkillType, float, TinyLife.GameSpeed)').  
 ```csharp
 public readonly Dictionary<string,Skill> Skills;
 ```
@@ -255,6 +255,16 @@ public Nullable<Color> Tint;
 ```
 #### Field Value
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Color](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Color 'Microsoft.Xna.Framework.Color')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
+<a name='TinyLife_Objects_Person_VoicePitch'></a>
+## Person.VoicePitch Field
+The pitch of this person's voice, used for speaking ([Speak(SpeakStyle, float, float)](Person#TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float) 'TinyLife.Objects.Person.Speak(TinyLife.Objects.SpeakStyle, float, float)')).  
+The voice pitch should be between -1 and 1, but the character creator only sets it between -0.5 and 0.5.  
+```csharp
+public float VoicePitch;
+```
+#### Field Value
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 <a name='TinyLife_Objects_Person_WornLayers'></a>
 ## Person.WornLayers Field
@@ -323,6 +333,16 @@ public int CurrentRoomDecorativeRating { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
+<a name='TinyLife_Objects_Person_CurrentSpeakStyle'></a>
+## Person.CurrentSpeakStyle Property
+The current speak styles that speaking sounds are chosen from.  
+Use [Speak(SpeakStyle, float, float)](Person#TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float) 'TinyLife.Objects.Person.Speak(TinyLife.Objects.SpeakStyle, float, float)') to modify this property.  
+```csharp
+public System.Nullable<TinyLife.Objects.SpeakStyle> CurrentSpeakStyle { get; set; }
+```
+#### Property Value
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+  
 <a name='TinyLife_Objects_Person_DrawSize'></a>
 ## Person.DrawSize Property
 The size, in draw space pixels, that this person's texture takes up.  
@@ -332,16 +352,6 @@ public Microsoft.Xna.Framework.Point DrawSize { get; }
 ```
 #### Property Value
 [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')
-  
-<a name='TinyLife_Objects_Person_EmoteTime'></a>
-## Person.EmoteTime Property
-The amount of time left for displaying [CurrentEmote](Person#TinyLife_Objects_Person_CurrentEmote 'TinyLife.Objects.Person.CurrentEmote').  
-Use [DisplayEmote(EmoteCategory, float, float)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory, float, float)') to modify this property.  
-```csharp
-public System.TimeSpan EmoteTime { get; set; }
-```
-#### Property Value
-[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
   
 <a name='TinyLife_Objects_Person_Emotion'></a>
 ## Person.Emotion Property
@@ -639,6 +649,31 @@ The minimum amount of real-time seconds that the emote should be displayed for, 
 <a name='TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float)_maximumSeconds'></a>
 `maximumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The maximum amount of real-time seconds that the emote should be displayed for, or 3 by default
+  
+  
+<a name='TinyLife_Objects_Person_DisplayEmoteAndSpeak(TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_float_float)'></a>
+## Person.DisplayEmoteAndSpeak(EmoteCategory, SpeakStyle, float, float) Method
+This is a combined helper method that invokes [DisplayEmote(EmoteCategory, float, float)](Person#TinyLife_Objects_Person_DisplayEmote(TinyLife_Actions_EmoteCategory_float_float) 'TinyLife.Objects.Person.DisplayEmote(TinyLife.Actions.EmoteCategory, float, float)') and [Speak(SpeakStyle, float, float)](Person#TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float) 'TinyLife.Objects.Person.Speak(TinyLife.Objects.SpeakStyle, float, float)') together.  
+Since both methods choose a random amount of time for their actions independently, the emote display might end at a different time than the speaking sound.  
+```csharp
+public void DisplayEmoteAndSpeak(TinyLife.Actions.EmoteCategory emoteCategories, TinyLife.Objects.SpeakStyle speakStyles, float minimumSeconds=1f, float maximumSeconds=3f);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_DisplayEmoteAndSpeak(TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_float_float)_emoteCategories'></a>
+`emoteCategories` [EmoteCategory](EmoteCategory 'TinyLife.Actions.EmoteCategory')  
+The emote categories to choose from, can be a combined flag
+  
+<a name='TinyLife_Objects_Person_DisplayEmoteAndSpeak(TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_float_float)_speakStyles'></a>
+`speakStyles` [SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')  
+The speak styles to choose from, can be a combined flag
+  
+<a name='TinyLife_Objects_Person_DisplayEmoteAndSpeak(TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_float_float)_minimumSeconds'></a>
+`minimumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The minimum amount of time, in seconds, to speak and display the emote for
+  
+<a name='TinyLife_Objects_Person_DisplayEmoteAndSpeak(TinyLife_Actions_EmoteCategory_TinyLife_Objects_SpeakStyle_float_float)_maximumSeconds'></a>
+`maximumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The maximum amount of time, in seconds, to speak and display the emote for
   
   
 <a name='TinyLife_Objects_Person_Draw(Microsoft_Xna_Framework_GameTime_Microsoft_Xna_Framework_Graphics_SpriteBatch_Microsoft_Xna_Framework_Vector2_System_Nullable_Microsoft_Xna_Framework_Color_)'></a>
@@ -999,6 +1034,29 @@ The [Type](Project#TinyLife_Goals_Project_Type 'TinyLife.Goals.Project.Type') of
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Project](Project 'TinyLife.Goals.Project')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of projects that match the given type
   
+<a name='TinyLife_Objects_Person_GetRandomSpeakSound(TinyLife_Objects_SpeakStyle_System_Collections_Generic_List_Microsoft_Xna_Framework_Audio_SoundEffect__System_Nullable_System_TimeSpan_)'></a>
+## Person.GetRandomSpeakSound(SpeakStyle, List&lt;SoundEffect&gt;, Nullable&lt;TimeSpan&gt;) Method
+Returns a random sound effect which is a speak sound that matches any of the given [SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle') flag values  
+```csharp
+public static Microsoft.Xna.Framework.Audio.SoundEffect GetRandomSpeakSound(TinyLife.Objects.SpeakStyle style, System.Collections.Generic.List<Microsoft.Xna.Framework.Audio.SoundEffect> avoid=null, System.Nullable<System.TimeSpan> maxLength=null);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetRandomSpeakSound(TinyLife_Objects_SpeakStyle_System_Collections_Generic_List_Microsoft_Xna_Framework_Audio_SoundEffect__System_Nullable_System_TimeSpan_)_style'></a>
+`style` [SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')  
+The styles to chooose sounds from, can be a combined flag
+  
+<a name='TinyLife_Objects_Person_GetRandomSpeakSound(TinyLife_Objects_SpeakStyle_System_Collections_Generic_List_Microsoft_Xna_Framework_Audio_SoundEffect__System_Nullable_System_TimeSpan_)_avoid'></a>
+`avoid` [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[Microsoft.Xna.Framework.Audio.SoundEffect](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffect 'Microsoft.Xna.Framework.Audio.SoundEffect')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
+A list of sounds that will not be chosen from, even if they match the passed styles
+  
+<a name='TinyLife_Objects_Person_GetRandomSpeakSound(TinyLife_Objects_SpeakStyle_System_Collections_Generic_List_Microsoft_Xna_Framework_Audio_SoundEffect__System_Nullable_System_TimeSpan_)_maxLength'></a>
+`maxLength` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+The maximum length for the returned sound effect to have, or null to return sounds of any length
+  
+#### Returns
+[Microsoft.Xna.Framework.Audio.SoundEffect](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffect 'Microsoft.Xna.Framework.Audio.SoundEffect')  
+A random sound effect that matches the given properties
+  
 <a name='TinyLife_Objects_Person_GetRelationship(TinyLife_Objects_Person_bool)'></a>
 ## Person.GetRelationship(Person, bool) Method
 Returns the current relationship level for the given [Person](Person 'TinyLife.Objects.Person').  
@@ -1048,6 +1106,22 @@ The type of skill to query
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The person's skill level
+  
+<a name='TinyLife_Objects_Person_GetSkillPercentage(TinyLife_Skills_SkillType)'></a>
+## Person.GetSkillPercentage(SkillType) Method
+Returns the total skill level percentage of the given skill for this person.  
+This is a shorthand for [LevelPercentage](Skill#TinyLife_Skills_Skill_LevelPercentage 'TinyLife.Skills.Skill.LevelPercentage').  
+```csharp
+public float GetSkillPercentage(TinyLife.Skills.SkillType type);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_GetSkillPercentage(TinyLife_Skills_SkillType)_type'></a>
+`type` [SkillType](SkillType 'TinyLife.Skills.SkillType')  
+The type of skill to query
+  
+#### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The person's skill level percentage
   
 <a name='TinyLife_Objects_Person_GetWalkSpeed()'></a>
 ## Person.GetWalkSpeed() Method
@@ -1443,6 +1517,26 @@ public void SetJob(TinyLife.Goals.JobType type);
 The job to start
   
   
+<a name='TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float)'></a>
+## Person.Speak(SpeakStyle, float, float) Method
+Causes this person to play speaking sounds with their [VoicePitch](Person#TinyLife_Objects_Person_VoicePitch 'TinyLife.Objects.Person.VoicePitch') applied for the given amount of time  
+```csharp
+public void Speak(TinyLife.Objects.SpeakStyle possibleStyles, float minimumSeconds=1f, float maximumSeconds=3f);
+```
+#### Parameters
+<a name='TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float)_possibleStyles'></a>
+`possibleStyles` [SpeakStyle](SpeakStyle 'TinyLife.Objects.SpeakStyle')  
+The speak styles to choose sounds from, can be a combined flag
+  
+<a name='TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float)_minimumSeconds'></a>
+`minimumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The minimum amount of time, in seconds, to speak for
+  
+<a name='TinyLife_Objects_Person_Speak(TinyLife_Objects_SpeakStyle_float_float)_maximumSeconds'></a>
+`maximumSeconds` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+The maximum amount of time, in seconds, to speak for
+  
+  
 <a name='TinyLife_Objects_Person_StartProject(TinyLife_Goals_Project)'></a>
 ## Person.StartProject(Project) Method
 Starts a new project, adding it to the [Projects](Person#TinyLife_Objects_Person_Projects 'TinyLife.Objects.Person.Projects') list of this person  
@@ -1463,6 +1557,13 @@ The project that was passed, for chaining
 Causes this person to stop displaying the current emote immediately  
 ```csharp
 public void StopEmoting();
+```
+  
+<a name='TinyLife_Objects_Person_StopSpeaking()'></a>
+## Person.StopSpeaking() Method
+Causes this person to stop speaking, resetting their [CurrentSpeakStyle](Person#TinyLife_Objects_Person_CurrentSpeakStyle 'TinyLife.Objects.Person.CurrentSpeakStyle') and interrupting any currently playing speak sounds  
+```csharp
+public void StopSpeaking();
 ```
   
 <a name='TinyLife_Objects_Person_ToCreatedByString()'></a>

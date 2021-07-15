@@ -11,7 +11,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='TinyLife_Actions_ActionInfo_ActionLocation'></a>
 ## ActionInfo.ActionLocation Field
 The location that this action should be executed in.  
-Note that this is mostly only relevant if there is no [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject').  
+Note that, for manually executed actions, this is always the world position that the mouse was in.  
+For automatically executed actions, this is often the [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()')'s location or an offset based on the [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot').  
 ```csharp
 public readonly Vector2 ActionLocation;
 ```

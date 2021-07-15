@@ -61,7 +61,7 @@ public const int RoadRadius = 2;
 The size in tiles that this map has.  
 This is always [SizeInSections](Map#TinyLife_World_Map_SizeInSections 'TinyLife.World.Map.SizeInSections') multiplied by [Size](MapSection#TinyLife_World_MapSection_Size 'TinyLife.World.MapSection.Size').  
 ```csharp
-public Microsoft.Xna.Framework.Point Size { get; }
+public Microsoft.Xna.Framework.Point Size { get; set; }
 ```
 #### Property Value
 [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')
@@ -112,6 +112,18 @@ The people to add to the household
 #### Returns
 [Household](Household 'TinyLife.World.Household')  
 The newly created household
+  
+<a name='TinyLife_World_Map_AddLight(TinyLife_Objects_Light)'></a>
+## Map.AddLight(Light) Method
+Adds the given light to the world at its [Position](Light#TinyLife_Objects_Light_Position 'TinyLife.Objects.Light.Position')
+```csharp
+public void AddLight(TinyLife.Objects.Light light);
+```
+#### Parameters
+<a name='TinyLife_World_Map_AddLight(TinyLife_Objects_Light)_light'></a>
+`light` [Light](Light 'TinyLife.Objects.Light')  
+The light to add
+  
   
 <a name='TinyLife_World_Map_AddLot(Microsoft_Xna_Framework_Rectangle)'></a>
 ## Map.AddLot(Rectangle) Method
@@ -771,6 +783,22 @@ The area to query for walls
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Wall](Wall 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of walls in the area
   
+<a name='TinyLife_World_Map_IsCloseEnoughToPlaySound(Microsoft_Xna_Framework_Vector2)'></a>
+## Map.IsCloseEnoughToPlaySound(Vector2) Method
+Calculates and returns whether the passed in-world position is close enough to the camera for a sound to be played there.  
+This method is used automatically by [PlaySound(SoundEffect, Vector2, float, float, bool, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool, bool)') and its overloads.  
+```csharp
+public static bool IsCloseEnoughToPlaySound(Microsoft.Xna.Framework.Vector2 worldPos);
+```
+#### Parameters
+<a name='TinyLife_World_Map_IsCloseEnoughToPlaySound(Microsoft_Xna_Framework_Vector2)_worldPos'></a>
+`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
+The in-world position that the sound should be played in
+  
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the position is close enough to the camera to play a sound there
+  
 <a name='TinyLife_World_Map_IsFreeSpot(Microsoft_Xna_Framework_Point)'></a>
 ## Map.IsFreeSpot(Point) Method
 Returns whether or not the given position on the given map is free for a [Person](Person 'TinyLife.Objects.Person') to stand in  
@@ -860,6 +888,26 @@ public void MarkDirtyForPathfinding(Microsoft.Xna.Framework.Point pos);
 The position to mark dirty
   
   
+<a name='TinyLife_World_Map_MoveEverything(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Rectangle_bool)'></a>
+## Map.MoveEverything(Point, Rectangle, bool) Method
+Moves all of the objects, walls, tiles and roofs in the given [area](Map#TinyLife_World_Map_MoveEverything(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Rectangle_bool)_area 'TinyLife.World.Map.MoveEverything(Microsoft.Xna.Framework.Point, Microsoft.Xna.Framework.Rectangle, bool).area') in the world, optionally moving the lots as well  
+```csharp
+public void MoveEverything(Microsoft.Xna.Framework.Point offset, Microsoft.Xna.Framework.Rectangle area, bool moveLots);
+```
+#### Parameters
+<a name='TinyLife_World_Map_MoveEverything(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Rectangle_bool)_offset'></a>
+`offset` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The offset to move things by
+  
+<a name='TinyLife_World_Map_MoveEverything(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Rectangle_bool)_area'></a>
+`area` [Microsoft.Xna.Framework.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Rectangle 'Microsoft.Xna.Framework.Rectangle')  
+The area to move
+  
+<a name='TinyLife_World_Map_MoveEverything(Microsoft_Xna_Framework_Point_Microsoft_Xna_Framework_Rectangle_bool)_moveLots'></a>
+`moveLots` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether lots should be moved as well. The content of lots will be moved regardless of this parameter
+  
+  
 <a name='TinyLife_World_Map_OnCameraRotationChanged(MLEM_Misc_Direction2_MLEM_Misc_Direction2)'></a>
 ## Map.OnCameraRotationChanged(Direction2, Direction2) Method
 A method that is called when [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation') is changed.  
@@ -875,67 +923,75 @@ public void OnCameraRotationChanged(MLEM.Misc.Direction2 oldRotation, MLEM.Misc.
 `newRotation` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
   
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)'></a>
-## Map.PlaySound(SoundEffect, AudioEmitter, float, float, bool) Method
-Plays a sound at the given location (in world space) with the given [Microsoft.Xna.Framework.Audio.AudioEmitter](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter 'Microsoft.Xna.Framework.Audio.AudioEmitter'), whose [Microsoft.Xna.Framework.Audio.AudioEmitter.Position](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter.Position 'Microsoft.Xna.Framework.Audio.AudioEmitter.Position') can be updated by the caller (in screen space).  
-If the sound should move in a static locatdion, use [PlaySound(SoundEffect, Vector2, float, float, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool)') instead.  
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)'></a>
+## Map.PlaySound(SoundEffect, AudioEmitter, float, float, bool, bool) Method
+Plays a sound at the given location (in world space) with the given [Microsoft.Xna.Framework.Audio.AudioEmitter](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter 'Microsoft.Xna.Framework.Audio.AudioEmitter'), whose [Microsoft.Xna.Framework.Audio.AudioEmitter.Position](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter.Position 'Microsoft.Xna.Framework.Audio.AudioEmitter.Position') can be updated by the caller using [ToSoundPos(Vector2)](Extensions#TinyLife_Utilities_Extensions_ToSoundPos(Microsoft_Xna_Framework_Vector2) 'TinyLife.Utilities.Extensions.ToSoundPos(Microsoft.Xna.Framework.Vector2)').  
+If the sound should move in a static locatdion, use [PlaySound(SoundEffect, Vector2, float, float, bool, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool, bool)') instead.  
 Note that the returned [Microsoft.Xna.Framework.Audio.SoundEffectInstance](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffectInstance 'Microsoft.Xna.Framework.Audio.SoundEffectInstance') does not need to be disposed when it is finished playing.  
 ```csharp
-public Microsoft.Xna.Framework.Audio.SoundEffectInstance PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect sound, Microsoft.Xna.Framework.Audio.AudioEmitter emitter, float volume=1f, float pitch=0f, bool loop=false);
+public Microsoft.Xna.Framework.Audio.SoundEffectInstance PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect sound, Microsoft.Xna.Framework.Audio.AudioEmitter emitter, float volume=1f, float pitch=0f, bool loop=false, bool applyWorldSoundVolume=true);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)_sound'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_sound'></a>
 `sound` [Microsoft.Xna.Framework.Audio.SoundEffect](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffect 'Microsoft.Xna.Framework.Audio.SoundEffect')  
 The sound effect to play
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)_emitter'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_emitter'></a>
 `emitter` [Microsoft.Xna.Framework.Audio.AudioEmitter](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter 'Microsoft.Xna.Framework.Audio.AudioEmitter')  
 The audio emitter, whose [Microsoft.Xna.Framework.Audio.AudioEmitter.Position](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.AudioEmitter.Position 'Microsoft.Xna.Framework.Audio.AudioEmitter.Position') should be set in screen space
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)_volume'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_volume'></a>
 `volume` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The sound's volume, between 0 and 1 (default)
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)_pitch'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_pitch'></a>
 `pitch` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The sound's pitch, between -1, 0 (default) and 1
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool)_loop'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_loop'></a>
 `loop` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the sound should loop
+  
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_applyWorldSoundVolume'></a>
+`applyWorldSoundVolume` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the [WorldSoundVolume](Options#TinyLife_Options_WorldSoundVolume 'TinyLife.Options.WorldSoundVolume') should be applied to the passed [volume](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool)_volume 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool, bool).volume')
   
 #### Returns
 [Microsoft.Xna.Framework.Audio.SoundEffectInstance](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffectInstance 'Microsoft.Xna.Framework.Audio.SoundEffectInstance')  
 The sound effect instance that is responsible for playing this sound, which can be stopped or paused
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)'></a>
-## Map.PlaySound(SoundEffect, Vector2, float, float, bool) Method
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)'></a>
+## Map.PlaySound(SoundEffect, Vector2, float, float, bool, bool) Method
 Plays a sound at the given location (in world space) statically.  
-If the sound should move while being played, use [PlaySound(SoundEffect, AudioEmitter, float, float, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool)') instead.  
+If the sound should move while being played, use [PlaySound(SoundEffect, AudioEmitter, float, float, bool, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Audio_AudioEmitter_float_float_bool_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Audio.AudioEmitter, float, float, bool, bool)') instead.  
 Note that the returned [Microsoft.Xna.Framework.Audio.SoundEffectInstance](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffectInstance 'Microsoft.Xna.Framework.Audio.SoundEffectInstance') does not need to be disposed when it is finished playing.  
 ```csharp
-public Microsoft.Xna.Framework.Audio.SoundEffectInstance PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect sound, Microsoft.Xna.Framework.Vector2 pos, float volume=1f, float pitch=0f, bool loop=false);
+public Microsoft.Xna.Framework.Audio.SoundEffectInstance PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect sound, Microsoft.Xna.Framework.Vector2 pos, float volume=1f, float pitch=0f, bool loop=false, bool applyWorldSoundVolume=true);
 ```
 #### Parameters
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)_sound'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_sound'></a>
 `sound` [Microsoft.Xna.Framework.Audio.SoundEffect](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffect 'Microsoft.Xna.Framework.Audio.SoundEffect')  
 The sound effect to play
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)_pos'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_pos'></a>
 `pos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
 The position, in world space, to play the sound at
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)_volume'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_volume'></a>
 `volume` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The sound's volume, between 0 and 1 (default)
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)_pitch'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_pitch'></a>
 `pitch` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The sound's pitch, between -1, 0 (default) and 1
   
-<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool)_loop'></a>
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_loop'></a>
 `loop` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the sound should loop
+  
+<a name='TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_applyWorldSoundVolume'></a>
+`applyWorldSoundVolume` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the [WorldSoundVolume](Options#TinyLife_Options_WorldSoundVolume 'TinyLife.Options.WorldSoundVolume') should be applied to the passed [volume](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool)_volume 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool, bool).volume')
   
 #### Returns
 [Microsoft.Xna.Framework.Audio.SoundEffectInstance](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Audio.SoundEffectInstance 'Microsoft.Xna.Framework.Audio.SoundEffectInstance')  
@@ -951,6 +1007,18 @@ public void RemoveHousehold(TinyLife.World.Household household);
 <a name='TinyLife_World_Map_RemoveHousehold(TinyLife_World_Household)_household'></a>
 `household` [Household](Household 'TinyLife.World.Household')  
 The household to remove
+  
+  
+<a name='TinyLife_World_Map_RemoveLight(TinyLife_Objects_Light)'></a>
+## Map.RemoveLight(Light) Method
+Removes the given light from the world  
+```csharp
+public void RemoveLight(TinyLife.Objects.Light light);
+```
+#### Parameters
+<a name='TinyLife_World_Map_RemoveLight(TinyLife_Objects_Light)_light'></a>
+`light` [Light](Light 'TinyLife.Objects.Light')  
+The light to remove
   
   
 <a name='TinyLife_World_Map_RemoveLot(TinyLife_World_Lot)'></a>
@@ -1068,6 +1136,19 @@ public void Validate(System.Action<string> setState);
 #### Parameters
 <a name='TinyLife_World_Map_Validate(System_Action_string_)_setState'></a>
 `setState` [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')  
+  
+  
+<a name='TinyLife_World_Map_ValidateRooms(Microsoft_Xna_Framework_Point)'></a>
+## Map.ValidateRooms(Point) Method
+Removes all outdated rooms on this map after calling their [Validate()](Room#TinyLife_World_Room_Validate() 'TinyLife.World.Room.Validate()') methods.  
+This is called by [AddWall(Wall, bool)](Map#TinyLife_World_Map_AddWall(TinyLife_World_Wall_bool) 'TinyLife.World.Map.AddWall(TinyLife.World.Wall, bool)') and a few other methods.  
+```csharp
+public void ValidateRooms(Microsoft.Xna.Framework.Point position);
+```
+#### Parameters
+<a name='TinyLife_World_Map_ValidateRooms(Microsoft_Xna_Framework_Point)_position'></a>
+`position` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The position around which to validate rooms
   
   
 ### Events

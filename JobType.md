@@ -83,6 +83,17 @@ public readonly Range<int> WorkHours;
 #### Field Value
 [MonoGame.Extended.Range&lt;](https://docs.microsoft.com/en-us/dotnet/api/MonoGame.Extended.Range-1 'MonoGame.Extended.Range`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/MonoGame.Extended.Range-1 'MonoGame.Extended.Range`1')
   
+### Properties
+<a name='TinyLife_Goals_JobType_RequiredPromotionSkills'></a>
+## JobType.RequiredPromotionSkills Property
+A set of skills and their level curves that are required for promotion to the next [Level](Job#TinyLife_Goals_Job_Level 'TinyLife.Goals.Job.Level') of this job type.  
+The level curve is a multiplier for the job's current [Level](Job#TinyLife_Goals_Job_Level 'TinyLife.Goals.Job.Level') that yields the required skill level. Specifically, the required skill level for any given job level is calculated as `(curve * (jobLevel + 1)).Floor()`.  
+```csharp
+public (TinyLife.Skills.SkillType Type,float LevelCurve)[] RequiredPromotionSkills { get; set; }
+```
+#### Property Value
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
 ### Methods
 <a name='TinyLife_Goals_JobType_Construct(TinyLife_Objects_Person)'></a>
 ## JobType.Construct(Person) Method
@@ -114,6 +125,21 @@ The level
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 A localized string representing this job's name
+  
+<a name='TinyLife_Goals_JobType_GetRequiredPromotionSkills(int)'></a>
+## JobType.GetRequiredPromotionSkills(int) Method
+Returns the set of skills and levels that are required to promote from the given [jobLevel](JobType#TinyLife_Goals_JobType_GetRequiredPromotionSkills(int)_jobLevel 'TinyLife.Goals.JobType.GetRequiredPromotionSkills(int).jobLevel') to the next level  
+```csharp
+public System.Collections.Generic.IEnumerable<(TinyLife.Skills.SkillType Type,int Level)> GetRequiredPromotionSkills(int jobLevel);
+```
+#### Parameters
+<a name='TinyLife_Goals_JobType_GetRequiredPromotionSkills(int)_jobLevel'></a>
+`jobLevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The current job level
+  
+#### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[SkillType](SkillType 'TinyLife.Skills.SkillType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+A set of skill types and their required levels for promotion
   
 <a name='TinyLife_Goals_JobType_IsTimeToWork(System_Nullable_System_TimeSpan_)'></a>
 ## JobType.IsTimeToWork(Nullable&lt;TimeSpan&gt;) Method
