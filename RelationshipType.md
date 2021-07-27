@@ -1,7 +1,8 @@
 #### [Tiny Life](Home 'Home')
 ### [TinyLife](TinyLife 'TinyLife')
 ## RelationshipType Enum
-An enumeration type that represents the type that a [Relationship](Relationship 'TinyLife.Relationship') can have  
+An enumeration type that represents the type that a [Relationship](Relationship 'TinyLife.Relationship') can have.  
+These are ordered by their "goodness", with closer and more familiar relationship types having higher values.  
 ```csharp
 public enum RelationshipType
 

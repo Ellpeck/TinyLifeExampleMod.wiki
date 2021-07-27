@@ -13,7 +13,7 @@ Implements [IPricedObject](IPricedObject 'TinyLife.World.IPricedObject')
 ### Fields
 <a name='TinyLife_World_Tile_BaseName'></a>
 ## Tile.BaseName Field
-The name of this type of tile. Whereas [Name](Tile#TinyLife_World_Tile_Name 'TinyLife.World.Tile.Name') has the index of its [TinyLife.World.Tile.color](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.World.Tile.color 'TinyLife.World.Tile.color') appended to it, this one is just the type's name.  
+The name of this type of tile. Whereas [Name](Tile#TinyLife_World_Tile_Name 'TinyLife.World.Tile.Name') has the index of its [Colors](Tile#TinyLife_World_Tile_Colors 'TinyLife.World.Tile.Colors') appended to it, this one is just the type's name.  
 ```csharp
 public readonly string BaseName;
 ```
@@ -29,14 +29,23 @@ public readonly bool CanBuy;
 #### Field Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
-<a name='TinyLife_World_Tile_ColorScheme'></a>
-## Tile.ColorScheme Field
-The color scheme that this tile can have  
+<a name='TinyLife_World_Tile_Colors'></a>
+## Tile.Colors Field
+The indices of the colors in each [ColorSchemes](Tile#TinyLife_World_Tile_ColorSchemes 'TinyLife.World.Tile.ColorSchemes') entry that this tile has  
 ```csharp
-public readonly ColorScheme ColorScheme;
+public readonly int[] Colors;
 ```
 #### Field Value
-[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  
+<a name='TinyLife_World_Tile_ColorSchemes'></a>
+## Tile.ColorSchemes Field
+The color scheme that this tile can have  
+```csharp
+public readonly ColorScheme[] ColorSchemes;
+```
+#### Field Value
+[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
 <a name='TinyLife_World_Tile_Height'></a>
 ## Tile.Height Field
@@ -59,7 +68,7 @@ public readonly TextureRegion Icon;
   
 <a name='TinyLife_World_Tile_Name'></a>
 ## Tile.Name Field
-The name of this specific tile. This is comprised of the [BaseName](Tile#TinyLife_World_Tile_BaseName 'TinyLife.World.Tile.BaseName') with the [TinyLife.World.Tile.color](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.World.Tile.color 'TinyLife.World.Tile.color')'s index attached to it.  
+The name of this specific tile. This is comprised of the [BaseName](Tile#TinyLife_World_Tile_BaseName 'TinyLife.World.Tile.BaseName') with the [Colors](Tile#TinyLife_World_Tile_Colors 'TinyLife.World.Tile.Colors')'s index attached to it.  
 ```csharp
 public readonly string Name;
 ```
@@ -186,46 +195,46 @@ The object's price
 
 Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)'></a>
-## Tile.Register(string, int, TextureRegion, ColorScheme, float, bool, bool, TextureRegion, Func&lt;Direction2,TextureRegion&gt;) Method
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)'></a>
+## Tile.Register(string, int, TextureRegion, ColorScheme[], float, bool, bool, TextureRegion, Func&lt;Direction2,TextureRegion&gt;) Method
 Registers a new tile with the given settings  
 ```csharp
-public static void Register(string name, int price, MLEM.Textures.TextureRegion textureRegion, TinyLife.Utilities.ColorScheme colors, float pathCostModifier=1f, bool canBuy=true, bool natural=false, MLEM.Textures.TextureRegion icon=null, System.Func<MLEM.Misc.Direction2,MLEM.Textures.TextureRegion> variations=null);
+public static void Register(string name, int price, MLEM.Textures.TextureRegion textureRegion, TinyLife.Utilities.ColorScheme[] colors, float pathCostModifier=1f, bool canBuy=true, bool natural=false, MLEM.Textures.TextureRegion icon=null, System.Func<MLEM.Misc.Direction2,MLEM.Textures.TextureRegion> variations=null);
 ```
 #### Parameters
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_name'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The name that the tile should have
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_price'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_price'></a>
 `price` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The tile's price
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_textureRegion'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_textureRegion'></a>
 `textureRegion` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
 The texture region that this tile should use for rendering
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_colors'></a>
-`colors` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_colors'></a>
+`colors` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 The color scheme that this tile should have
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_pathCostModifier'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_pathCostModifier'></a>
 `pathCostModifier` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The path cost modifier, >= 1, that this tile should have
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_canBuy'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_canBuy'></a>
 `canBuy` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the tile can be bought in the tile tool
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_natural'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_natural'></a>
 `natural` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the tile is considered natural ground
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_icon'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_icon'></a>
 `icon` [MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')  
 The build mode category icon of this object
   
-<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme_float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_variations'></a>
+<a name='TinyLife_World_Tile_Register(string_int_MLEM_Textures_TextureRegion_TinyLife_Utilities_ColorScheme___float_bool_bool_MLEM_Textures_TextureRegion_System_Func_MLEM_Misc_Direction2_MLEM_Textures_TextureRegion_)_variations'></a>
 `variations` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[MLEM.Textures.TextureRegion](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Textures.TextureRegion 'MLEM.Textures.TextureRegion')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
 An optional set of variation textures that should be used based on the given camera rotation
   

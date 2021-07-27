@@ -73,6 +73,15 @@ public bool DevaluedThroughUse;
 #### Field Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='TinyLife_Objects_Furniture_IsStatic'></a>
+## Furniture.IsStatic Field
+A field that is true for objects that are part of the exported base map that the current map is created from  
+```csharp
+public bool IsStatic;
+```
+#### Field Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='TinyLife_Objects_Furniture_Rotation'></a>
 ## Furniture.Rotation Field
 The current rotation of this furniture.  
@@ -332,7 +341,7 @@ The colors to draw the furniture with
 ## Furniture.GetActionSpotInfo(Person, ActionSpot, Direction2) Method
 Returns a [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') that corresponds to the given [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') and rotation  
 ```csharp
-public TinyLife.Actions.ActionInfo GetActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ActionSpot spot, MLEM.Misc.Direction2 direction);
+public TinyLife.Actions.ActionInfo GetActionSpotInfo(TinyLife.Objects.Person person, TinyLife.Objects.ActionSpot spot, MLEM.Misc.Direction2 direction=MLEM.Misc.Direction2.None);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Furniture_GetActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ActionSpot_MLEM_Misc_Direction2)_person'></a>
@@ -345,7 +354,7 @@ The action spot to return an info for
   
 <a name='TinyLife_Objects_Furniture_GetActionSpotInfo(TinyLife_Objects_Person_TinyLife_Objects_ActionSpot_MLEM_Misc_Direction2)_direction'></a>
 `direction` [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
-The direction to return an info for
+The direction to offset the [ActionLocation](ActionInfo#TinyLife_Actions_ActionInfo_ActionLocation 'TinyLife.Actions.ActionInfo.ActionLocation') by. Defaults to [MLEM.Misc.Direction2.None](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2.None 'MLEM.Misc.Direction2.None').
   
 #### Returns
 [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
@@ -545,7 +554,7 @@ public void NotifyNeighbors();
 <a name='TinyLife_Objects_Furniture_OnActionCompleted(TinyLife_Actions_Action_TinyLife_Actions_Action_CompletionType_bool)'></a>
 ## Furniture.OnActionCompleted(Action, CompletionType, bool) Method
 This method is called when an [Action](Action 'TinyLife.Actions.Action') that this object is involved in is completed.  
-This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') includes this object.  
+This object counts as involved in the action if its [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')'s [GetInvolvedObjects&lt;T&gt;(ObjectCategory, bool)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool)') includes this object.  
 By default, this method does nothing.  
 ```csharp
 public override void OnActionCompleted(TinyLife.Actions.Action action, TinyLife.Actions.Action.CompletionType type, bool isAuxiliary);

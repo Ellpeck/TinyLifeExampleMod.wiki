@@ -10,5 +10,6 @@
 
 | Enums | |
 | :--- | :--- |
+| [FoodType.IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource') | An enumeration of possible sources that the ingredients for a [FoodType](FoodType 'TinyLife.Skills.FoodType') can be aquired by.<br/>For custom food types like the base game's glasses of water, [Other](FoodType_IngredientSource#TinyLife_Skills_FoodType_IngredientSource_Other 'TinyLife.Skills.FoodType.IngredientSource.Other') should be used.<br/> |
 | [Quality](Quality 'TinyLife.Skills.Quality') | An enumeration for qualitites of objects like [TinyLife.Objects.FurnitureType.CustomPainting](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.CustomPainting 'TinyLife.Objects.FurnitureType.CustomPainting').<br/>To receive a random quality based on a person's [Skill](Skill 'TinyLife.Skills.Skill') level, use [GetRandomQuality(Person, Random, bool, bool)](SkillType#TinyLife_Skills_SkillType_GetRandomQuality(TinyLife_Objects_Person_System_Random_bool_bool) 'TinyLife.Skills.SkillType.GetRandomQuality(TinyLife.Objects.Person, System.Random, bool, bool)').<br/> |
 | [SkillCategory](SkillCategory 'TinyLife.Skills.SkillCategory') | A flag enumeration that determines the categories that a [SkillType](SkillType 'TinyLife.Skills.SkillType') has<br/> |

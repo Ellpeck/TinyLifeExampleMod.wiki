@@ -134,12 +134,23 @@ public float FriendPercentage { get; }
   
 <a name='TinyLife_Relationship_OtherPerson'></a>
 ## Relationship.OtherPerson Property
-The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of the person that this relationship is linked to  
+The [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid') of the person that this relationship is linked to.  
+To easily retrieve the matching [Person](Person 'TinyLife.Objects.Person') instance, see [Partner](Relationship#TinyLife_Relationship_Partner 'TinyLife.Relationship.Partner').  
 ```csharp
 public System.Guid OtherPerson { get; set; }
 ```
 #### Property Value
 [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')
+  
+<a name='TinyLife_Relationship_Partner'></a>
+## Relationship.Partner Property
+The actual other person involved in the relationship.  
+This is a computed property that returns the [Person](Person 'TinyLife.Objects.Person') on the map with the [OtherPerson](Relationship#TinyLife_Relationship_OtherPerson 'TinyLife.Relationship.OtherPerson') id.  
+```csharp
+public TinyLife.Objects.Person Partner { get; }
+```
+#### Property Value
+[Person](Person 'TinyLife.Objects.Person')
   
 <a name='TinyLife_Relationship_RomanceLevel'></a>
 ## Relationship.RomanceLevel Property

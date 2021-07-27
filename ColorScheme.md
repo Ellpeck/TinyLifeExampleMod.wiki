@@ -84,3 +84,20 @@ The texture region to turn into a color scheme
 [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  
 A color scheme with the colors from the texture region
   
+### Operators
+<a name='TinyLife_Utilities_ColorScheme_op_ImplicitTinyLife_Utilities_ColorScheme__(TinyLife_Utilities_ColorScheme)'></a>
+## ColorScheme.implicit operator ColorScheme[](ColorScheme) Operator
+Converts the color scheme to a singleton array of color schemes.  
+Note that this returns a cached value, so the array is not recreated every time.  
+```csharp
+public static TinyLife.Utilities.ColorScheme[] implicit operator ColorScheme[](TinyLife.Utilities.ColorScheme scheme);
+```
+#### Parameters
+<a name='TinyLife_Utilities_ColorScheme_op_ImplicitTinyLife_Utilities_ColorScheme__(TinyLife_Utilities_ColorScheme)_scheme'></a>
+`scheme` [ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')  
+The color scheme to convert
+  
+#### Returns
+[ColorScheme](ColorScheme 'TinyLife.Utilities.ColorScheme')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+A singleton array with the color scheme in it
+  

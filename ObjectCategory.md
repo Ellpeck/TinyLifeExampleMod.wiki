@@ -28,6 +28,15 @@ The value
   
   
 ### Fields
+<a name='TinyLife_Objects_ObjectCategory_Barbecue'></a>
+## ObjectCategory.Barbecue Field
+An object category for outdoor cooking spots
+```csharp
+public static readonly ObjectCategory Barbecue;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
 <a name='TinyLife_Objects_ObjectCategory_BartendingObject'></a>
 ## ObjectCategory.BartendingObject Field
 An object category that represents objects a bartender can use
@@ -51,6 +60,24 @@ public static readonly ObjectCategory Bed;
 An object category that represents things that books are stored in
 ```csharp
 public static readonly ObjectCategory Bookshelf;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
+<a name='TinyLife_Objects_ObjectCategory_CanBeThrownAway'></a>
+## ObjectCategory.CanBeThrownAway Field
+An object category for items that can be thrown away in a [TrashCan](ObjectCategory#TinyLife_Objects_ObjectCategory_TrashCan 'TinyLife.Objects.ObjectCategory.TrashCan'), if they also have the [Holdable](ObjectCategory#TinyLife_Objects_ObjectCategory_Holdable 'TinyLife.Objects.ObjectCategory.Holdable') category
+```csharp
+public static readonly ObjectCategory CanBeThrownAway;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
+<a name='TinyLife_Objects_ObjectCategory_CanCoverWindow'></a>
+## ObjectCategory.CanCoverWindow Field
+An object category for things that can be attached to windows. If an object doesn't also have the [WallHanging](ObjectCategory#TinyLife_Objects_ObjectCategory_WallHanging 'TinyLife.Objects.ObjectCategory.WallHanging') category, this category has no effect.
+```csharp
+public static readonly ObjectCategory CanCoverWindow;
 ```
 #### Field Value
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
@@ -361,6 +388,15 @@ public static readonly ObjectCategory Toilet;
 #### Field Value
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
   
+<a name='TinyLife_Objects_ObjectCategory_TrashCan'></a>
+## ObjectCategory.TrashCan Field
+An object category for places where items with the [CanBeThrownAway](ObjectCategory#TinyLife_Objects_ObjectCategory_CanBeThrownAway 'TinyLife.Objects.ObjectCategory.CanBeThrownAway') category can be thrown away
+```csharp
+public static readonly ObjectCategory TrashCan;
+```
+#### Field Value
+[ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
+  
 <a name='TinyLife_Objects_ObjectCategory_Tree'></a>
 ## ObjectCategory.Tree Field
 An object category that represents trees
@@ -372,7 +408,7 @@ public static readonly ObjectCategory Tree;
   
 <a name='TinyLife_Objects_ObjectCategory_WallHanging'></a>
 ## ObjectCategory.WallHanging Field
-An object category that represents objects which need to be hung on [Wall](Wall 'TinyLife.World.Wall') objects
+An object category that represents objects which need to be hung on [Wall](Wall 'TinyLife.World.Wall') objects. If an object should be able to hang on a window, it should additionally have the [CanCoverWindow](ObjectCategory#TinyLife_Objects_ObjectCategory_CanCoverWindow 'TinyLife.Objects.ObjectCategory.CanCoverWindow') category.
 ```csharp
 public static readonly ObjectCategory WallHanging;
 ```
@@ -381,7 +417,7 @@ public static readonly ObjectCategory WallHanging;
   
 <a name='TinyLife_Objects_ObjectCategory_Walls'></a>
 ## ObjectCategory.Walls Field
-An object category that represents [Wall](Wall 'TinyLife.World.Wall') objects. If this category is used, [FindAllFreeWalls(Person, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool)](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool) 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;int&gt;, bool)') is used for AI-based invocation.
+An object category that represents [Wall](Wall 'TinyLife.World.Wall') objects. If this category is used, [FindAllFreeWalls(Person, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool)](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool) 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;float&gt;, bool)') is used for AI-based invocation.
 ```csharp
 public static readonly ObjectCategory Walls;
 ```

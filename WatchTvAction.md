@@ -69,7 +69,7 @@ The game's speed
 ## WatchTvAction.CanMultitask(Action) Method
 Return true on this method if this action can be multi-tasked along with the passed [Action](Action 'TinyLife.Actions.Action').  
 To actually check this property, [CanMultitask(Action, Action)](Action#TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action, TinyLife.Actions.Action)') should be used as it compares both objects.  
-A multi-tasking is an action that [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent') along with another action.  
+A multi-tasking is an action that is currently active along with another action.  
 By default, multi-tasking is disallowed for any action.  
 ```csharp
 public override bool CanMultitask(TinyLife.Actions.Action other);

@@ -41,12 +41,12 @@ The directions that this spot can be accessed from
 <a name='TinyLife_Objects_AbstractSpot_DrawLayer'></a>
 ## AbstractSpot.DrawLayer Field
 The layer that a person slotted into this action spot using [OccupyActionSpot(Furniture, ActionSpot, bool, Nullable&lt;Direction2&gt;)](Person#TinyLife_Objects_Person_OccupyActionSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot_bool_System_Nullable_MLEM_Misc_Direction2_) 'TinyLife.Objects.Person.OccupyActionSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot, bool, System.Nullable&lt;MLEM.Misc.Direction2&gt;)') is drawn on.  
-By default, this is set to 0, meaning it will be drawn on top of the first layer of this furniture.  
+By default, this is set to return 0, meaning it will be drawn on top of the first layer of this furniture.  
 ```csharp
-public int DrawLayer;
+public Func<Furniture,int> DrawLayer;
 ```
 #### Field Value
-[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+[System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[Furniture](Furniture 'TinyLife.Objects.Furniture')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')
   
 <a name='TinyLife_Objects_AbstractSpot_Group'></a>
 ## AbstractSpot.Group Field
@@ -73,6 +73,7 @@ protected internal Vector2 Offset;
 ## AbstractSpot.ValidDirections Field
 The [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2') values that this spot can be accessed from.  
 These directions are relative to the owning [Furniture](Furniture 'TinyLife.Objects.Furniture')'s [MLEM.Misc.Direction2.Up](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2.Up 'MLEM.Misc.Direction2.Up') direction.  
+Note that, for a lot of actions, including [Sit(Furniture, GameSpeed, ActionSpot)](Action#TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot) 'TinyLife.Actions.Action.Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed, TinyLife.Objects.ActionSpot)'), the first entry in this array will be chosen as the [Person](Person 'TinyLife.Objects.Person')'s rotation.  
 ```csharp
 protected readonly Direction2[] ValidDirections;
 ```

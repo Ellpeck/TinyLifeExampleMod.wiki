@@ -145,6 +145,16 @@ public EmotionType RequiredEmotion;
 #### Field Value
 [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
   
+<a name='TinyLife_Actions_TalkAction_TalkSettings_RequiredPersonality'></a>
+## TalkAction.TalkSettings.RequiredPersonality Field
+The [PersonalityType](PersonalityType 'TinyLife.PersonalityType') that is required for this action to be available.  
+Internally, this is passed into [RequiredPersonality](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredPersonality 'TinyLife.Actions.ActionType.TypeSettings.RequiredPersonality').  
+```csharp
+public PersonalityType RequiredPersonality;
+```
+#### Field Value
+[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
+  
 <a name='TinyLife_Actions_TalkAction_TalkSettings_RequiredSkill'></a>
 ## TalkAction.TalkSettings.RequiredSkill Field
 The [SkillType](SkillType 'TinyLife.Skills.SkillType') and level of the skill that is required for this action to become available.  

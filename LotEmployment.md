@@ -33,7 +33,8 @@ The actions that lot employees should execute
 ### Fields
 <a name='TinyLife_World_LotEmployment_Actions'></a>
 ## LotEmployment.Actions Field
-A set of [ActionType](ActionType 'TinyLife.Actions.ActionType') instances that a person working in this employment should execute  
+A set of [ActionType](ActionType 'TinyLife.Actions.ActionType') instances that a person working in this employment should execute.  
+Using actions with the [Nothing](ObjectCategory#TinyLife_Objects_ObjectCategory_Nothing 'TinyLife.Objects.ObjectCategory.Nothing') category will cause any instances of the action to act as if they had the [Self](ObjectCategory#TinyLife_Objects_ObjectCategory_Self 'TinyLife.Objects.ObjectCategory.Self') category instead.  
 ```csharp
 public readonly ActionType[] Actions;
 ```

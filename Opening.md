@@ -125,3 +125,13 @@ The object's price
 
 Implements [GetPrice()](IPricedObject#TinyLife_World_IPricedObject_GetPrice() 'TinyLife.World.IPricedObject.GetPrice()')  
   
+<a name='TinyLife_World_Opening_IsWindow()'></a>
+## Opening.IsWindow() Method
+Whether the opening is a window that objects with the [CanCoverWindow](ObjectCategory#TinyLife_Objects_ObjectCategory_CanCoverWindow 'TinyLife.Objects.ObjectCategory.CanCoverWindow') category can be attached to  
+```csharp
+public virtual bool IsWindow();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the opening is a window
+  

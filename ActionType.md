@@ -217,7 +217,7 @@ This action type's display name
   
 <a name='TinyLife_Actions_ActionType_GetIconName()'></a>
 ## ActionType.GetIconName() Method
-Returns the name of this action type's icon, which is either the manually assigned icon ([IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName')), or an automatically assigned icon based on this action type's requirements, including [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill') and [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
+Returns the name of this action type's icon, which is either the manually assigned icon ([IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName')), or an automatically assigned icon based on this action type's requirements, including [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill'), [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion') and [RequiredPersonality](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredPersonality 'TinyLife.Actions.ActionType.TypeSettings.RequiredPersonality').  
 The icon name can be used in a [MLEM.Ui.Elements.Paragraph](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Ui.Elements.Paragraph 'MLEM.Ui.Elements.Paragraph') as a [MLEM.Formatting.Codes.ImageCode](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Formatting.Codes.ImageCode 'MLEM.Formatting.Codes.ImageCode') as follows: `<c IconName>`
 ```csharp
 public string GetIconName();
@@ -361,8 +361,8 @@ Whether this action is automatic (unused)
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  
 [ObjectBroken](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_ObjectBroken 'TinyLife.Actions.ActionType.CanExecuteResult.ObjectBroken') if the object is broken, [UtilitiesDisabled](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_UtilitiesDisabled 'TinyLife.Actions.ActionType.CanExecuteResult.UtilitiesDisabled') if utilities are disabled, or otherwise [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid')
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)'></a>
-## ActionType.IsHoldingOrValidParent(ActionInfo, ObjectCategory, Predicate&lt;Furniture&gt;) Method
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture__bool)'></a>
+## ActionType.IsHoldingOrValidParent(ActionInfo, ObjectCategory, Predicate&lt;Furniture&gt;, bool) Method
 A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](ActionType_CanExecuteDelegate(ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecuteDelegate(TinyLife.Actions.ActionInfo, bool)') that returns [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid') in the following cases:  
 <list type="bullet">
   <item>The held object <paramref name="isAllowed" /> and the action object matches the <paramref name="goalParent" /> category</item>
@@ -370,20 +370,24 @@ A helper method intended to be used with [CanExecuteDelegate(ActionInfo, bool)](
 </list>  
 This helper method is useful in cases like [TinyLife.Actions.ActionType.Eat](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionType.Eat 'TinyLife.Actions.ActionType.Eat'), where the action should be allowed if the person is holding a food plate and clicking a chair, or if a person is clicking the food plate itself.  
 ```csharp
-public static TinyLife.Actions.ActionType.CanExecuteResult IsHoldingOrValidParent(TinyLife.Actions.ActionInfo info, TinyLife.Objects.ObjectCategory goalParent, System.Predicate<TinyLife.Objects.Furniture> isAllowed);
+public static TinyLife.Actions.ActionType.CanExecuteResult IsHoldingOrValidParent(TinyLife.Actions.ActionInfo info, TinyLife.Objects.ObjectCategory goalParent, System.Predicate<TinyLife.Objects.Furniture> isAllowed, bool parentHasToExist=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_info'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture__bool)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The action info
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_goalParent'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture__bool)_goalParent'></a>
 `goalParent` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The object that the required item should be a child of
   
-<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture_)_isAllowed'></a>
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture__bool)_isAllowed'></a>
 `isAllowed` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
 A predicate that checks if the given item is the one searched for
+  
+<a name='TinyLife_Actions_ActionType_IsHoldingOrValidParent(TinyLife_Actions_ActionInfo_TinyLife_Objects_ObjectCategory_System_Predicate_TinyLife_Objects_Furniture__bool)_parentHasToExist'></a>
+`parentHasToExist` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the parent furniture has to be visible somewhere, even if the action object is being held. This is checked using [FindFreeFurniture(Person, ObjectCategory, FurnitureType, Nullable&lt;Vector2&gt;, bool)](Action#TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool) 'TinyLife.Actions.Action.FindFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, bool)').
   
 #### Returns
 [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult')  

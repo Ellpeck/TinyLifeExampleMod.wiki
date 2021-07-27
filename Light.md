@@ -50,7 +50,7 @@ public static readonly TextureRegion CircleTexture;
 <a name='TinyLife_Objects_Light_Color'></a>
 ## Light.Color Field
 The color that this light renders with.  
-Note that, when drawing, this color is passed through [MLEM.Extensions.ColorHelper.Invert(Microsoft.Xna.Framework.Color)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Extensions.ColorHelper.Invert#MLEM_Extensions_ColorHelper_Invert_Microsoft_Xna_Framework_Color_ 'MLEM.Extensions.ColorHelper.Invert(Microsoft.Xna.Framework.Color)') due to the way the lightmap is drawn.  
+Note that, when drawing, this color is passed through [MLEM.Extensions.ColorExtensions.Invert(Microsoft.Xna.Framework.Color)](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Extensions.ColorExtensions.Invert#MLEM_Extensions_ColorExtensions_Invert_Microsoft_Xna_Framework_Color_ 'MLEM.Extensions.ColorExtensions.Invert(Microsoft.Xna.Framework.Color)') due to the way the lightmap is drawn.  
 ```csharp
 public Color Color;
 ```

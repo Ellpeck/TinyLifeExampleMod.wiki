@@ -81,6 +81,26 @@ public ObjectCategory CategoryRestriction;
 [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')
   
 ### Methods
+<a name='TinyLife_Objects_ActionSpot_AllSpots(Microsoft_Xna_Framework_Point_TinyLife_Objects_ObjectCategory)'></a>
+## ActionSpot.AllSpots(Point, ObjectCategory) Method
+Returns an array of action spots with four valid directions for each location within the given [size](ActionSpot#TinyLife_Objects_ActionSpot_AllSpots(Microsoft_Xna_Framework_Point_TinyLife_Objects_ObjectCategory)_size 'TinyLife.Objects.ActionSpot.AllSpots(Microsoft.Xna.Framework.Point, TinyLife.Objects.ObjectCategory).size').  
+This is the default behavior for furniture that doesn't have manually set action spots.  
+```csharp
+public static TinyLife.Objects.ActionSpot[] AllSpots(Microsoft.Xna.Framework.Point size, TinyLife.Objects.ObjectCategory categoryRestriction=null);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_AllSpots(Microsoft_Xna_Framework_Point_TinyLife_Objects_ObjectCategory)_size'></a>
+`size` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The size of the furniture
+  
+<a name='TinyLife_Objects_ActionSpot_AllSpots(Microsoft_Xna_Framework_Point_TinyLife_Objects_ObjectCategory)_categoryRestriction'></a>
+`categoryRestriction` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
+An optional [CategoryRestriction](ActionSpot#TinyLife_Objects_ActionSpot_CategoryRestriction 'TinyLife.Objects.ActionSpot.CategoryRestriction')
+  
+#### Returns
+[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+An array of all spots within the size
+  
 <a name='TinyLife_Objects_ActionSpot_BedSpots(bool)'></a>
 ## ActionSpot.BedSpots(bool) Method
 A helper method that returns an array of [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') instances at the locations that they have to be for a bed.  
@@ -149,4 +169,36 @@ Whether to include other action spots that have at least one of the same [Group]
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of people interacting with this action spot
+  
+<a name='TinyLife_Objects_ActionSpot_GetPicnicBenchDrawLayer(TinyLife_Objects_Furniture)'></a>
+## ActionSpot.GetPicnicBenchDrawLayer(Furniture) Method
+This is a helper method used by [PicnicTableSpots(Point)](ActionSpot#TinyLife_Objects_ActionSpot_PicnicTableSpots(Microsoft_Xna_Framework_Point) 'TinyLife.Objects.ActionSpot.PicnicTableSpots(Microsoft.Xna.Framework.Point)').  
+Since picnic tables have their benches attached, their [DrawLayer](AbstractSpot#TinyLife_Objects_AbstractSpot_DrawLayer 'TinyLife.Objects.AbstractSpot.DrawLayer') needs to be based on the [CameraRotation](Options#TinyLife_Options_CameraRotation 'TinyLife.Options.CameraRotation'), which is what this method calculates.  
+```csharp
+public static int GetPicnicBenchDrawLayer(TinyLife.Objects.Furniture furniture);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_GetPicnicBenchDrawLayer(TinyLife_Objects_Furniture)_furniture'></a>
+`furniture` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The object whose draw layer to get
+  
+#### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The draw layer as required by [DrawLayer](AbstractSpot#TinyLife_Objects_AbstractSpot_DrawLayer 'TinyLife.Objects.AbstractSpot.DrawLayer')
+  
+<a name='TinyLife_Objects_ActionSpot_PicnicTableSpots(Microsoft_Xna_Framework_Point)'></a>
+## ActionSpot.PicnicTableSpots(Point) Method
+A helper method that returns an array of [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') instances at locations relevant for picnic-style tables that have attached benches.  
+This is used by objects like [TinyLife.Objects.FurnitureType.SimplePicnicTable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.SimplePicnicTable 'TinyLife.Objects.FurnitureType.SimplePicnicTable').  
+```csharp
+public static TinyLife.Objects.ActionSpot[] PicnicTableSpots(Microsoft.Xna.Framework.Point size);
+```
+#### Parameters
+<a name='TinyLife_Objects_ActionSpot_PicnicTableSpots(Microsoft_Xna_Framework_Point)_size'></a>
+`size` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The size of the picnic table furniture
+  
+#### Returns
+[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+An array of action spots for picnic tables
   

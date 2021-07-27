@@ -100,7 +100,7 @@ Whether or not enqueueing a social action is possible
   
 <a name='TinyLife_Actions_OutOfTownAction_CausesExtremelyFastSpeed()'></a>
 ## OutOfTownAction.CausesExtremelyFastSpeed() Method
-Returns true if this action, while it [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent'), should cause the [ExtremelyFast](GameSpeed#TinyLife_GameSpeed_ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed to be available.  
+Returns true if this action, while it is currently active, should cause the [ExtremelyFast](GameSpeed#TinyLife_GameSpeed_ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed to be available.  
 By default, this method returns false.  
 ```csharp
 public override bool CausesExtremelyFastSpeed();

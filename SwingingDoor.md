@@ -97,3 +97,13 @@ The depth to use for drawing the opening
 A color that should be used instead of this opening's default color, or null to use the opening's default color
   
   
+<a name='TinyLife_World_SwingingDoor_IsWindow()'></a>
+## SwingingDoor.IsWindow() Method
+Whether the opening is a window that objects with the [CanCoverWindow](ObjectCategory#TinyLife_Objects_ObjectCategory_CanCoverWindow 'TinyLife.Objects.ObjectCategory.CanCoverWindow') category can be attached to  
+```csharp
+public override bool IsWindow();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the opening is a window
+  

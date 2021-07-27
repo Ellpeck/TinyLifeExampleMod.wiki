@@ -22,9 +22,11 @@ public readonly Vector2 ActionLocation;
 ### Properties
 <a name='TinyLife_Actions_ActionInfo_ActionSpot'></a>
 ## ActionInfo.ActionSpot Property
-The [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot') that this action is related to. Can be null, even if the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject') exists.  
+c  
+            The [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot') that this action is related to. Can be null, even if the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject') exists.  
+            
 ```csharp
-public TinyLife.Objects.ActionSpot ActionSpot { get; }
+public TinyLife.Objects.ActionSpot ActionSpot { get; set; }
 ```
 #### Property Value
 [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')
@@ -48,17 +50,21 @@ public TinyLife.Objects.Person Person { get; set; }
 [Person](Person 'TinyLife.Objects.Person')
   
 ### Methods
-<a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject)'></a>
-## ActionInfo.AddAuxiliaryObject(MapObject) Method
+<a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot)'></a>
+## ActionInfo.AddAuxiliaryObject(MapObject, ActionSpot) Method
 Adds an additional object that, along with the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), is involved in this action.  
-Adding an auxiliary object causes [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') to consider it, as well as [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)') to be called for it.  
+Adding an auxiliary object causes [GetInvolvedObjects&lt;T&gt;(ObjectCategory, bool)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool)') to consider it, as well as [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)') to be called for it.  
 ```csharp
-public void AddAuxiliaryObject(TinyLife.Objects.MapObject o);
+public void AddAuxiliaryObject(TinyLife.Objects.MapObject o, TinyLife.Objects.ActionSpot spot=null);
 ```
 #### Parameters
-<a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject)_o'></a>
+<a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot)_o'></a>
 `o` [MapObject](MapObject 'TinyLife.Objects.MapObject')  
 The object to add
+  
+<a name='TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot)_spot'></a>
+`spot` [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')  
+An optional action spot to store with the object which can be retrieved later using [GetInvolvedActionSpot(Furniture)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedActionSpot(TinyLife_Objects_Furniture) 'TinyLife.Actions.ActionInfo.GetInvolvedActionSpot(TinyLife.Objects.Furniture)')
   
   
 <a name='TinyLife_Actions_ActionInfo_FromLocation(TinyLife_Objects_Person_Microsoft_Xna_Framework_Vector2)'></a>
@@ -115,46 +121,71 @@ The type that the action object is expected to be of
 [T](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_()_T 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;().T')  
 The action object, or null if there is none or the type does not match
   
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory)'></a>
-## ActionInfo.GetInvolvedObject&lt;T&gt;(ObjectCategory) Method
-A helper method that returns the first available entry from [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)') or null if there is none  
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedActionSpot(TinyLife_Objects_Furniture)'></a>
+## ActionInfo.GetInvolvedActionSpot(Furniture) Method
+Returns the involved action spot for the given involved [Furniture](Furniture 'TinyLife.Objects.Furniture').  
+If the furniture passed is the [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()'), the [ActionSpot](ActionInfo#TinyLife_Actions_ActionInfo_ActionSpot 'TinyLife.Actions.ActionInfo.ActionSpot') will be returned.  
+Otherwise, the action spot of the involved furniture stored using [AddAuxiliaryObject(MapObject, ActionSpot)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject, TinyLife.Objects.ActionSpot)') is returned.  
 ```csharp
-public T GetInvolvedObject<T>(TinyLife.Objects.ObjectCategory category=null)
+public TinyLife.Objects.ActionSpot GetInvolvedActionSpot(TinyLife.Objects.Furniture involved);
+```
+#### Parameters
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedActionSpot(TinyLife_Objects_Furniture)_involved'></a>
+`involved` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The involved object whose action spot to return
+  
+#### Returns
+[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')  
+The involved action spot, or null if there is none
+  
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory_bool)'></a>
+## ActionInfo.GetInvolvedObject&lt;T&gt;(ObjectCategory, bool) Method
+A helper method that returns the first available entry from [GetInvolvedObjects&lt;T&gt;(ObjectCategory, bool)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool)') or null if there is none  
+```csharp
+public T GetInvolvedObject<T>(TinyLife.Objects.ObjectCategory category=null, bool includeIndirectly=true)
     where T : TinyLife.Objects.MapObject;
 ```
 #### Type parameters
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory)_T'></a>
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory_bool)_T'></a>
 `T`  
 The type that the objects returned should have
   
 #### Parameters
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory)_category'></a>
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory_bool)_category'></a>
 `category` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The category that the objects should have. Defaults to Nothing, meaning all categories are considered.
   
-#### Returns
-[T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObject&lt;T&gt;(TinyLife.Objects.ObjectCategory).T')  
-The first object that matches the criteria described in [GetInvolvedObjects&lt;T&gt;(ObjectCategory)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory)')
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory_bool)_includeIndirectly'></a>
+`includeIndirectly` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether indirectly involved objects, like the [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') and [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()') of furniture should be included
   
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)'></a>
-## ActionInfo.GetInvolvedObjects&lt;T&gt;(ObjectCategory) Method
-Returns a set of objects of the given type [T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).T') that match the given [category](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_category 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).category').  
-The objects considered are the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), its [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture'), its [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)').  
+#### Returns
+[T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObject_T_(TinyLife_Objects_ObjectCategory_bool)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObject&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool).T')  
+The first object that matches the criteria described in [GetInvolvedObjects&lt;T&gt;(ObjectCategory, bool)](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool) 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool)')
+  
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)'></a>
+## ActionInfo.GetInvolvedObjects&lt;T&gt;(ObjectCategory, bool) Method
+Returns a set of objects of the given type [T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool).T') that match the given [category](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_category 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool).category').  
+The objects considered are the [TinyLife.Actions.ActionInfo.actionObject](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Actions.ActionInfo.actionObject 'TinyLife.Actions.ActionInfo.actionObject'), its [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture'), its [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()'), the [Person](ActionInfo#TinyLife_Actions_ActionInfo_Person 'TinyLife.Actions.ActionInfo.Person')'s [GetHeldObject&lt;T&gt;()](Person#TinyLife_Objects_Person_GetHeldObject_T_() 'TinyLife.Objects.Person.GetHeldObject&lt;T&gt;()') and the auxiliary objects added using [AddAuxiliaryObject(MapObject, ActionSpot)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject, TinyLife.Objects.ActionSpot)').  
 ```csharp
-public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=null);
+public System.Collections.Generic.IEnumerable<T> GetInvolvedObjects<T>(TinyLife.Objects.ObjectCategory category=null, bool includeIndirectly=true);
 ```
 #### Type parameters
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T'></a>
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_T'></a>
 `T`  
 The type that the objects returned should have
   
 #### Parameters
-<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_category'></a>
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_category'></a>
 `category` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The category that the objects should have. Defaults to Nothing, meaning all categories are considered.
   
+<a name='TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_includeIndirectly'></a>
+`includeIndirectly` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether indirectly involved objects, like the [ParentFurniture](Furniture#TinyLife_Objects_Furniture_ParentFurniture 'TinyLife.Objects.Furniture.ParentFurniture') and [GetChildren&lt;T&gt;()](Furniture#TinyLife_Objects_Furniture_GetChildren_T_() 'TinyLife.Objects.Furniture.GetChildren&lt;T&gt;()') of furniture should be included
+  
 #### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](ActionInfo#TinyLife_Actions_ActionInfo_GetInvolvedObjects_T_(TinyLife_Objects_ObjectCategory_bool)_T 'TinyLife.Actions.ActionInfo.GetInvolvedObjects&lt;T&gt;(TinyLife.Objects.ObjectCategory, bool).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of objects that match the above criteria
   
 <a name='TinyLife_Actions_ActionInfo_OccupyFreeActionSpot(TinyLife_Objects_ObjectCategory_bool_System_Nullable_MLEM_Misc_Direction2_)'></a>

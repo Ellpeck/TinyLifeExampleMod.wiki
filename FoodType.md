@@ -10,28 +10,32 @@ public class FoodType
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; FoodType  
 ### Constructors
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)'></a>
-## FoodType.FoodType(string, int, int, int) Constructor
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)'></a>
+## FoodType.FoodType(string, int, int, int, IngredientSource) Constructor
 Creates a new food type with the given settings  
 ```csharp
-public FoodType(string name, int requiredCookingLevel, int price, int foodAmount);
+public FoodType(string name, int requiredCookingLevel, int price, int foodAmount, TinyLife.Skills.FoodType.IngredientSource source=TinyLife.Skills.FoodType.IngredientSource.Fridge);
 ```
 #### Parameters
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_name'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The food type's name
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_requiredCookingLevel'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)_requiredCookingLevel'></a>
 `requiredCookingLevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The required cooking skill level
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_price'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)_price'></a>
 `price` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The price to prepare this food type
   
-<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int)_foodAmount'></a>
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)_foodAmount'></a>
 `foodAmount` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The amount of food points that this food gives
+  
+<a name='TinyLife_Skills_FoodType_FoodType(string_int_int_int_TinyLife_Skills_FoodType_IngredientSource)_source'></a>
+`source` [IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource')  
+The [IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource') that this food type can be created in, defaults to [Fridge](FoodType_IngredientSource#TinyLife_Skills_FoodType_IngredientSource_Fridge 'TinyLife.Skills.FoodType.IngredientSource.Fridge')
   
   
 ### Fields
@@ -72,6 +76,15 @@ public readonly int RequiredCookingLevel;
 ```
 #### Field Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
+<a name='TinyLife_Skills_FoodType_Source'></a>
+## FoodType.Source Field
+The [IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource') that this food type can be created in  
+```csharp
+public readonly IngredientSource Source;
+```
+#### Field Value
+[IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource')
   
 <a name='TinyLife_Skills_FoodType_Texture'></a>
 ## FoodType.Texture Field
@@ -125,7 +138,7 @@ public bool IsInGlass { get; set; }
 <a name='TinyLife_Skills_FoodType_NeedsCooking'></a>
 ## FoodType.NeedsCooking Property
 Whether or not this food item needs to be cooked on a stove to be created.  
-If this value is false, the food will instantly go from being on a cutting board to being finished.  
+If this value is false, [GetActions(int, IngredientSource)](FoodType#TinyLife_Skills_FoodType_GetActions(int_TinyLife_Skills_FoodType_IngredientSource) 'TinyLife.Skills.FoodType.GetActions(int, TinyLife.Skills.FoodType.IngredientSource)') will not check if there is a [Stove](ObjectCategory#TinyLife_Objects_ObjectCategory_Stove 'TinyLife.Objects.ObjectCategory.Stove') nearby.  
 ```csharp
 public bool NeedsCooking { get; set; }
 ```
@@ -147,7 +160,7 @@ public System.Action<TinyLife.Actions.Action> OnEaten { get; set; }
 ## FoodType.Construct(Map, Quality, TimeSpan, int, Guid, Nullable&lt;Guid&gt;) Method
 Constructs a new [Food](Food 'TinyLife.Objects.Food') furniture instance based on this food type's [GetContainer(int)](FoodType#TinyLife_Skills_FoodType_GetContainer(int) 'TinyLife.Skills.FoodType.GetContainer(int)')
 ```csharp
-public TinyLife.Objects.Food Construct(TinyLife.World.Map map, TinyLife.Skills.Quality quality, System.TimeSpan timeToLive, int servingSize, System.Guid creator=default(System.Guid), System.Nullable<System.Guid> id=null);
+public TinyLife.Objects.Food Construct(TinyLife.World.Map map, TinyLife.Skills.Quality quality, System.TimeSpan expirationTime, int servingSize, System.Guid creator=default(System.Guid), System.Nullable<System.Guid> id=null);
 ```
 #### Parameters
 <a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_map'></a>
@@ -158,9 +171,9 @@ The map
 `quality` [Quality](Quality 'TinyLife.Skills.Quality')  
 The quality that the food should have, which also affects the [FoodLeft](Food#TinyLife_Objects_Food_FoodLeft 'TinyLife.Objects.Food.FoodLeft')
   
-<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_timeToLive'></a>
-`timeToLive` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
-The in-game amount of time that this food item should stay fresh for
+<a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_expirationTime'></a>
+`expirationTime` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The in-game time that the resulting food should expire at. This should be based on [CurrentTime](GameImpl#TinyLife_GameImpl_CurrentTime 'TinyLife.GameImpl.CurrentTime').
   
 <a name='TinyLife_Skills_FoodType_Construct(TinyLife_World_Map_TinyLife_Skills_Quality_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_servingSize'></a>
 `servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -178,20 +191,54 @@ An optional id to give to the [Food](Food 'TinyLife.Objects.Food') instance retu
 [Food](Food 'TinyLife.Objects.Food')  
 A new food instance with the given settings
   
-<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)'></a>
-## FoodType.GetActions(int, Func&lt;FoodType,bool&gt;) Method
-Returns a set of action varieties for all [FoodType](FoodType 'TinyLife.Skills.FoodType') objects that match the given predicate  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)'></a>
+## FoodType.ConstructUnfinished(FurnitureType, Map, TimeSpan, int, Guid, Nullable&lt;Guid&gt;) Method
+Constructs a new [FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem') furniture instance based on the passed [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')
 ```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionVariety> GetActions(int servingSize, System.Func<TinyLife.Skills.FoodType,bool> include);
+public TinyLife.Objects.FoodTypedItem ConstructUnfinished(TinyLife.Objects.FurnitureType container, TinyLife.World.Map map, System.TimeSpan expirationTime, int servingSize, System.Guid creator=default(System.Guid), System.Nullable<System.Guid> id=null);
 ```
 #### Parameters
-<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)_servingSize'></a>
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_container'></a>
+`container` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
+The [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType') that an instance of should be returned, has to construct a [FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')
+  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_map'></a>
+`map` [Map](Map 'TinyLife.World.Map')  
+The map
+  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_expirationTime'></a>
+`expirationTime` [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')  
+The in-game time that the resulting food should expire at. This should be based on [CurrentTime](GameImpl#TinyLife_GameImpl_CurrentTime 'TinyLife.GameImpl.CurrentTime').
+  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_servingSize'></a>
+`servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+The serving size
+  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_creator'></a>
+`creator` [System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')  
+An optional id of a [Person](Person 'TinyLife.Objects.Person') that created this food item
+  
+<a name='TinyLife_Skills_FoodType_ConstructUnfinished(TinyLife_Objects_FurnitureType_TinyLife_World_Map_System_TimeSpan_int_System_Guid_System_Nullable_System_Guid_)_id'></a>
+`id` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Guid](https://docs.microsoft.com/en-us/dotnet/api/System.Guid 'System.Guid')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+An optional id to give to the [Food](Food 'TinyLife.Objects.Food') instance returned
+  
+#### Returns
+[FoodTypedItem](FoodTypedItem 'TinyLife.Objects.FoodTypedItem')  
+  
+<a name='TinyLife_Skills_FoodType_GetActions(int_TinyLife_Skills_FoodType_IngredientSource)'></a>
+## FoodType.GetActions(int, IngredientSource) Method
+Returns a set of action varieties for all [FoodType](FoodType 'TinyLife.Skills.FoodType') objects that match the given predicate  
+```csharp
+public static System.Collections.Generic.IEnumerable<TinyLife.Actions.ActionVariety> GetActions(int servingSize, TinyLife.Skills.FoodType.IngredientSource source);
+```
+#### Parameters
+<a name='TinyLife_Skills_FoodType_GetActions(int_TinyLife_Skills_FoodType_IngredientSource)_servingSize'></a>
 `servingSize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 The serving size that should be served when using the variety
   
-<a name='TinyLife_Skills_FoodType_GetActions(int_System_Func_TinyLife_Skills_FoodType_bool_)_include'></a>
-`include` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[FoodType](FoodType 'TinyLife.Skills.FoodType')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
-Whether the given food type should be included in the list of varieties
+<a name='TinyLife_Skills_FoodType_GetActions(int_TinyLife_Skills_FoodType_IngredientSource)_source'></a>
+`source` [IngredientSource](FoodType_IngredientSource 'TinyLife.Skills.FoodType.IngredientSource')  
+The ingredient source to return actions for
   
 #### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[ActionVariety](ActionVariety 'TinyLife.Actions.ActionVariety')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  

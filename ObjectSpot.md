@@ -156,6 +156,22 @@ Whether to include other object spots that have at least one of the same [Group]
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](ObjectSpot#TinyLife_Objects_ObjectSpot_GetContents_T_(TinyLife_Objects_Furniture_bool)_T 'TinyLife.Objects.ObjectSpot.GetContents&lt;T&gt;(TinyLife.Objects.Furniture, bool).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of children of this spot, or an empty set if there are none
   
+<a name='TinyLife_Objects_ObjectSpot_PicnicTableSpots(Microsoft_Xna_Framework_Point)'></a>
+## ObjectSpot.PicnicTableSpots(Point) Method
+A helper method that returns an array of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances at locations relevant for picnic-style tables that have attached benches.  
+This is used by objects like [TinyLife.Objects.FurnitureType.SimplePicnicTable](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.Objects.FurnitureType.SimplePicnicTable 'TinyLife.Objects.FurnitureType.SimplePicnicTable').  
+```csharp
+public static TinyLife.Objects.ObjectSpot[] PicnicTableSpots(Microsoft.Xna.Framework.Point size);
+```
+#### Parameters
+<a name='TinyLife_Objects_ObjectSpot_PicnicTableSpots(Microsoft_Xna_Framework_Point)_size'></a>
+`size` [Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')  
+The size of the picnic table furniture
+  
+#### Returns
+[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+An array of object spots for picnic tables
+  
 <a name='TinyLife_Objects_ObjectSpot_TableSpots(Microsoft_Xna_Framework_Point)'></a>
 ## ObjectSpot.TableSpots(Point) Method
 A helper method to create a set of [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') instances for a table of the given size.  

@@ -46,3 +46,13 @@ public override bool CanWalkThrough(TinyLife.World.Wall wall, TinyLife.Objects.P
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
+<a name='TinyLife_World_Door_IsWindow()'></a>
+## Door.IsWindow() Method
+Whether the opening is a window that objects with the [CanCoverWindow](ObjectCategory#TinyLife_Objects_ObjectCategory_CanCoverWindow 'TinyLife.Objects.ObjectCategory.CanCoverWindow') category can be attached to  
+```csharp
+public override bool IsWindow();
+```
+#### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the opening is a window
+  

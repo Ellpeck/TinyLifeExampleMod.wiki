@@ -22,7 +22,7 @@ The name of this action type
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)_context'></a>
 `context` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
-A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on
+A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on. Setting the context to [Nothing](ObjectCategory#TinyLife_Objects_ObjectCategory_Nothing 'TinyLife.Objects.ObjectCategory.Nothing') and giving the action [AiSettings](ActionType_AiSettings 'TinyLife.Actions.ActionType.AiSettings') causes it to be invoked from the AI as if it had the [Self](ObjectCategory#TinyLife_Objects_ObjectCategory_Self 'TinyLife.Objects.ObjectCategory.Self') category instead.
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_TypeSettings(string_TinyLife_Objects_ObjectCategory_System_Type)_constructedType'></a>
 `constructedType` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
@@ -44,7 +44,7 @@ public AiSettings Ai;
 ## ActionType.TypeSettings.CanExecute Field
 A delegate that returns a [CanExecuteResult](ActionType_CanExecuteResult 'TinyLife.Actions.ActionType.CanExecuteResult') based on whether the given situation allows this action to be executed.  
 This value is initialized always return [Valid](ActionType_CanExecuteResult#TinyLife_Actions_ActionType_CanExecuteResult_Valid 'TinyLife.Actions.ActionType.CanExecuteResult.Valid').  
-To query this delegate effectively, use [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)'), which also validates the [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill') and the [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
+To query this delegate effectively, use [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)'), which also validates the [RequiredSkill](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredSkill 'TinyLife.Actions.ActionType.TypeSettings.RequiredSkill'), the [RequiredPersonality](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredPersonality 'TinyLife.Actions.ActionType.TypeSettings.RequiredPersonality') and the [RequiredEmotion](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_RequiredEmotion 'TinyLife.Actions.ActionType.TypeSettings.RequiredEmotion').  
 ```csharp
 public CanExecuteDelegate CanExecute;
 ```
@@ -73,7 +73,8 @@ public Func<ActionType,ActionInfo,IEnumerable<object>> ConstructorArguments;
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_Context'></a>
 ## ActionType.TypeSettings.Context Field
-A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on  
+A combined [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory') flag that represents all of the objects that this action can be executed on.  
+Setting the context to [Nothing](ObjectCategory#TinyLife_Objects_ObjectCategory_Nothing 'TinyLife.Objects.ObjectCategory.Nothing') and giving the action [AiSettings](ActionType_AiSettings 'TinyLife.Actions.ActionType.AiSettings') causes it to be invoked from the AI as if it had the [Self](ObjectCategory#TinyLife_Objects_ObjectCategory_Self 'TinyLife.Objects.ObjectCategory.Self') category instead.  
 ```csharp
 public ObjectCategory Context;
 ```
@@ -130,6 +131,16 @@ public EmotionType RequiredEmotion;
 ```
 #### Field Value
 [EmotionType](EmotionType 'TinyLife.Emotions.EmotionType')
+  
+<a name='TinyLife_Actions_ActionType_TypeSettings_RequiredPersonality'></a>
+## ActionType.TypeSettings.RequiredPersonality Field
+The [PersonalityType](PersonalityType 'TinyLife.PersonalityType') that is required for this action to be available.  
+If the [IconName](ActionType_TypeSettings#TinyLife_Actions_ActionType_TypeSettings_IconName 'TinyLife.Actions.ActionType.TypeSettings.IconName') is not set, the required personality type's icon will automatically be used.  
+```csharp
+public PersonalityType RequiredPersonality;
+```
+#### Field Value
+[PersonalityType](PersonalityType 'TinyLife.PersonalityType')
   
 <a name='TinyLife_Actions_ActionType_TypeSettings_RequiredSkill'></a>
 ## ActionType.TypeSettings.RequiredSkill Field

@@ -202,21 +202,25 @@ public float GetWeeklyBills();
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 The amount of weekly bills, in tiny bucks
   
-<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool)'></a>
-## Lot.Import(ExportedLot, bool) Method
+<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool_bool)'></a>
+## Lot.Import(ExportedLot, bool, bool) Method
 Imports the given [ExportedLot](ExportedLot 'TinyLife.World.ExportedLot') onto this lot.  
 Note that everything that was previously on this lot will be removed (and the money will be returned to this lot's [Household](Lot#TinyLife_World_Lot_Household 'TinyLife.World.Lot.Household')).  
 Also note that the [Household](Lot#TinyLife_World_Lot_Household 'TinyLife.World.Lot.Household') stays the same, and all tiles outside of the exported lot's area (if it is smaller) are replaced with Grass.  
 ```csharp
-public void Import(TinyLife.World.ExportedLot lot, bool exact=false);
+public void Import(TinyLife.World.ExportedLot lot, bool exact=false, bool forceClear=false);
 ```
 #### Parameters
-<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool)_lot'></a>
+<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool_bool)_lot'></a>
 `lot` [ExportedLot](ExportedLot 'TinyLife.World.ExportedLot')  
   
-<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool)_exact'></a>
+<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool_bool)_exact'></a>
 `exact` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether an exact copy of the lot should be imported. If this is false, the imported lot is moved to best fit the lot's dimensions
+  
+<a name='TinyLife_World_Lot_Import(TinyLife_World_ExportedLot_bool_bool)_forceClear'></a>
+`forceClear` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the lot should be force-cleared before importing, meaning even [NonSellable](ObjectCategory#TinyLife_Objects_ObjectCategory_NonSellable 'TinyLife.Objects.ObjectCategory.NonSellable') objects will be removed
   
   
 <a name='TinyLife_World_Lot_Validate(TinyLife_World_Map)'></a>

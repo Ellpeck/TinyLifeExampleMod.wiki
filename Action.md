@@ -83,16 +83,6 @@ public System.TimeSpan ElapsedTime { get; set; }
 #### Property Value
 [System.TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/System.TimeSpan 'System.TimeSpan')
   
-<a name='TinyLife_Actions_Action_IsCurrent'></a>
-## Action.IsCurrent Property
-Returns true if this action instance is currently active.  
-This is a shorthand for a [CurrentActions](Person#TinyLife_Objects_Person_CurrentActions 'TinyLife.Objects.Person.CurrentActions') containment check.  
-```csharp
-public bool IsCurrent { get; }
-```
-#### Property Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-  
 <a name='TinyLife_Actions_Action_IsUnderlying'></a>
 ## Action.IsUnderlying Property
 Stores whether this action is an underlying action of either a [MultiAction](MultiAction 'TinyLife.Actions.MultiAction') or a [UnderlyingAction](UnderlyingAction 'TinyLife.Actions.UnderlyingAction')
@@ -206,7 +196,7 @@ Whether the two actions can be multi-tasked
 ## Action.CanMultitask(Action) Method
 Return true on this method if this action can be multi-tasked along with the passed [Action](Action 'TinyLife.Actions.Action').  
 To actually check this property, [CanMultitask(Action, Action)](Action#TinyLife_Actions_Action_CanMultitask(TinyLife_Actions_Action_TinyLife_Actions_Action) 'TinyLife.Actions.Action.CanMultitask(TinyLife.Actions.Action, TinyLife.Actions.Action)') should be used as it compares both objects.  
-A multi-tasking is an action that [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent') along with another action.  
+A multi-tasking is an action that is currently active along with another action.  
 By default, multi-tasking is disallowed for any action.  
 ```csharp
 public virtual bool CanMultitask(TinyLife.Actions.Action other);
@@ -222,7 +212,7 @@ Whether this action can be multi-tasked
   
 <a name='TinyLife_Actions_Action_CausesExtremelyFastSpeed()'></a>
 ## Action.CausesExtremelyFastSpeed() Method
-Returns true if this action, while it [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent'), should cause the [ExtremelyFast](GameSpeed#TinyLife_GameSpeed_ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed to be available.  
+Returns true if this action, while it is currently active, should cause the [ExtremelyFast](GameSpeed#TinyLife_GameSpeed_ExtremelyFast 'TinyLife.GameSpeed.ExtremelyFast') speed to be available.  
 By default, this method returns false.  
 ```csharp
 public virtual bool CausesExtremelyFastSpeed();
@@ -282,42 +272,42 @@ Whether the action should only be completed in the given amount of time if it ha
 [CompletionType](Action_CompletionType 'TinyLife.Actions.Action.CompletionType')  
 [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed') if the time has passed, [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') otherwise
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)'></a>
-## Action.FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool, bool) Method
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)'></a>
+## Action.FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool, bool) Method
 A helper method to find a set of all [Furniture](Furniture 'TinyLife.Objects.Furniture') instances that are currently valid for interaction with the passed [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')
 ```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Furniture> FindAllFreeFurniture(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory categories, TinyLife.Objects.FurnitureType objectSpotType=null, bool needsFreeActionSpot=true, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<int> radius=null, bool allowBroken=false, bool ignoreVisibility=false);
+public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Furniture> FindAllFreeFurniture(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory categories, TinyLife.Objects.FurnitureType objectSpotType=null, bool needsFreeActionSpot=true, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<float> radius=null, bool allowBroken=false, bool ignoreVisibility=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_person'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_person'></a>
 `person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to start the aciton
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_categories'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_categories'></a>
 `categories` [ObjectCategory](ObjectCategory 'TinyLife.Objects.ObjectCategory')  
 The categories that the furniture should have
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_objectSpotType'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_objectSpotType'></a>
 `objectSpotType` [FurnitureType](FurnitureType 'TinyLife.Objects.FurnitureType')  
 The type of item that an object spot should be available for, or null if this is not required
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_needsFreeActionSpot'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_needsFreeActionSpot'></a>
 `needsFreeActionSpot` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether or not the furniture returned needs a non-occupied [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_position'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_position'></a>
 `position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The position that we should find people around, or null to use the passed person's position
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_radius'></a>
-`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_radius'></a>
+`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The radius that should be searched for people in, or 32 by default
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_allowBroken'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_allowBroken'></a>
 `allowBroken` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether furniture that is [Broken](BreakableFurniture#TinyLife_Objects_BreakableFurniture_Broken 'TinyLife.Objects.BreakableFurniture.Broken') can be returned
   
-<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool)_ignoreVisibility'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool)_ignoreVisibility'></a>
 `ignoreVisibility` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_IsLotVisible(TinyLife_World_Lot) 'TinyLife.World.Household.IsLotVisible(TinyLife.World.Lot)')) of the object's lot should be ignored, or false by default
   
@@ -325,26 +315,26 @@ Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_I
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Furniture](Furniture 'TinyLife.Objects.Furniture')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of valid furniture
   
-<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)'></a>
-## Action.FindAllFreeGround(Person, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool) Method
+<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)'></a>
+## Action.FindAllFreeGround(Person, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool) Method
 A helper method to find a set of all positions on the ground that are currently valid for interaction  
 ```csharp
-public static System.Collections.Generic.IEnumerable<Microsoft.Xna.Framework.Point> FindAllFreeGround(TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<int> radius=null, bool ignoreVisibility=false);
+public static System.Collections.Generic.IEnumerable<Microsoft.Xna.Framework.Point> FindAllFreeGround(TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<float> radius=null, bool ignoreVisibility=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_person'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_person'></a>
 `person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to start the aciton
   
-<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_position'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_position'></a>
 `position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
-The position that the ground should be around, or null to use the [person](Action#TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_person 'TinyLife.Actions.Action.FindAllFreeGround(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;int&gt;, bool).person')'s position
+The position that the ground should be around, or null to use the [person](Action#TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_person 'TinyLife.Actions.Action.FindAllFreeGround(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;float&gt;, bool).person')'s position
   
-<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_radius'></a>
-`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_radius'></a>
+`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The radius that should be searched for ground positions in, or 32 by default
   
-<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_ignoreVisibility'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeGround(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_ignoreVisibility'></a>
 `ignoreVisibility` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_IsLotVisible(TinyLife_World_Lot) 'TinyLife.World.Household.IsLotVisible(TinyLife.World.Lot)')) of the object's lot should be ignored, or false by default
   
@@ -352,30 +342,30 @@ Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_I
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Microsoft.Xna.Framework.Point](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Point 'Microsoft.Xna.Framework.Point')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of valid locations
   
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)'></a>
-## Action.FindAllFreePeople(ActionType, Person, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool) Method
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)'></a>
+## Action.FindAllFreePeople(ActionType, Person, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool) Method
 A helper method to find a set of all [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') instances that are currently valid for interaction with the passed [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')
 ```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> FindAllFreePeople(TinyLife.Actions.ActionType type, TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<int> radius=null, bool ignoreVisibility=false);
+public static System.Collections.Generic.IEnumerable<TinyLife.Objects.Person> FindAllFreePeople(TinyLife.Actions.ActionType type, TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<float> radius=null, bool ignoreVisibility=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_type'></a>
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_type'></a>
 `type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 The type of action we want to start
   
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_person'></a>
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_person'></a>
 `person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to start the aciton
   
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_position'></a>
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_position'></a>
 `position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The position that we should find people around, or null to use the passed person's position
   
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_radius'></a>
-`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_radius'></a>
+`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The radius that should be searched for people in, or 32 by default
   
-<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_ignoreVisibility'></a>
+<a name='TinyLife_Actions_Action_FindAllFreePeople(TinyLife_Actions_ActionType_TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_ignoreVisibility'></a>
 `ignoreVisibility` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_IsLotVisible(TinyLife_World_Lot) 'TinyLife.World.Household.IsLotVisible(TinyLife.World.Lot)')) of the object's lot should be ignored, or false by default
   
@@ -383,26 +373,26 @@ Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_I
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Person](Person 'TinyLife.Objects.Person')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of valid interaction partners
   
-<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)'></a>
-## Action.FindAllFreeWalls(Person, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool) Method
+<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)'></a>
+## Action.FindAllFreeWalls(Person, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool) Method
 A helper method to find a set of all [Wall](Wall 'TinyLife.World.Wall') instances that are currently valid for interaction with the passed [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person')
 ```csharp
-public static System.Collections.Generic.IEnumerable<TinyLife.World.Wall> FindAllFreeWalls(TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<int> radius=null, bool ignoreVisibility=false);
+public static System.Collections.Generic.IEnumerable<TinyLife.World.Wall> FindAllFreeWalls(TinyLife.Objects.Person person, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, System.Nullable<float> radius=null, bool ignoreVisibility=false);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_person'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_person'></a>
 `person` [Person](Person 'TinyLife.Objects.Person')  
 The person that wants to start the aciton
   
-<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_position'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_position'></a>
 `position` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
-The position that the walls should be around, or null to use the [person](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_person 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;int&gt;, bool).person')'s position
+The position that the walls should be around, or null to use the [person](Action#TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_person 'TinyLife.Actions.Action.FindAllFreeWalls(TinyLife.Objects.Person, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;float&gt;, bool).person')'s position
   
-<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_radius'></a>
-`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_radius'></a>
+`radius` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 The radius that should be searched for walls in, or 32 by default
   
-<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool)_ignoreVisibility'></a>
+<a name='TinyLife_Actions_Action_FindAllFreeWalls(TinyLife_Objects_Person_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool)_ignoreVisibility'></a>
 `ignoreVisibility` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Whether the visibility ([IsLotVisible(Lot)](Household#TinyLife_World_Household_IsLotVisible(TinyLife_World_Lot) 'TinyLife.World.Household.IsLotVisible(TinyLife.World.Lot)')) of the object's lot should be ignored, or false by default
   
@@ -413,7 +403,7 @@ A set of valid walls
 <a name='TinyLife_Actions_Action_FindFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_System_Nullable_Microsoft_Xna_Framework_Vector2__bool)'></a>
 ## Action.FindFreeFurniture(Person, ObjectCategory, FurnitureType, Nullable&lt;Vector2&gt;, bool) Method
 A helper method to find the best [Furniture](Furniture 'TinyLife.Objects.Furniture') instance to interact with based on the given data.  
-Note that this method always returns a [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') related to the first result from [FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, Nullable&lt;int&gt;, bool, bool)](Action#TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_int__bool_bool) 'TinyLife.Actions.Action.FindAllFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, bool, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;int&gt;, bool, bool)').  
+Note that this method always returns a [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') related to the first result from [FindAllFreeFurniture(Person, ObjectCategory, FurnitureType, bool, Nullable&lt;Vector2&gt;, Nullable&lt;float&gt;, bool, bool)](Action#TinyLife_Actions_Action_FindAllFreeFurniture(TinyLife_Objects_Person_TinyLife_Objects_ObjectCategory_TinyLife_Objects_FurnitureType_bool_System_Nullable_Microsoft_Xna_Framework_Vector2__System_Nullable_float__bool_bool) 'TinyLife.Actions.Action.FindAllFreeFurniture(TinyLife.Objects.Person, TinyLife.Objects.ObjectCategory, TinyLife.Objects.FurnitureType, bool, System.Nullable&lt;Microsoft.Xna.Framework.Vector2&gt;, System.Nullable&lt;float&gt;, bool, bool)').  
 ```csharp
 public static TinyLife.Actions.ActionInfo FindFreeFurniture(TinyLife.Objects.Person person, TinyLife.Objects.ObjectCategory categories, TinyLife.Objects.FurnitureType objectSpotType=null, System.Nullable<Microsoft.Xna.Framework.Vector2> position=null, bool allowBroken=false);
 ```
@@ -442,22 +432,6 @@ Whether furniture that is [Broken](BreakableFurniture#TinyLife_Objects_Breakable
 [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 An action info for the best furniture, or null if there is none
   
-<a name='TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)'></a>
-## Action.GetChair(Furniture) Method
-A helper method that returns a [Furniture](Furniture 'TinyLife.Objects.Furniture') with the [Chair](ObjectCategory#TinyLife_Objects_ObjectCategory_Chair 'TinyLife.Objects.ObjectCategory.Chair') category that is closest to the given object which is on a desk or table.  
-The furniture returned is the one that the person should [Sit(Furniture, GameSpeed)](Action#TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed)') on when interacting with the passed [deskObject](Action#TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)_deskObject 'TinyLife.Actions.Action.GetChair(TinyLife.Objects.Furniture).deskObject').  
-```csharp
-public static TinyLife.Objects.Furniture GetChair(TinyLife.Objects.Furniture deskObject);
-```
-#### Parameters
-<a name='TinyLife_Actions_Action_GetChair(TinyLife_Objects_Furniture)_deskObject'></a>
-`deskObject` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
-The object that is sat on a desk
-  
-#### Returns
-[Furniture](Furniture 'TinyLife.Objects.Furniture')  
-The corresponding chair, or null if there is none
-  
 <a name='TinyLife_Actions_Action_GetDisplayName()'></a>
 ## Action.GetDisplayName() Method
 Returns a localized string that explains this action in short.  
@@ -468,6 +442,27 @@ public virtual string GetDisplayName();
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 This action's display name
+  
+<a name='TinyLife_Actions_Action_GetFreeChair(TinyLife_Objects_Person_TinyLife_Objects_Furniture)'></a>
+## Action.GetFreeChair(Person, Furniture) Method
+A helper method that returns an [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo') for a [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') on a [Furniture](Furniture 'TinyLife.Objects.Furniture') with the [Chair](ObjectCategory#TinyLife_Objects_ObjectCategory_Chair 'TinyLife.Objects.ObjectCategory.Chair') category that is closest to the given object which is on a desk or table.  
+The furniture returned is the one that the person should [Sit(Furniture, GameSpeed, ActionSpot)](Action#TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot) 'TinyLife.Actions.Action.Sit(TinyLife.Objects.Furniture, TinyLife.GameSpeed, TinyLife.Objects.ActionSpot)') on when interacting with the passed [deskObject](Action#TinyLife_Actions_Action_GetFreeChair(TinyLife_Objects_Person_TinyLife_Objects_Furniture)_deskObject 'TinyLife.Actions.Action.GetFreeChair(TinyLife.Objects.Person, TinyLife.Objects.Furniture).deskObject').  
+This method will return the [deskObject](Action#TinyLife_Actions_Action_GetFreeChair(TinyLife_Objects_Person_TinyLife_Objects_Furniture)_deskObject 'TinyLife.Actions.Action.GetFreeChair(TinyLife.Objects.Person, TinyLife.Objects.Furniture).deskObject')'s parent itself if it is a picnic-style table that has benches directly attached to it.  
+```csharp
+public static (TinyLife.Objects.Furniture Chair,TinyLife.Objects.ActionSpot Spot,MLEM.Misc.Direction2 Direction) GetFreeChair(TinyLife.Objects.Person person, TinyLife.Objects.Furniture deskObject);
+```
+#### Parameters
+<a name='TinyLife_Actions_Action_GetFreeChair(TinyLife_Objects_Person_TinyLife_Objects_Furniture)_person'></a>
+`person` [Person](Person 'TinyLife.Objects.Person')  
+The person to get the free chair for
+  
+<a name='TinyLife_Actions_Action_GetFreeChair(TinyLife_Objects_Person_TinyLife_Objects_Furniture)_deskObject'></a>
+`deskObject` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
+The object that is sat on a desk
+  
+#### Returns
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[Furniture](Furniture 'TinyLife.Objects.Furniture')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')  
+The corresponding chair, [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot') and the action spot's rotation, or default if there is none
   
 <a name='TinyLife_Actions_Action_GetIconObject()'></a>
 ## Action.GetIconObject() Method
@@ -526,20 +521,24 @@ The item to place
 [MLEM.Misc.Direction2](https://docs.microsoft.com/en-us/dotnet/api/MLEM.Misc.Direction2 'MLEM.Misc.Direction2')  
 The facing the item should be placed with
   
-<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture)'></a>
-## Action.GetTableSpot(Furniture) Method
+<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot)'></a>
+## Action.GetTableSpot(Furniture, ActionSpot) Method
 A helper method that returns the [ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot') on the table or desk that the given chair is connected to.  
 This is the object spot that should be used for interaction if a person sits on the given chair.  
 ```csharp
-protected static TinyLife.Objects.ObjectSpot GetTableSpot(TinyLife.Objects.Furniture chair);
+public static (TinyLife.Objects.Furniture Table,TinyLife.Objects.ObjectSpot Spot) GetTableSpot(TinyLife.Objects.Furniture chair, TinyLife.Objects.ActionSpot actionSpot=null);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture)_chair'></a>
+<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot)_chair'></a>
 `chair` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The chair to get the table spot for
   
+<a name='TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot)_actionSpot'></a>
+`actionSpot` [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')  
+The action spot on the [chair](Action#TinyLife_Actions_Action_GetTableSpot(TinyLife_Objects_Furniture_TinyLife_Objects_ActionSpot)_chair 'TinyLife.Actions.Action.GetTableSpot(TinyLife.Objects.Furniture, TinyLife.Objects.ActionSpot).chair') to get the table spot for
+  
 #### Returns
-[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')  
+[&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[Furniture](Furniture 'TinyLife.Objects.Furniture')[,](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')[ObjectSpot](ObjectSpot 'TinyLife.Objects.ObjectSpot')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.ValueTuple 'System.ValueTuple')  
 The table spot, or null if there is none
   
 <a name='TinyLife_Actions_Action_Initialize()'></a>
@@ -552,7 +551,7 @@ public abstract void Initialize();
   
 <a name='TinyLife_Actions_Action_IsCompleted()'></a>
 ## Action.IsCompleted() Method
-This method is called every update frame by a [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') if this action [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent') to check if it should be stopped.  
+This method is called every update frame by a [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') if this action is currently active to check if it should be stopped.  
 If this returns a result other than [Completed](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Completed 'TinyLife.Actions.Action.CompletionType.Completed'), [OnCompleted(CompletionType)](Action#TinyLife_Actions_Action_OnCompleted(TinyLife_Actions_Action_CompletionType) 'TinyLife.Actions.Action.OnCompleted(TinyLife.Actions.Action.CompletionType)') will be called and the action is stopped.  
 By default, only [ForceFail](Action#TinyLife_Actions_Action_ForceFail 'TinyLife.Actions.Action.ForceFail') modifies the completion type, otherwise [Active](Action_CompletionType#TinyLife_Actions_Action_CompletionType_Active 'TinyLife.Actions.Action.CompletionType.Active') is returned.  
 ```csharp
@@ -688,23 +687,27 @@ The items that should be found on the surface
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Action](Action 'TinyLife.Actions.Action')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of actions that cause the person to set the action object up correctly
   
-<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)'></a>
-## Action.Sit(Furniture, GameSpeed) Method
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot)'></a>
+## Action.Sit(Furniture, GameSpeed, ActionSpot) Method
 A helper method that causes the [Person](Action#TinyLife_Actions_Action_Person 'TinyLife.Actions.Action.Person') to sit on the given object.  
 This method causes the action spot to be occupied and the person's [CurrentPose](Person#TinyLife_Objects_Person_CurrentPose 'TinyLife.Objects.Person.CurrentPose') to be changed to [Sitting](Person_Pose#TinyLife_Objects_Person_Pose_Sitting 'TinyLife.Objects.Person.Pose.Sitting').  
 Additionally, the [TinyLife.NeedType.Energy](https://docs.microsoft.com/en-us/dotnet/api/TinyLife.NeedType.Energy 'TinyLife.NeedType.Energy') need is restored a little bit.  
 Note that this method has to be called every [Update(GameTime, TimeSpan, GameSpeed)](Action#TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed) 'TinyLife.Actions.Action.Update(Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed)') frame for the person to stay sat down.  
 ```csharp
-protected bool Sit(TinyLife.Objects.Furniture chair, TinyLife.GameSpeed speed);
+protected bool Sit(TinyLife.Objects.Furniture chair, TinyLife.GameSpeed speed, TinyLife.Objects.ActionSpot spot=null);
 ```
 #### Parameters
-<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)_chair'></a>
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot)_chair'></a>
 `chair` [Furniture](Furniture 'TinyLife.Objects.Furniture')  
 The chair to sit on
   
-<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed)_speed'></a>
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot)_speed'></a>
 `speed` [GameSpeed](GameSpeed 'TinyLife.GameSpeed')  
 The current game speed
+  
+<a name='TinyLife_Actions_Action_Sit(TinyLife_Objects_Furniture_TinyLife_GameSpeed_TinyLife_Objects_ActionSpot)_spot'></a>
+`spot` [ActionSpot](ActionSpot 'TinyLife.Objects.ActionSpot')  
+The action spot to sit on, or null to select one automatically
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -761,7 +764,7 @@ Whether this action was successfully forced to fail (if returning true, [ForceFa
   
 <a name='TinyLife_Actions_Action_Update(Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed)'></a>
 ## Action.Update(GameTime, TimeSpan, GameSpeed) Method
-This method is called every update frame if this action [IsCurrent](Action#TinyLife_Actions_Action_IsCurrent 'TinyLife.Actions.Action.IsCurrent').  
+This method is called every update frame if this action is currently active.  
 By default, only the [ElapsedTime](Action#TinyLife_Actions_Action_ElapsedTime 'TinyLife.Actions.Action.ElapsedTime') is modified in this method and [ActionUpdate(Action, GameTime, TimeSpan, GameSpeed, bool)](MapObject#TinyLife_Objects_MapObject_ActionUpdate(TinyLife_Actions_Action_Microsoft_Xna_Framework_GameTime_System_TimeSpan_TinyLife_GameSpeed_bool) 'TinyLife.Objects.MapObject.ActionUpdate(TinyLife.Actions.Action, Microsoft.Xna.Framework.GameTime, System.TimeSpan, TinyLife.GameSpeed, bool)') is called.  
 ```csharp
 public virtual void Update(Microsoft.Xna.Framework.GameTime time, System.TimeSpan passedInGame, TinyLife.GameSpeed speed);

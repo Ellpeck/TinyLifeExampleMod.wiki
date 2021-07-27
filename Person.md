@@ -1413,7 +1413,7 @@ Whether or not relationships should be reset or not
 ## Person.RestoreNeed(NeedType, float, GameSpeed) Method
 Restores this person's [Need](Need 'TinyLife.Need') of the given type by the given amount  
 ```csharp
-public void RestoreNeed(TinyLife.NeedType type, float amount, TinyLife.GameSpeed speed);
+public void RestoreNeed(TinyLife.NeedType type, float amount, TinyLife.GameSpeed speed=TinyLife.GameSpeed.Regular);
 ```
 #### Parameters
 <a name='TinyLife_Objects_Person_RestoreNeed(TinyLife_NeedType_float_TinyLife_GameSpeed)_type'></a>

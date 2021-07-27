@@ -783,22 +783,6 @@ The area to query for walls
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[Wall](Wall 'TinyLife.World.Wall')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 A set of walls in the area
   
-<a name='TinyLife_World_Map_IsCloseEnoughToPlaySound(Microsoft_Xna_Framework_Vector2)'></a>
-## Map.IsCloseEnoughToPlaySound(Vector2) Method
-Calculates and returns whether the passed in-world position is close enough to the camera for a sound to be played there.  
-This method is used automatically by [PlaySound(SoundEffect, Vector2, float, float, bool, bool)](Map#TinyLife_World_Map_PlaySound(Microsoft_Xna_Framework_Audio_SoundEffect_Microsoft_Xna_Framework_Vector2_float_float_bool_bool) 'TinyLife.World.Map.PlaySound(Microsoft.Xna.Framework.Audio.SoundEffect, Microsoft.Xna.Framework.Vector2, float, float, bool, bool)') and its overloads.  
-```csharp
-public static bool IsCloseEnoughToPlaySound(Microsoft.Xna.Framework.Vector2 worldPos);
-```
-#### Parameters
-<a name='TinyLife_World_Map_IsCloseEnoughToPlaySound(Microsoft_Xna_Framework_Vector2)_worldPos'></a>
-`worldPos` [Microsoft.Xna.Framework.Vector2](https://docs.microsoft.com/en-us/dotnet/api/Microsoft.Xna.Framework.Vector2 'Microsoft.Xna.Framework.Vector2')  
-The in-world position that the sound should be played in
-  
-#### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Whether the position is close enough to the camera to play a sound there
-  
 <a name='TinyLife_World_Map_IsFreeSpot(Microsoft_Xna_Framework_Point)'></a>
 ## Map.IsFreeSpot(Point) Method
 Returns whether or not the given position on the given map is free for a [Person](Person 'TinyLife.Objects.Person') to stand in  

@@ -2,7 +2,7 @@
 ### [TinyLife.Actions](TinyLife_Actions 'TinyLife.Actions')
 ## SinkAction Class
 An action that is invoked at a [Sink](ObjectCategory#TinyLife_Objects_ObjectCategory_Sink 'TinyLife.Objects.ObjectCategory.Sink').  
-If the sink is not the main [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()'), it should be added as an auxiliary object using [AddAuxiliaryObject(MapObject)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject)') in [AndThenInitialize()](SinkAction#TinyLife_Actions_SinkAction_AndThenInitialize() 'TinyLife.Actions.SinkAction.AndThenInitialize()').  
+If the sink is not the main [GetActionObject&lt;T&gt;()](ActionInfo#TinyLife_Actions_ActionInfo_GetActionObject_T_() 'TinyLife.Actions.ActionInfo.GetActionObject&lt;T&gt;()'), it should be added as an auxiliary object using [AddAuxiliaryObject(MapObject, ActionSpot)](ActionInfo#TinyLife_Actions_ActionInfo_AddAuxiliaryObject(TinyLife_Objects_MapObject_TinyLife_Objects_ActionSpot) 'TinyLife.Actions.ActionInfo.AddAuxiliaryObject(TinyLife.Objects.MapObject, TinyLife.Objects.ActionSpot)') in [AndThenInitialize()](SinkAction#TinyLife_Actions_SinkAction_AndThenInitialize() 'TinyLife.Actions.SinkAction.AndThenInitialize()').  
 This action automatically displays a running water sound and sets the active person's pose to a working version using [ToWorking(Pose)](Extensions#TinyLife_Utilities_Extensions_ToWorking(TinyLife_Objects_Person_Pose) 'TinyLife.Utilities.Extensions.ToWorking(TinyLife.Objects.Person.Pose)').  
 ```csharp
 public abstract class SinkAction : TinyLife.Actions.MultiAction

@@ -12,7 +12,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='TinyLife_Actions_UnderlyingAction_Action'></a>
 ## UnderlyingAction.Action Property
 The underlying action.  
-This should be initialized using [Initialize(ActionType, ActionInfo)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo) 'TinyLife.Actions.UnderlyingAction.Initialize(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo)').  
+This should be initialized using [Initialize(ActionType, ActionInfo, bool, bool)](UnderlyingAction#TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool) 'TinyLife.Actions.UnderlyingAction.Initialize(TinyLife.Actions.ActionType, TinyLife.Actions.ActionInfo, bool, bool)').  
 ```csharp
 public TinyLife.Actions.Action Action { get; set; }
 ```
@@ -20,20 +20,28 @@ public TinyLife.Actions.Action Action { get; set; }
 [Action](Action 'TinyLife.Actions.Action')
   
 ### Methods
-<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)'></a>
-## UnderlyingAction.Initialize(ActionType, ActionInfo) Method
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool)'></a>
+## UnderlyingAction.Initialize(ActionType, ActionInfo, bool, bool) Method
 Initializes the underlying action of this action  
 ```csharp
-public TinyLife.Actions.Action Initialize(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info);
+public TinyLife.Actions.Action Initialize(TinyLife.Actions.ActionType type, TinyLife.Actions.ActionInfo info, bool automatic=false, bool force=true);
 ```
 #### Parameters
-<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_type'></a>
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool)_type'></a>
 `type` [ActionType](ActionType 'TinyLife.Actions.ActionType')  
 The type of action to initialize
   
-<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo)_info'></a>
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool)_info'></a>
 `info` [ActionInfo](ActionInfo 'TinyLife.Actions.ActionInfo')  
 The info to pass to the action
+  
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool)_automatic'></a>
+`automatic` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action should be considered [StartedAutomatically](Action#TinyLife_Actions_Action_StartedAutomatically 'TinyLife.Actions.Action.StartedAutomatically')
+  
+<a name='TinyLife_Actions_UnderlyingAction_Initialize(TinyLife_Actions_ActionType_TinyLife_Actions_ActionInfo_bool_bool)_force'></a>
+`force` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Whether the action should be created even if [CanExecute(ActionInfo, bool)](ActionType#TinyLife_Actions_ActionType_CanExecute(TinyLife_Actions_ActionInfo_bool) 'TinyLife.Actions.ActionType.CanExecute(TinyLife.Actions.ActionInfo, bool)') returns false
   
 #### Returns
 [Action](Action 'TinyLife.Actions.Action')  
